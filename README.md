@@ -19,9 +19,26 @@ Everything people read comes from one file: `data/family.json`. Change that file
 
 4. Choose **Commit changes**. The site updates in a minute or two.
 
+## Add someone's voice
+
+Voice Memos on an iPhone saves `.m4a` files, which work as they are. Keep each clip to a few minutes.
+
+1. Upload the clip to the `voices` folder, with a simple name such as `louise-gunnar.m4a`.
+2. In `data/family.json`, add this inside the person's entry:
+
+```json
+"voices": [
+  { "file": "louise-gunnar.m4a", "title": "Louise on growing up in Gunnar, Christmas 2026" }
+],
+```
+
+A player shows up on their page, and they appear under "Hear their voices" on the front screen. This site is public, so check with the person first.
+
 ## Add a fact or a good story
 
 Inside the person's entry:
+
+Write exact dates as `Born May 9, 1931` or `Died June 17, 2021` and mark the person `"deceased": true`, and the date shows up on its own under On this day.
 
 - `facts` is the list under "What we know".
 - `cool` is the highlighted story. It also puts a star on them in the tree.
@@ -47,6 +64,10 @@ Copy an existing entry in `people`, give it a new short id, and set `parents` to
 "emma": { "name": "Emma Reeve", "sub": "", "relation": "Niece", "group": "Next generation",
   "facts": ["Child of Karl Reeve."], "source": "Tyson", "parents": ["gKarl"], "line": "reeve" }
 ```
+
+## Change the journey or the 1600s trails
+
+`journey` is the list of steps in the animated map. Each `from` and `to` is an id from `places`. `trails` holds the older leads on the Summary tab. If one is proven, add the ancestors to `people` and delete the trail.
 
 ## If the page says the data didn't load
 

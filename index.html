@@ -63,7 +63,7 @@ main{position:relative;overflow:hidden}
 #tip{position:absolute;left:12px;bottom:16px;max-width:min(300px,62vw);font-size:14px;color:var(--soft);pointer-events:none;margin:0}
 </style>
 <section class="view" id="tree" aria-label="Family tree"><div id="world"></div><div id="key"></div>
-<p id="tip">Tap a person for their story. Tap + to go back a generation.</p>
+<div id="day"></div><p id="tip">Tap a person for their story. Tap + to go back a generation.</p>
 <div class="zoom"><button data-z="1.35" aria-label="Zoom in">+</button><button data-z=".74" aria-label="Zoom out">−</button><button data-z="0" aria-label="Open the whole tree" title="Open the whole tree"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7V2h5M13 2h5v5M18 13v5h-5M7 18H2v-5"/></svg></button></div></section>
 
 <style>
@@ -119,7 +119,7 @@ main{position:relative;overflow:hidden}
 #places .zoom{bottom:124px}#credit{bottom:114px}
 #map g.p.on circle{fill:var(--star)}
 </style>
-<section class="view" id="places" hidden><svg id="map" role="group" aria-label="Map of family places"></svg><div id="regions"></div><div id="cards"></div><p id="credit">Outlines: Natural Earth</p><div class="zoom"><button data-m="1.6" aria-label="Zoom in">+</button><button data-m=".62" aria-label="Zoom out">−</button></div></section>
+<section class="view" id="places" hidden><svg id="map" role="group" aria-label="Map of family places"></svg><div id="regions"></div><div id="cards"></div><div id="jbox" hidden><time id="jy"></time><p id="jt" aria-live="polite"></p><div class="bar"><i id="jb"></i></div><div class="ct"><button id="jprev">Back</button><button id="jgo">Pause</button><button id="jnext">Next</button><button id="jx">Close</button></div></div><p id="credit">Outlines: Natural Earth</p><div class="zoom"><button data-m="1.6" aria-label="Zoom in">+</button><button data-m=".62" aria-label="Zoom out">−</button></div></section>
 
 <style>
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:24px 0 44px}.stats div{color:var(--soft);line-height:1.3}.stats b{display:block;font:clamp(32px,7vw,54px)/1 "Young Serif",serif;color:var(--ink);margin-bottom:6px}
@@ -134,11 +134,29 @@ main{position:relative;overflow:hidden}
 @media(max-width:560px){.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
 </style>
 <section class="view" id="summary" hidden><div class="wrap"><h2>Where we come from</h2><p class="soft">Suffolk farmland, a Scottish island, the English border, villages in France, and a string of Prairie towns.</p><div class="stats" id="stats"></div>
+<div class="big2"><button data-journey><b>Watch the journey</b>See each family cross the ocean and head west, one step at a time.</button><button data-rel><b>How are we related?</b>Pick any two people and see the path between them.</button><a href="https://tjreeve-ship-it.github.io/family-tree/poster.pdf"><b>Print the poster</b>The whole tree on one sheet, 36 by 24 inches.</a></div>
 <h3 class="big" style="margin-top:0">Good stories to start with</h3><div class="finds" id="finds"></div>
 <h3 class="big">Four grandparents, four lines</h3><div class="fam" id="fam"></div>
+<h3 class="big">Reaching for the 1600s</h3><p class="soft">These trails go back further than our tree does. None is proven yet, so nobody here has been added to the tree.</p><div class="finds" id="trails"></div>
 <h3 class="big">Can you help fill a gap?</h3><p class="soft">Copy these, answer what you can, and send them to Tyson with any photos.</p><ul id="qs"></ul><button class="go" id="copy">Copy the questions</button> <span id="said" role="status"></span>
 <h3 class="big">How sure are we?</h3><p>Every person shows their sources. A solid circle means a record or a relative names them in this family. A dashed circle means a likely match that still needs proof. The Holliston line above Robert Edward is likely, not proven. The Scottish and English lines come from a clan database that doesn’t cite its documents.</p><p class="soft small">Relatives who may be living are shown by name only. Place photos come from Wikimedia Commons, credited on each one. They show the places today, not the family.</p></div></section>
 
+<style>
+.trail{background:var(--card);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px}.trail time{font:44px/1 "Young Serif",serif;color:var(--c)}.trail h4{font:400 22px/1.2 "Young Serif",serif;margin:0}.trail p{margin:0}.trail a{display:block;padding:9px 0}.trail .who{margin-top:0}
+.day{display:block;width:100%;background:var(--card);border-radius:20px;padding:15px 18px;margin-top:14px;line-height:1.35}.day:hover{background:var(--lift)}.day small{display:block;font-size:14px;font-weight:600;color:var(--star);margin-bottom:2px}
+#day{position:absolute;left:12px;bottom:56px;width:min(310px,40vw)}#day .day{margin:0}
+.big2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px;margin:0 0 34px}.big2>*{background:var(--card);border-radius:18px;padding:17px 19px;color:var(--soft);text-decoration:none;line-height:1.35}.big2>*:hover{background:var(--lift)}.big2 b{display:block;font:400 21px/1.2 "Young Serif",serif;color:var(--ink);margin-bottom:4px}
+.rel label{display:block;font-size:14px;color:var(--soft);margin-top:14px}.rel select{width:100%;min-height:50px;border:0;border-radius:14px;background:var(--card);padding:0 14px;font-size:16px;margin-top:4px}
+.rel .ans{font:clamp(25px,7vw,31px)/1.18 "Young Serif",serif;margin:26px 0 6px}
+.path{list-style:none!important;padding:0!important;margin:18px 0 0!important}.path li{margin:0!important}.path li+li::before{content:"";display:block;height:16px;margin-left:27px;border-left:2px solid var(--rule)}.path button,.path .nb{display:flex;align-items:center;gap:12px;width:100%;background:var(--card);border-radius:31px;padding:4px 16px 4px 4px;min-height:60px;line-height:1.2}.path button:hover{background:var(--lift)}.path .av{width:50px;height:50px;font-size:17px}.path small{display:block;font-size:14px;color:var(--soft)}.path .top2{display:grid;gap:6px}
+audio{width:100%;height:48px;margin:4px 0 2px}
+#jplay{background:var(--star);color:var(--deep)}
+#jbox{position:absolute;left:12px;right:12px;bottom:14px;max-width:560px;margin:auto;background:var(--deep);border-radius:22px;padding:16px 18px 14px}
+#jbox time{font:clamp(28px,8vw,38px)/1.05 "Young Serif",serif;display:block}#jbox p{margin:6px 0 12px;font-size:17px;line-height:1.4;min-height:72px}
+#jbox .bar{height:4px;border-radius:2px;background:var(--lift);margin-bottom:12px;overflow:hidden}#jbox .bar i{display:block;height:100%;background:var(--star)}
+#jbox .ct{display:flex;gap:8px}#jbox .ct button{min-height:46px;border-radius:23px;background:var(--card);padding:0 16px;font-weight:600;text-align:center;flex:1}#jbox .ct #jgo{background:var(--star);color:var(--deep)}
+.jour #cards,.jour #regions,.jour .zoom,.jour #credit,.jour #map .way.base{display:none}
+</style>
 <div class="view" id="load" style="display:grid;place-items:center;background:var(--bg)">Opening the family tree…</div>
 </main>
 <nav id="navb"></nav></div>
@@ -178,7 +196,7 @@ const T={tree:'Tree',records:'Records',timeline:'Timeline',places:'Places',summa
 const SPAN=[['All years',0,9999],['Before 1850',0,1849],['1850 to 1899',1850,1899],['1900 to 1949',1900,1949],['Since 1950',1950,9999]];
 
 Promise.all(['data/family.json','data/map.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw u;return r.json()}))).then(([D,M])=>{
-const P=D.people,L=D.lines,pl=D.places,col=p=>(L[p.line]||{}).color||'#f6f3e8';
+const J=D.journey||[],P=D.people,L=D.lines,pl=D.places,col=p=>(L[p.line]||{}).color||'#f6f3e8';
 const kids={};for(const i in P)for(const x of P[i].parents||[])(kids[x]??=[]).push(i);
 const sibs=i=>P[i].parents?Object.keys(P).filter(x=>x!=i&&P[x].parents&&P[x].parents[0]==P[i].parents[0]&&P[x].parents[1]==P[i].parents[1]):[];
 const mate=i=>[...new Set((kids[i]||[]).flatMap(k=>P[k].parents))].filter(x=>x!=i);
@@ -233,6 +251,15 @@ const drawKey=()=>$('key').innerHTML=Object.entries(L).map(([k,l])=>`<button cla
 drawKey();$('key').addEventListener('click',e=>{const b=e.target.closest('[data-line]');if(b)setFocus(b.dataset.line)});
 document.querySelectorAll('[data-z]').forEach(b=>b.addEventListener('click',()=>+b.dataset.z?tree.transition().duration(250).call(tz.scaleBy,+b.dataset.z):(openAll(),fit(Object.keys(pos)))));
 
+// ---- on this day: read from the exact dates in the facts, for relatives who have died ----
+const MO='January February March April May June July August September October November December'.split(' ');
+const DAYS=[];for(const i in P){const p=P[i];if(!p.deceased)continue;const add=(m,t,k)=>DAYS.push({i,m:MO.indexOf(m[1]),d:+m[2],y:+m[3],t,k}),D8='('+MO.join('|')+') (\\d{1,2}), (\\d{4})';
+ p.facts.forEach(f=>{let m=f.match(new RegExp('Born '+D8));if(m)add(m,n=>`${nm(i)} was born, ${n} years ago`,0);m=f.match(new RegExp('Died (?:there )?'+D8));if(m)add(m,n=>`${nm(i)} died, ${n} years ago`,2)});
+ const w=p.wedding&&p.wedding.date.match(D8);if(w&&(!p.wedding.to||i<p.wedding.to))add(w,n=>`${nm(i)}${p.wedding.to?' and '+nm(p.wedding.to):''} married, ${n} years ago`,1)}
+const soon=()=>{const n=new Date,t=new Date(n.getFullYear(),n.getMonth(),n.getDate());return DAYS.map(e=>{let x=new Date(t.getFullYear(),e.m,e.d);if(x<t)x=new Date(t.getFullYear()+1,e.m,e.d);const g=Math.round((x-t)/864e5);return{...e,g,s:e.t(x.getFullYear()-e.y),w:g==0?'On this day':g==1?'Tomorrow':g<7?x.toLocaleDateString('en-CA',{weekday:'long'})+', '+MO[e.m]+' '+e.d:MO[e.m]+' '+e.d}}).sort((a,b)=>a.g-b.g||a.k-b.k)};
+const dayCard=e=>`<button class="day" data-p="${e.i}"><small>${esc(e.w)}</small>${esc(e.s)}</button>`;
+if(wide)$('day').innerHTML=soon().slice(0,1).map(dayCard).join('');
+
 // ---- step through, one generation at a time ----
 let step=!wide,at='tyson';
 const pcard=i=>`<button class="pc ${P[i].likely?'likely':''}" data-w="${esc(i)}" style="--c:${col(P[i])}">${av(i,1)}<b>${esc(nm(i))}</b><span>${esc(/\d/.test(P[i].sub)?P[i].sub:P[i].relation)}</span></button>`;
@@ -243,6 +270,8 @@ const drawWalk=i=>{at=P[i]?i:'tyson';const p=P[at],us=G0.includes(at),ps=p.paren
 <div class="me">${us?`<div class="tx"><h3>Start with us</h3><p>Tap a parent above to step back a generation.</p><div class="us">${G0.map(k=>`<button data-p="${k}">${av(k)}${esc(P[k].name.split(' ')[0])}</button>`).join('')}</div></div>`:
 `${ph?`<div class="ph">${img(ph,p.photo.caption)}</div>`:''}<div class="tx"><h3>${esc(nm(at))}</h3><div class="r">${esc([p.relation,/\d/.test(p.sub)?p.sub.replace(/“.*?”, |Nana, /g,'').replace(/^(Born|Died|About|Likely)/,x=>x.toLowerCase()):''].filter(Boolean).join(', '))}</div><p>${esc(p.cool||p.facts[0])}</p><button class="go" data-p="${esc(at)}">Read the whole story</button></div>`}</div>
 ${wrow('Children',us?[]:(kids[at]||[]))}${wrow('Partner',mate(at))}${us?'':wrow('Brothers and sisters',sibs(at))}</div>`;$('walk').scrollTop=0;
+ if(us)$('walk').querySelector('.me').insertAdjacentHTML('afterend',soon().slice(0,2).map(dayCard).join('')+'<button class="day" data-rel><small>How are we related?</small>Pick any two people and see the path between them</button>');
+ const V=Object.keys(P).filter(k=>P[k].voices?.length);if(us&&V.length)$('walk').querySelector('.in').insertAdjacentHTML('beforeend',wrow('Hear their voices',V));
  if(us)$('walk').querySelector('.in').insertAdjacentHTML('beforeend',wrow('Cousins on Mom’s side',Object.keys(P).filter(k=>P[k].relation=='First cousin')))};
 $('walk').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(b)nav('f-'+b.dataset.w)});
 $('mode').addEventListener('click',()=>{step=!step;show('tree');if(!step)fit(wide?Object.keys(pos):[...G0,'tim','mom'],.95,1)});
@@ -263,24 +292,47 @@ $('tlC').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b)
 // ---- places ----
 const map=d3.select('#map'),proj=d3.geoMercator().center([-60,55]).scale(560).translate([0,0]),path=d3.geoPath(proj),gz=map.append('g'),gp=map.append('g');
 gz.append('path').attr('class','land').attr('d',path(M.land));gz.append('path').attr('class','lake').attr('d',path(M.lakes));gz.append('path').attr('class','bd').attr('d',path(M.borders));
-for(const k in L)L[k].path.forEach(w=>{for(let i=1;i<w.length;i++){const a=proj(pl[w[i-1]].at),b=proj(pl[w[i]].at),dx=b[0]-a[0],dy=b[1]-a[1];gz.append('path').attr('class','way').attr('stroke',L[k].color).attr('d',`M${a}Q${(a[0]+b[0])/2+dy*.16} ${(a[1]+b[1])/2-Math.abs(dx)*.16} ${b}`)}});
+for(const k in L)L[k].path.forEach(w=>{for(let i=1;i<w.length;i++){const a=proj(pl[w[i-1]].at),b=proj(pl[w[i]].at),dx=b[0]-a[0],dy=b[1]-a[1];gz.append('path').attr('class','way base').attr('stroke',L[k].color).attr('d',`M${a}Q${(a[0]+b[0])/2+dy*.16} ${(a[1]+b[1])/2-Math.abs(dx)*.16} ${b}`)}});
 let mt=d3.zoomIdentity;
-const drawPins=()=>{const S=Object.entries(pl).filter(([,p])=>!p.hidden&&inSpan(p.from,p.to)).map(([id,p])=>{const[x,y]=mt.apply(proj(p.at));return{id,p,x,y,r:11+Math.min(9,p.people.length*1.2)}}).sort((a,b)=>b.p.people.length-a.p.people.length);
+const gw=gz.append('g');let jr=null;
+const drawPins=()=>{if(jr!=null){const s=J[jr];gp.html(s?[s.from,s.to].map((k,n)=>{const[x,y]=mt.apply(proj(pl[k].at));return `<g class="p" transform="translate(${x} ${y})"><circle r="7"/><text class="nm" y="${n?-14:26}">${esc(pl[k].name.split(',')[0])}</text></g>`}).join(''):'');gw.select('circle').attr('r',8/mt.k);return}const S=Object.entries(pl).filter(([,p])=>!p.hidden&&inSpan(p.from,p.to)).map(([id,p])=>{const[x,y]=mt.apply(proj(p.at));return{id,p,x,y,r:11+Math.min(9,p.people.length*1.2)}}).sort((a,b)=>b.p.people.length-a.p.people.length);
  const box=[],used=[];S.forEach(s=>{s.show=!used.some(u=>Math.hypot(u.x-s.x,u.y-s.y)<(u.r+s.r)*.8);if(!s.show)return;used.push(s)});used.forEach(s=>{const w=s.p.name.length*3.9+8,b=[s.x-w,s.y+s.r,s.x+w,s.y+s.r+20];s.lab=!used.some(u=>u!=s&&u.x+u.r>b[0]&&u.x-u.r<b[2]&&u.y+u.r>b[1]&&u.y-u.r<b[3])&&!box.some(o=>o[0]<b[2]&&o[2]>b[0]&&o[1]<b[3]&&o[3]>b[1]);if(s.lab)box.push(b)});
  gp.html(S.filter(s=>s.show).map(s=>`<g class="p ${s.id==spot?'on':''}" tabindex="0" role="button" aria-label="${esc(s.p.name)}" data-place="${s.id}" transform="translate(${s.x} ${s.y})"><circle r="${s.r}"/><text class="ct" y="5">${s.p.people.length}</text>${s.lab?`<text class="nm" y="${s.r+16}">${esc(s.p.name.split(',')[0])}</text>`:''}</g>`).join(''))};
 let spot=null;const PL=()=>Object.entries(pl).filter(([,p])=>!p.hidden&&inSpan(p.from,p.to)).sort((a,b)=>a[1].from-b[1].from);
 const drawCards=()=>{$('cards').innerHTML=PL().map(([k,p])=>`<button data-place="${k}" aria-current="${k==spot}"><span class="im" ${p.photo?`data-bg="${esc(p.photo[0])}" data-alt="${esc(p.photo[1])}"`:''}>${esc(p.name[0])}</span><span><b>${esc(p.name)}</b><small>${p.people.length} ${p.people.length==1?'relative':'relatives'}, ${p.from==p.to?p.from:'from '+p.from}</small></span></button>`).join('');bgs($('cards'))};
 const mark=k=>{if(k==spot)return;spot=k;$('cards').querySelectorAll('button').forEach(b=>b.setAttribute('aria-current',b.dataset.place==k));drawPins()};
-let ct;$('cards').addEventListener('scroll',()=>{clearTimeout(ct);ct=setTimeout(()=>{const x=$('cards').scrollLeft,end=x+$('cards').clientWidth>=$('cards').scrollWidth-4,bs=[...$('cards').children];if(!bs.length)return;const b=end?bs.at(-1):bs.reduce((a,c)=>Math.abs(c.offsetLeft-12-x)<Math.abs(a.offsetLeft-12-x)?c:a);mark(b.dataset.place);flyTo(b.dataset.place)},130)},{passive:true});
+let ct;$('cards').addEventListener('scroll',()=>{clearTimeout(ct);ct=setTimeout(()=>{const x=$('cards').scrollLeft,end=x+$('cards').clientWidth>=$('cards').scrollWidth-4,bs=[...$('cards').children];if(!bs.length||jr!=null)return;const b=end?bs.at(-1):bs.reduce((a,c)=>Math.abs(c.offsetLeft-12-x)<Math.abs(a.offsetLeft-12-x)?c:a);mark(b.dataset.place);flyTo(b.dataset.place)},130)},{passive:true});
 const flyTo=k=>{const b=$('places').getBoundingClientRect(),[x,y]=proj(pl[k].at),z=Math.max(4,Math.min(9,mt.k<4?5:mt.k)),t=d3.zoomIdentity.translate(b.width/2-z*x,(b.height-70)/2-z*y).scale(z);(calm?map:map.transition().duration(750)).call(mz.transform,t)};
 const mz=d3.zoom().scaleExtent([.35,60]).clickDistance(8).on('zoom',e=>{mt=e.transform;gz.attr('transform',mt);drawPins()});map.call(mz).on('dblclick.zoom',null);
 const R={Everywhere:[[-118,60],[4,44]],Prairies:[[-116,60],[-95,48.5]],Ontario:[[-82,46],[-74,43]],'Britain':[[-8,57.5],[3,50.500]]};
 const see=(k,now)=>{const b=$('places').getBoundingClientRect(),[a,c]=R[k].map(q=>proj(q)),s=Math.min((b.width-50)/(c[0]-a[0]),(b.height-230)/(c[1]-a[1])),t=d3.zoomIdentity.translate(b.width/2-s*(a[0]+c[0])/2,(b.height-50)/2-s*(a[1]+c[1])/2).scale(s);(now||calm?map:map.transition().duration(900)).call(mz.transform,t)};
-$('regions').innerHTML=Object.keys(R).map(k=>`<button class="pill" data-r="${k}">${k}</button>`).join('');$('regions').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(b)see(b.dataset.r)});
+$('regions').innerHTML='<button class="pill" id="jplay" data-journey>▶ Play the journey</button>'+Object.keys(R).map(k=>`<button class="pill" data-r="${k}">${k}</button>`).join('');$('regions').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(b)see(b.dataset.r)});
 document.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>map.transition().duration(300).call(mz.scaleBy,+b.dataset.m)));
 gp.node().addEventListener('keydown',e=>{if(e.key=='Enter'&&e.target.dataset.place)openPlace(e.target.dataset.place)});
 
+// ---- the journey, played step by step ----
+let jp=false,jf=0,jw=0;
+const arc=s=>{const a=proj(pl[s.from].at),b=proj(pl[s.to].at),dx=b[0]-a[0],dy=b[1]-a[1];return[a,[(a[0]+b[0])/2+dy*.16,(a[1]+b[1])/2-Math.abs(dx)*.16],b]};
+const mix=(p,q,t)=>[p[0]+(q[0]-p[0])*t,p[1]+(q[1]-p[1])*t];
+const leg=(s,t)=>{const[a,c,b]=arc(s),m=mix(a,c,t),e=mix(m,mix(c,b,t),t);return[`M${a}Q${m} ${e}`,e]};
+const stopJ=()=>{cancelAnimationFrame(jf);clearTimeout(jw)};
+const quitJ=()=>{if(jr==null)return;stopJ();jr=null;jp=false;$('places').classList.remove('jour');$('jbox').hidden=true;gw.html('');drawPins()};
+const ways=n=>J.slice(0,n).map(s=>`<path class="way" stroke="${L[s.line].color}" d="${leg(s,1)[0]}"/>`).join('');
+const goJ=n=>{stopJ();jr=Math.max(0,Math.min(n,J.length));const s=J[jr],b=$('places').getBoundingClientRect();$('jb').style.width=100*jr/J.length+'%';$('jprev').disabled=!jr;$('jprev').style.opacity=jr?1:.4;
+ $('jgo').textContent=!s?'Replay':jp?'Pause':'Play';$('jnext').hidden=!s;$('jy').textContent=s?s.when:'All of us';$('jt').textContent=s?s.text:'People from Scotland, England and France, and one family in Canada.';
+ if(!s){jp=false;gw.html(ways(J.length));see('Everywhere');return}
+ const A=arc(s),xs=A.map(p=>p[0]),ys=A.map(p=>p[1]),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),H2=b.height-$('jbox').offsetHeight-30,k=Math.max(.35,Math.min(9,(b.width-150)/(x1-x0||1),(H2-90)/(y1-y0||1))),t=d3.zoomIdentity.translate(b.width/2-k*(x0+x1)/2,H2/2+8-k*(y0+y1)/2).scale(k);
+ gw.html(ways(jr)+`<path class="way" id="jl" stroke="${L[s.line].color}" style="stroke-width:4;opacity:1"/><circle id="jd" fill="#ffe08a"/>`);const l=gw.select('#jl'),d=gw.select('#jd');
+ const at=q=>{const[p,e]=leg(s,q);l.attr('d',p);d.attr('cx',e[0]).attr('cy',e[1])},after=()=>{if(jp)jw=setTimeout(()=>goJ(jr+1),1500+s.text.length*32)};
+ (calm?map:map.transition().duration(1000)).call(mz.transform,t);if(calm){at(1);return after()}
+ at(0);jw=setTimeout(()=>{const t0=performance.now(),f=n=>{const q=Math.min(1,(n-t0)/1700);at(q<.5?2*q*q:1-2*(1-q)*(1-q));if(q<1)jf=requestAnimationFrame(f);else after()};jf=requestAnimationFrame(f)},900)};
+const playJ=()=>{$('places').classList.add('jour');$('jbox').hidden=false;jp=!calm;goJ(0)};
+$('jprev').addEventListener('click',()=>goJ(jr-1));$('jnext').addEventListener('click',()=>goJ(jr+1));$('jx').addEventListener('click',()=>{quitJ();see('Everywhere')});
+$('jgo').addEventListener('click',()=>{if(jr>=J.length)return playJ();jp=!jp;goJ(jr)});
+document.addEventListener('click',e=>{if(e.target.closest('[data-journey]')){nav('places');playJ()}});
+
 // ---- summary ----
+$('trails').innerHTML=(D.trails||[]).map(t=>`<article class="trail" style="--c:${L[t.line].color}"><time>${esc(t.year)}</time><h4>${esc(t.title)}</h4><p class="small soft">${esc(t.status)}</p><p>${esc(t.text)}</p><p><b>Next clue:</b> ${esc(t.next)}</p><div>${t.links.map(a=>`<a href="${esc(a[1])}">${esc(a[0])}</a>`).join('')}</div><div class="who">${t.people.map(chip).join('')}</div></article>`).join('');
 const deep=i=>1+Math.max(0,...(P[i].parents||[]).map(deep));
 $('stats').innerHTML=[[deep('tyson'),'generations'],[Object.keys(P).length,'people'],[anc.size,'direct ancestors'],[Math.min(...Object.values(P).map(p=>p.born||9999)),'earliest birth, roughly']].map(([n,t])=>`<div><b>${n}</b>${t}</div>`).join('');
 $('finds').innerHTML=['james','rmilne','jb','fr','andrew','ziba','walter','marymn','sarah','katie','john','roberta'].filter(i=>P[i]?.cool).map(i=>{const p=P[i],ph=p.photo&&pl[p.photo.place]?.photo;return `<button class="find" data-p="${i}" style="--c:${col(p)}"><span class="im" ${ph?`data-bg="${esc(ph[0])}" data-alt="${esc(ph[1])}"`:''} style="padding:0">${esc(ini(nm(i)))}</span><span><b>${esc(nm(i))}</b>${esc(p.cool)}</span></button>`}).join('');
@@ -299,7 +351,7 @@ const openP=i=>{const p=P[i];if(!p)return;const ph=p.photo&&pl[p.photo.place]?.p
  panel(`${p.photos?.length?p.photos.map(x=>`<figure>${img([x.file,x.online||''],x.caption||p.name)}<figcaption>${esc(x.caption||'')}</figcaption></figure>`).join(''):ph?fig(ph,p.photo.caption+', as it looks today'):''}
 <div class="pb" ${ph||p.photos?.length?'':'style="padding-top:70px"'}><h2 id="pn">${esc(p.name)}</h2><div class="soft">${esc(p.relation)}${p.sub&&/\d/.test(p.sub)?', '+esc(p.sub.replace(/^Born/,'born').replace(/^Died/,'died').replace(/^About/,'about').replace(/^Likely/,'likely').replace(/^Nana, /,'').replace(/“.*?”, /,'')):''}</div>
 ${p.line?`<div class="tag"><span class="dot" style="--c:${col(p)}"></span>${esc(L[p.line].name)} line${p.likely?', likely match':''}</div>`:''}
-${self===top?`<div class="share"><button class="pill" data-share="${esc(i)}">Share this person</button></div>`:''}${p.cool?`<div class="note">${esc(p.cool)}</div>`:''}
+<div class="share" style="display:flex;flex-wrap:wrap;gap:8px"><button class="pill" data-rel="${esc(i)}">How are we related?</button>${self===top?`<button class="pill" data-share="${esc(i)}">Share</button>`:''}</div>${p.voices?.length?`<h3>Listen</h3>${p.voices.map(v=>`<audio controls preload="none" src="voices/${esc(v.file)}"></audio><p class="small soft">${esc(v.title||'')}</p>`).join('')}`:''}${p.cool?`<div class="note">${esc(p.cool)}</div>`:''}
 ${w?`<h3>Wedding</h3><p><span class="big7">${esc(w.date)}</span><br>${esc(w.place)}${w.to?`${w.place?'. ':''}Married ${esc(nm(w.to))}`:''}</p>`:''}
 <h3>What we know</h3><ul>${p.facts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
 ${row('Parents',p.parents||[])}${row('Partner',mate(i))}${row('Children',kids[i]||[])}${row('Brothers and sisters',sibs(i))}
@@ -308,9 +360,35 @@ ${r.length||p.link?`<h3>Records</h3><div class="lk">${r.map(x=>`<a href="${esc(x
 ${p.deceased?`<h3>Hunt for more</h3><p class="soft small">These open searches for this name. Results may include other people.</p><div class="lk"><a href="https://www.newspapers.com/search/?query=%22${n}%22&country=ca">Newspaper clippings<span>Newspapers.com, partly paid</span></a><a href="https://www.findagrave.com/memorial/search?firstname=${f}&lastname=${l}${yr?`&deathyear=${yr}&deathyearfilter=5`:''}">Gravestone photos<span>Find a Grave, free</span></a><a href="https://www.familysearch.org/en/search/record/results?q.givenName=${f}&q.surname=${l}${p.born?`&q.birthLikeDate.from=${p.born-3}&q.birthLikeDate.to=${p.born+3}`:''}">Census, birth and wedding records<span>FamilySearch, free account</span></a></div>`:''}
 <p class="small soft" style="margin-top:24px">Known from: ${esc(p.source)}</p></div>`);
  };
+// ---- how are we related? ----
+const unk=i=>i[0]=='?',par=i=>unk(i)?['rmilne','roberta']:P[i].parents||(P[i].relation=='First cousin'?['?'+i]:[]);
+const sex=i=>{const r=unk(i)?'':P[i].relation;return i=='tyson'?1:/aunt or/i.test(r)?0:/mother|aunt|nana|sister/i.test(r)?2:/father|uncle|brother/i.test(r)?1:0};
+const upM=i=>{const m={[i]:[0,null]},q=[i];while(q.length){const x=q.shift();par(x).forEach(p=>{if(!m[p]){m[p]=[m[x][0]+1,x];q.push(p)}})}return m};
+const sx=(i,m,f,n)=>[n,m,f][sex(i)],gr=n=>n<1?'':n==1?'great-':n==2?'great-great-':n+'× great-',ord=n=>['','first','second','third','fourth','fifth','sixth','seventh'][n]||n+'th';
+// what b is to a, when the shared ancestor is x steps above a and y steps above b
+const kin=(b,x,y)=>!x?(y==1?sx(b,'son','daughter','child'):gr(y-2)+sx(b,'grandson','granddaughter','grandchild')):!y?(x==1?sx(b,'father','mother','parent'):gr(x-2)+sx(b,'grandfather','grandmother','grandparent')):x==1&&y==1?sx(b,'brother','sister','brother or sister'):y==1?gr(x-2)+sx(b,'uncle','aunt','aunt or uncle'):x==1?gr(y-2)+sx(b,'nephew','niece','niece or nephew'):ord(Math.min(x,y)-1)+' cousin'+(x==y?'':', '+(Math.abs(x-y)==1?'once':Math.abs(x-y)==2?'twice':Math.abs(x-y)+' times')+' removed');
+const related=(a,b)=>{const A=upM(a),B=upM(b),c=Object.keys(A).filter(k=>B[k]);if(!c.length)return null;const best=Math.min(...c.map(k=>A[k][0]+B[k][0])),top=c.filter(k=>A[k][0]+B[k][0]==best),x=A[top[0]][0],y=B[top[0]][0],tr=(M,k)=>{const o=[];while((k=M[k][1])!=null)o.push(k);return o};return{x,y,top,down:tr(A,top[0]).reverse(),to:tr(B,top[0])}};
+const hop=(a,b)=>{const from={[a]:null},q=[a];while(q.length){const x=q.shift();if(x==b)break;const N=[...par(x).map(p=>[p,'Parent']),...(kids[x]||[]).map(k=>[k,'Child']),...(unk(x)?[x.slice(1)]:[]).map(k=>[k,'Child']),...(unk(x)?[]:mate(x)).map(m=>[m,'Partner']),...(x=='roberta'||x=='rmilne'?Object.keys(P).filter(k=>P[k].relation=='First cousin').map(k=>['?'+k,'Child']):[])];N.forEach(([n,l])=>{if(!(n in from)){from[n]=[x,l];q.push(n)}})}const o=[];let k=b;while(from[k]){o.push([k,from[k][1]]);k=from[k][0]}return o.reverse()};
+const pl8=(i,l)=>unk(i)?`<div class="nb"><span class="av" style="--c:var(--soft)">?</span><span><b>One of Louise’s brothers or sisters</b><small>${l}. We don’t know which yet</small></span></div>`:`<button data-p="${esc(i)}">${av(i)}<span><b>${esc(nm(i))}</b><small>${esc(l)}</small></span></button>`;
+const relText=(a,b)=>{const n=i=>nm(i),R=related(a,b),q=i=>P[i].relation=='First cousin';
+ if(a==b)return{h:'That’s the same person.',p:''};
+ if(R){const twoQ=q(a)&&q(b),qs=(q(a)&&/^m[A-Z]/.test(b))||(q(b)&&/^m[A-Z]/.test(a));
+  const h=twoQ?`${n(a)} and ${n(b)} are both grandchildren of Robert and Roberta Milne.`:qs?`${n(a)} and ${n(b)} are close family.`:`${n(b)} is ${n(a)}’s ${kin(b,R.x,R.y)}.`;
+  const s=twoQ?'We don’t know yet whether they are cousins or siblings.':qs?'One is the parent, aunt or uncle of the other. We don’t know which yet.':'';
+  const items=[pl8(a,'Start here'),...R.down.length||R.x?[...R.down.slice(1).reverse().filter(k=>k!=a).map(k=>pl8(k,'Parent'))]:[]];
+  const mid=R.x&&R.y?`<div class="top2">${R.top.map(k=>pl8(k,'Shared '+kin(k,Math.min(R.x,R.y),0))).join('')}</div>`:R.x?pl8(b,'Parent'):'';if(mid)items.push(mid);
+  R.to.filter(k=>k!=b).forEach(k=>items.push(pl8(k,'Child')));if(R.y)items.push(pl8(b,'Child'));
+  const all=[a,b,...R.top.slice(0,1),...R.down,...R.to];return{h,s,items,lk:all.some(k=>!unk(k)&&P[k].likely)}}
+ const o=hop(a,b);if(!o.length)return{h:'No path found yet.',s:'One of them isn’t joined to the tree.'};
+ return{h:o.length==1?`${n(a)} and ${n(b)} had children together.`:`${n(a)} and ${n(b)} are connected through marriage or children.`,s:o.length==1?'':'They don’t share an ancestor that we know of.',items:[pl8(a,'Start here'),...o.map(([k,l])=>pl8(k,l))],lk:o.some(([k])=>!unk(k)&&P[k].likely)}};
+const opts=v=>{const g={};for(const i in P)(g[P[i].line?L[P[i].line].name:'Us and our cousins']??=[]).push(i);return Object.entries(g).map(([t,a])=>`<optgroup label="${esc(t)}">${a.sort((x,y)=>nm(x).localeCompare(nm(y))).map(i=>`<option value="${i}" ${i==v?'selected':''}>${esc(nm(i))}${G0.includes(i)?'':', '+esc(P[i].relation.replace(/^[A-Z](?=[a-z])/,c=>c.toLowerCase()))}</option>`).join('')}</optgroup>`).join('')};
+const me=()=>{try{const v=localStorage.getItem('me');return P[v]?v:'tyson'}catch{return'tyson'}};
+const openRel=(a,b)=>{a=P[a]?a:me();b=P[b]?b:'ziba';const t=relText(a,b);panel(`<div class="pb rel" style="padding-top:26px"><h2 id="pn">How are we related?</h2><label>First person<select id="ra">${opts(a)}</select></label><label>Second person<select id="rb">${opts(b)}</select></label><p class="ans">${esc(t.h)}</p>${t.s?`<p class="soft">${esc(t.s)}</p>`:''}${t.items?`<ul class="path">${t.items.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}${t.lk?'<p class="small soft" style="margin-top:18px">This path runs through a likely match that still needs proof.</p>':''}</div>`)};
+$('who').addEventListener('change',e=>{if(e.target.id!='ra'&&e.target.id!='rb')return;const a=$('ra').value,b=$('rb').value;if(e.target.id=='ra')try{localStorage.setItem('me',a)}catch{}nav('r-'+a+'-'+b,1);$(e.target.id).focus()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-rel]');if(b){const t=b.dataset.rel||'ziba',m=me()==t?(t=='tyson'?'ziba':'tyson'):me();nav('r-'+m+'-'+t)}});
 const openPlace=k=>{const q=pl[k];if(q)panel(`${q.photo?fig(q.photo,q.name+' today'):''}<div class="pb" ${q.photo?'':'style="padding-top:70px"'}><h2 id="pn">${esc(q.name)}</h2><p style="font-size:17px;margin-top:10px">${esc(q.note)}</p>${row('Family here',q.people)}</div>`)};
 let base='tree';
-const nav=(h,rp)=>{const pd=/^[pl]-/.test(h)?((history.state||{}).pd||0)+1:0;try{history[rp?'replaceState':'pushState']({pd},'','#'+h)}catch{}route(h)};
+const nav=(h,rp)=>{const pd=/^[plr]-/.test(h)?((history.state||{}).pd||0)+(rp?0:1):0;try{history[rp?'replaceState':'pushState']({pd},'','#'+h)}catch{}route(h)};
 const closeP=()=>{const n=(history.state||{}).pd||0;if(n)history.go(-n);else nav(base,1)};
 document.addEventListener('click',e=>{const a=e.target.closest('[data-p]'),b=e.target.closest('[data-place]'),x=e.target.closest('[data-close]')||(e.target.tagName=='DIALOG'&&e.target);if(a){if($('find').open)$('find').close();nav('p-'+a.dataset.p)}else if(b)nav('l-'+b.dataset.place);else if(x)x.closest('dialog')==$('who')?closeP():$('find').close()});
 $('who').addEventListener('cancel',e=>{e.preventDefault();closeP()});
@@ -329,13 +407,13 @@ $('q').addEventListener('keydown',e=>{if(e.key=='Enter')$('hits').querySelector(
 
 // ---- views ----
 let cur='tree',seen={};
-const show=v=>{cur=v;for(const k in T)$(k).hidden=k!=v||(k=='tree'&&step);$('walk').hidden=v!='tree'||!step;$('mode').hidden=v!='tree'||wide;$('mode').textContent=step?'Whole tree':'Step by step';$('years').style.display=v=='tree'||v=='summary'?'none':'';$('tip').hidden=!wide;
+const show=v=>{if(v!='places')quitJ();cur=v;for(const k in T)$(k).hidden=k!=v||(k=='tree'&&step);$('walk').hidden=v!='tree'||!step;$('mode').hidden=v!='tree'||wide;$('mode').textContent=step?'Whole tree':'Step by step';$('years').style.display=v=='tree'||v=='summary'?'none':'';$('tip').hidden=!wide;
  $('navb').innerHTML=Object.entries(T).map(([k,t])=>`<button data-v="${k}" aria-current="${k==v}"><svg viewBox="0 0 24 24">${icon[k]}</svg>${t}</button>`).join('');
  if(v=='tree'&&!step&&!seen.tree){seen.tree=1;fit(wide?Object.keys(pos):[...G0,'tim','mom'],.95,1)}if(v=='places'&&!seen.places){seen.places=1;see(wide?'Everywhere':'Prairies',1)}};
 $('navb').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;if(b.dataset.v==cur){if(cur=='tree'&&step&&at!='tyson')nav('f-tyson');else $(cur).scrollTo({top:0,behavior:'smooth'})}else nav(b.dataset.v)});
 $('years').innerHTML=SPAN.map((s,i)=>`<option value="${i}">${s[0]}</option>`).join('');$('years').addEventListener('change',e=>{span=SPAN[e.target.value];drawRecs();drawTl();drawPins();drawCards()});
 drawRecs();drawTl();drawCards();$('load').remove();
-const route=h=>{if(/^[pl]-/.test(h)){if(!seen.any){seen.any=1;drawWalk(at);show('tree')}h[0]=='p'?openP(h.slice(2)):openPlace(h.slice(2));return}
+const route=h=>{if(/^[plr]-/.test(h)){if(!seen.any){seen.any=1;drawWalk(at);show('tree')}h[0]=='r'?openRel(...h.slice(2).split('-')):h[0]=='p'?openP(h.slice(2)):openPlace(h.slice(2));return}
  if($('who').open)$('who').close();seen.any=1;if(h.startsWith('f-')){step=true;drawWalk(h.slice(2));show('tree')}else{if((T[h]?h:'tree')=='tree')drawWalk(at='tyson');show(T[h]?h:'tree')}base=h||'tree'};
 const back=()=>route(location.hash.slice(1));addEventListener('popstate',back);addEventListener('hashchange',()=>{if(!history.state)back()});back();
 addEventListener('resize',()=>{if(cur=='places')drawPins()});

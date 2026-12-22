@@ -365,7 +365,6 @@
    "line": "holliston",
    "likely": true,
    "born": 1782,
-   "cool": "The earliest birth found in the whole tree, about 1782.",
    "deceased": true
   },
   "agnesc": {
@@ -385,31 +384,40 @@
   },
   "adamw": {
    "name": "Adam Wylie",
-   "sub": "Dates unknown",
+   "sub": "1774–1834",
    "relation": "Likely 5× great-grandfather",
    "group": "5× great-grandparents",
    "facts": [
-    "Born in Scotland. No dates are given.",
-    "Father of Mary Wylie."
+    "Born in Scotland in 1774. Died in 1834.",
+    "Father of Mary Wylie.",
+    "His children are listed as Margaret, Mary, Barbara, James, John and Adam."
    ],
-   "source": "Ancestors of Grace Elizabeth Atkinson",
+   "source": "Ancestors of Grace Elizabeth Atkinson and the Retson Virtual Cemetery",
    "line": "holliston",
    "likely": true,
-   "deceased": true
+   "deceased": true,
+   "born": 1774,
+   "died": 1834,
+   "cool": "The earliest birth in the tree: 1774, while Canada was still a British colony."
   },
   "christian": {
    "name": "Christian Orkney",
-   "sub": "Dates unknown",
+   "sub": "About 1780–1873",
    "relation": "Likely 5× great-grandmother",
    "group": "5× great-grandparents",
    "facts": [
-    "Born in Scotland. No dates are given.",
-    "Mother of Mary Wylie. Christian was a common woman’s name in Scotland."
+    "Born about 1780 in Scotland.",
+    "Died May 17, 1873, aged about 93.",
+    "Mother of Mary Wylie. Christian was a common woman’s name in Scotland.",
+    "Mother of Mary Wylie and at least five others. Christian was a common woman’s name in Scotland."
    ],
-   "source": "Ancestors of Grace Elizabeth Atkinson",
+   "source": "Ancestors of Grace Elizabeth Atkinson, the Retson Virtual Cemetery and WikiTree",
    "line": "holliston",
    "likely": true,
-   "deceased": true
+   "deceased": true,
+   "born": 1780,
+   "died": 1873,
+   "cool": "She lived to about 93, from the 1780s to 1873."
   },
   "walter": {
    "name": "Walter Percy Reeve",
@@ -455,7 +463,8 @@
     "Born May 3, 1890 in Woodlands, Manitoba.",
     "Married Walter Percy Reeve in Winnipeg on December 16, 1912.",
     "Died July 21, 1958 in the United States. Buried at Chapel Lawn, Winnipeg.",
-    "The source of the family’s McLeod name. The database spells her first name Anne."
+    "The source of the family’s McLeod name. The database spells her first name Anne.",
+    "She married on her mother’s 47th birthday."
    ],
    "source": "Tyson and Clan MacLeod genealogy database",
    "line": "reeve",
@@ -638,7 +647,8 @@
    "facts": [
     "Born December 16, 1865 in Collingwood, Ontario.",
     "Died September 30, 1954 in Winnipeg, aged 88.",
-    "She lived to see her grandson Robert married, twelve days before she died."
+    "She lived to see her grandson Robert married, twelve days before she died.",
+    "Her daughter Annie married on December 16, 1912, which was Sarah’s 47th birthday."
    ],
    "source": "Clan MacLeod genealogy database",
    "line": "reeve",
@@ -682,17 +692,20 @@
   },
   "ziba": {
    "name": "Ziba Beckett",
-   "sub": "About 1800–1863",
+   "sub": "About 1799–1863",
    "relation": "3× great-grandfather",
    "group": "3× great-grandparents",
    "facts": [
-    "Born about 1800 and died about 1863, both in Bungay, Suffolk.",
+    "Died January 13, 1863 in Bungay, aged 63, says a newspaper notice.",
+    "Born about 1799. The clan database says Bungay. A family tree on MyHeritage says Aldeby, a Norfolk village about 10 km away.",
     "Married Harriet Lincoln in Bungay on Christmas Day, 1823.",
-    "Ziba is a name from the Old Testament."
+    "Ziba is a name from the Old Testament.",
+    "His daughter Harriet died in Lowestoft that same November, aged 28.",
+    "His parents haven’t been found. There is a strong lead in Aldeby, on the Summary page."
    ],
-   "source": "Clan MacLeod genealogy database",
+   "source": "Clan MacLeod genealogy database, MyHeritage and transcribed Bungay area newspapers",
    "line": "reeve",
-   "born": 1800,
+   "born": 1799,
    "died": 1863,
    "photo": {
     "place": "bungay",
@@ -703,7 +716,7 @@
     "date": "December 25, 1823",
     "place": "Bungay, England"
    },
-   "cool": "Ziba and Harriet married on Christmas Day, 1823.",
+   "cool": "His death made the newspaper in January 1863. It called him “much respected”.",
    "deceased": true,
    "link": {
     "title": "Clan MacLeod database record",
@@ -718,7 +731,8 @@
    "facts": [
     "Born about 1805. Died in 1881.",
     "Married Ziba Beckett in Bungay on Christmas Day, 1823.",
-    "No link to Abraham Lincoln’s family has been found."
+    "No link to Abraham Lincoln’s family has been found.",
+    "She lost her husband Ziba in January 1863 and her daughter Harriet that November."
    ],
    "source": "Clan MacLeod genealogy database",
    "line": "reeve",
@@ -901,7 +915,7 @@
     "Born in 1800 in Dumfriesshire, Scotland.",
     "Died July 20, 1871 in Collingwood, Ontario.",
     "Islay families began settling Nottawasaga, near today’s Collingwood, around 1834. The settlement was called the Scotch Line.",
-    "A pioneer’s 1884 memoir remembers an Andrew Jardine as the township’s clerk or treasurer. It is very likely him."
+    "A pioneer’s 1884 memoir remembers an Andrew Jardine as the township’s clerk or treasurer. It may well be him, though another Andrew Jardine farmed there too."
    ],
    "source": "Clan MacLeod genealogy database and Reminiscences of a Canadian Pioneer",
    "line": "reeve",
@@ -916,7 +930,7 @@
     "title": "Clan MacLeod database record",
     "url": "https://mgd.clanmacleod.org/CMSC/D0020/I263.html"
    },
-   "cool": "A pioneer memoir from 1884 recalls an Andrew Jardine as township clerk or treasurer in the Scotch Line settlement. It is very likely him."
+   "cool": "A pioneer memoir from 1884 recalls an Andrew Jardine as township clerk or treasurer in the Scotch Line settlement. It may well be him, though another Andrew Jardine farmed there too."
   },
   "isabella": {
    "name": "Isabella Dallas",
@@ -1656,6 +1670,7 @@
    "about": "Mom’s mother. French-speaking farmers in Bellevue, Saskatchewan. Both the Savidans and the Duvals appear to have come straight from France.",
    "path": [
     [
+     "france",
      "bellevue",
      "edmonton"
     ]
@@ -2062,12 +2077,36 @@
     "Martin Cígler, CC BY-SA 3.0",
     "https://commons.wikimedia.org/wiki/File:Bowmore,_main_street_-_panoramio.jpg"
    ]
+  },
+  "france": {
+   "name": "France",
+   "at": [
+    2.5,
+    46.8
+   ],
+   "note": "The Savidans came from France in 1895 and the Duvals in 1913. We don’t know which villages, so this pin sits in the middle of the country. The Savidan name points to Brittany.",
+   "people": [
+    "fr",
+    "jb"
+   ],
+   "from": 1895,
+   "to": 1913
   }
  },
  "events": [
   {
+   "year": 1774,
+   "text": "Adam Wylie is born in Scotland. It is the earliest birth in the tree",
+   "line": "holliston",
+   "people": [
+    "adamw"
+   ],
+   "place": null,
+   "cool": false
+  },
+  {
    "year": 1782,
-   "text": "Adam Houliston is born in the Scottish Borders. It is the earliest birth in the tree, give or take a year",
+   "text": "Adam Houliston is born in the Scottish Borders, give or take a year",
    "line": "holliston",
    "people": [
     "adamh"
@@ -2138,6 +2177,17 @@
     "maryg"
    ],
    "place": "collingwood",
+   "cool": true
+  },
+  {
+   "year": 1863,
+   "text": "Ziba Beckett dies in Bungay, and the newspaper calls him “much respected”",
+   "line": "reeve",
+   "people": [
+    "ziba",
+    "harriet"
+   ],
+   "place": "bungay",
    "cool": true
   },
   {
@@ -2645,6 +2695,31 @@
     "fr"
    ],
    "note": "In French. Page 35 has the Savidans arriving from France in 1895 and the Duvals in 1913."
+  },
+  {
+   "title": "Ziba Beckett’s death notice",
+   "kind": "Newspaper",
+   "year": 1863,
+   "url": "http://www.foxearth.org.uk/BecclesAreaNewspapers/Miscellaneous1858-1870.html",
+   "people": [
+    "ziba",
+    "harriet",
+    "celia"
+   ],
+   "note": "The oldest newspaper mention so far. Search the page for Beckett. A second notice, that November, records his daughter Harriet."
+  },
+  {
+   "title": "The Retson Virtual Cemetery",
+   "kind": "Family tree",
+   "year": 1873,
+   "url": "https://retson.ca/retsonvirtualcemetery.pdf",
+   "people": [
+    "adamw",
+    "christian",
+    "marywy",
+    "jamesh"
+   ],
+   "note": "A descendant’s book of family graves. It gives the dates for Adam Wylie and Christian Orkney."
   }
  ],
  "questions": [
@@ -2676,5 +2751,247 @@
    "Who has old photos, letters or clippings?",
    "A phone picture of the original is perfect."
   ]
+ ],
+ "trails": [
+  {
+   "year": "1665?",
+   "title": "The Becketts of Aldeby",
+   "line": "reeve",
+   "people": [
+    "ziba"
+   ],
+   "status": "Strong lead. One link missing.",
+   "text": "Online trees follow a Beckett family in Aldeby, Norfolk, from William (1699 to 1785) back to his father Thomas, born about 1665. One tree says our Ziba was born in Aldeby in 1799. What’s missing is a record naming his parents.",
+   "next": "Find Ziba’s baptism in the Aldeby parish registers, about 1799 to 1800.",
+   "links": [
+    [
+     "William Beckett on Ancestry",
+     "https://www.ancestry.com/genealogy/records/william-beckett-24-cw5c13"
+    ],
+    [
+     "Benjamin Beckett, who married in Aldeby in 1798",
+     "https://familypedia.fandom.com/wiki/Benjamin_Beckett_(1779-1855)"
+    ]
+   ]
+  },
+  {
+   "year": "1678",
+   "title": "The Savidans of Brittany",
+   "line": "duval",
+   "people": [
+    "fr"
+   ],
+   "status": "Same surname, not a proven link.",
+   "text": "Savidan is a Breton name, found mostly around Tréguier on the north coast. French trees reach a Vincent Savidan born near there in 1678. Whether he is ours depends on finding which village Françoise’s family left in 1895.",
+   "next": "Find the family’s village on a ship list, census or homestead file from 1895.",
+   "links": [
+    [
+     "Vincent Savidan, 1678",
+     "https://gw.geneanet.org/hamety?lang=en&n=savidan&oc=20&p=vincent"
+    ],
+    [
+     "About the name",
+     "https://www.geneanet.org/nom-de-famille/SAVIDAN"
+    ]
+   ]
+  },
+  {
+   "year": "1200s",
+   "title": "Leod and Clan MacLeod",
+   "line": "reeve",
+   "people": [
+    "james",
+    "annie"
+   ],
+   "status": "Clan tradition, not a paper trail.",
+   "text": "The clan takes its name from Leod, a Norse-Gael chief of the 1200s tied to Dunvegan on Skye. Islay’s McCuaigs count themselves a branch of the clan. That is the story behind the McLeod in our names, but no records connect us person by person.",
+   "next": "A Y-DNA test of a man in the direct McLeod line could test the tradition.",
+   "links": [
+    [
+     "Clan MacLeod history",
+     "https://clanmacleod.org/about/history/"
+    ]
+   ]
+  }
+ ],
+ "journey": [
+  {
+   "when": "About 1830",
+   "line": "holliston",
+   "from": "yetholm",
+   "to": "merrickville",
+   "text": "James Houliston and Mary Wylie leave the Scottish Borders for the Ontario bush.",
+   "people": [
+    "jamesh",
+    "marywy"
+   ]
+  },
+  {
+   "when": "By 1837",
+   "line": "reeve",
+   "from": "portellen",
+   "to": "collingwood",
+   "text": "The Jardines leave Islay for new farms near Georgian Bay.",
+   "people": [
+    "andrew",
+    "isabella",
+    "johnj"
+   ]
+  },
+  {
+   "when": "By 1841",
+   "line": "reeve",
+   "from": "portellen",
+   "to": "collingwood",
+   "text": "The Gillespies follow from the same island. Fifteen years later the two families marry.",
+   "people": [
+    "dong",
+    "marymn",
+    "maryg"
+   ]
+  },
+  {
+   "when": "By 1850",
+   "line": "reeve",
+   "from": "portellen",
+   "to": "terracotta",
+   "text": "James McCuaig is in Ontario, and the family name is now McLeod.",
+   "people": [
+    "james",
+    "alexm"
+   ]
+  },
+  {
+   "when": "1880s",
+   "line": "holliston",
+   "from": "merrickville",
+   "to": "altamont",
+   "text": "The Hollistons and Mussells move west to Manitoba. Their town starts out as Musselboro.",
+   "people": [
+    "georgeh",
+    "katie"
+   ]
+  },
+  {
+   "when": "By 1884",
+   "line": "reeve",
+   "from": "bungay",
+   "to": "thornton",
+   "text": "The Reeves have left Suffolk for the edge of London. Walter Percy is born there.",
+   "people": [
+    "walter",
+    "rwreeve",
+    "celia"
+   ]
+  },
+  {
+   "when": "By 1890",
+   "line": "reeve",
+   "from": "terracotta",
+   "to": "woodlands",
+   "text": "The McLeods reach Manitoba, where Annie Belle is born.",
+   "people": [
+    "annie",
+    "alexm",
+    "sarah"
+   ]
+  },
+  {
+   "when": "1895",
+   "line": "duval",
+   "from": "france",
+   "to": "bellevue",
+   "text": "The Savidans come from France to a French-speaking farm town in Saskatchewan.",
+   "people": [
+    "fr"
+   ]
+  },
+  {
+   "when": "By 1912",
+   "line": "reeve",
+   "from": "thornton",
+   "to": "winnipeg",
+   "text": "Walter Reeve crosses the ocean and marries Annie McLeod in Winnipeg.",
+   "people": [
+    "walter",
+    "annie"
+   ]
+  },
+  {
+   "when": "1913",
+   "line": "duval",
+   "from": "france",
+   "to": "bellevue",
+   "text": "The Duvals arrive from France too. This is probably our family.",
+   "people": [
+    "jb"
+   ]
+  },
+  {
+   "when": "By 1918",
+   "line": "reeve",
+   "from": "winnipeg",
+   "to": "davis",
+   "text": "Walter and Annie raise three children on the shore of Lake Manitoba.",
+   "people": [
+    "walter",
+    "annie",
+    "rreeve"
+   ]
+  },
+  {
+   "when": "By the 1950s",
+   "line": "duval",
+   "from": "bellevue",
+   "to": "edmonton",
+   "text": "Roberta Duval leaves the farm for work in Edmonton, and meets Robert Milne.",
+   "people": [
+    "roberta",
+    "rmilne"
+   ]
+  },
+  {
+   "when": "After 1955",
+   "line": "milne",
+   "from": "edmonton",
+   "to": "gunnar",
+   "text": "Robert and Roberta live in Gunnar, a uranium town far up on Lake Athabasca.",
+   "people": [
+    "rmilne",
+    "roberta"
+   ]
+  },
+  {
+   "when": "The mining years",
+   "line": "milne",
+   "from": "gunnar",
+   "to": "lynnlake",
+   "text": "They also live in Lynn Lake, Sherritt Gordon’s nickel town.",
+   "people": [
+    "rmilne",
+    "roberta"
+   ]
+  },
+  {
+   "when": "Later",
+   "line": "milne",
+   "from": "lynnlake",
+   "to": "fortsask",
+   "text": "Then south to Fort Saskatchewan, where Lynn Lake’s nickel was refined.",
+   "people": [
+    "rmilne",
+    "roberta"
+   ]
+  },
+  {
+   "when": "1998",
+   "line": "duval",
+   "from": "fortsask",
+   "to": "olds",
+   "text": "After Robert’s death, Nana moves to Olds to be near family.",
+   "people": [
+    "roberta"
+   ]
+  }
  ]
 }
