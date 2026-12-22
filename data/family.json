@@ -747,9 +747,11 @@
    "group": "3× great-grandparents",
    "facts": [
     "Born on Islay, Scotland. Died in Terra Cotta, Ontario. No dates are given.",
-    "Recorded as James McLeod (McCuaig). His father and all four listed siblings were McCuaigs."
+    "Recorded as James McLeod (McCuaig). His father and all four listed siblings were McCuaigs.",
+    "He wasn’t alone. Another Islay family’s record says they changed McCuaig to McLeod when they arrived in Ontario in 1852.",
+    "By tradition the McCuaigs descend from a MacLeod who settled on Islay, and took a new name while in exile."
    ],
-   "source": "Clan MacLeod genealogy database",
+   "source": "Clan MacLeod genealogy database, Find a Grave and McLeod family histories",
    "line": "reeve",
    "parents": [
     "donmc",
@@ -759,7 +761,7 @@
     "place": "portellen",
     "caption": "Port Ellen on Islay, the island where James was born"
    },
-   "cool": "He is recorded as James McLeod (McCuaig). His father and siblings were all McCuaigs, and nobody knows why he changed it.",
+   "cool": "The name change, explained: McCuaigs from Islay counted themselves a branch of Clan MacLeod. Many families switched to McLeod when they reached Ontario.",
    "deceased": true,
    "link": {
     "title": "Clan MacLeod database record",
@@ -791,9 +793,11 @@
    "facts": [
     "Born January 8, 1829 on Islay, Scotland.",
     "Married Mary Gillespie in Collingwood, Ontario on March 13, 1856.",
-    "Died there September 27, 1917, aged 88."
+    "Died there September 27, 1917, aged 88.",
+    "The eldest son of Andrew Jardine.",
+    "Buried with Mary at First Presbyterian Cemetery, Collingwood. One source gives their wedding year as 1857."
    ],
-   "source": "Clan MacLeod genealogy database",
+   "source": "Clan MacLeod genealogy database, Find a Grave and Norma Gillespie’s family history site",
    "line": "reeve",
    "parents": [
     "andrew",
@@ -895,9 +899,11 @@
    "group": "4× great-grandparents",
    "facts": [
     "Born in 1800 in Dumfriesshire, Scotland.",
-    "Died July 20, 1871 in Collingwood, Ontario."
+    "Died July 20, 1871 in Collingwood, Ontario.",
+    "Islay families began settling Nottawasaga, near today’s Collingwood, around 1834. The settlement was called the Scotch Line.",
+    "A pioneer’s 1884 memoir remembers an Andrew Jardine as the township’s clerk or treasurer. It is very likely him."
    ],
-   "source": "Clan MacLeod genealogy database",
+   "source": "Clan MacLeod genealogy database and Reminiscences of a Canadian Pioneer",
    "line": "reeve",
    "born": 1800,
    "died": 1871,
@@ -909,7 +915,8 @@
    "link": {
     "title": "Clan MacLeod database record",
     "url": "https://mgd.clanmacleod.org/CMSC/D0020/I263.html"
-   }
+   },
+   "cool": "A pioneer memoir from 1884 recalls an Andrew Jardine as township clerk or treasurer in the Scotch Line settlement. It is very likely him."
   },
   "isabella": {
    "name": "Isabella Dallas",
@@ -919,7 +926,7 @@
    "facts": [
     "Born April 23, 1804 on Islay, Scotland. Her son John was born there in 1829.",
     "Died August 24, 1837, aged 33.",
-    "The database puts her death in Collingwood, but the town didn’t exist until the 1850s. The place is probably wrong, or means the area."
+    "She was among the area’s earliest settlers if the place is right. Islay families only began arriving there around 1834, and the town of Collingwood came later."
    ],
    "source": "Clan MacLeod genealogy database",
    "line": "reeve",
@@ -942,9 +949,12 @@
    "group": "4× great-grandparents",
    "facts": [
     "Born in 1810 on Islay, Scotland.",
-    "Died May 23, 1883 in Collingwood, Ontario."
+    "Died May 23, 1883 in Collingwood, Ontario.",
+    "Farmed Lot 30 on the 11th Concession of Nottawasaga, near Collingwood.",
+    "His son Alexander’s obituary says the family came to Canada in 1841. Another listing says by 1837.",
+    "Buried at First Presbyterian Cemetery, Collingwood."
    ],
-   "source": "Clan MacLeod genealogy database",
+   "source": "Clan MacLeod genealogy database and Norma Gillespie’s family history site",
    "line": "reeve",
    "born": 1810,
    "died": 1883,
@@ -966,9 +976,11 @@
    "facts": [
     "Born July 18, 1816 on Islay, Scotland.",
     "Her daughter Mary was born there in 1833, when she was 16.",
-    "Died October 2, 1892 in Collingwood, Ontario."
+    "Died October 2, 1892 in Collingwood, Ontario.",
+    "Raised 13 children, according to Norma Gillespie’s family history site.",
+    "Buried at First Presbyterian Cemetery, Collingwood."
    ],
-   "source": "Clan MacLeod genealogy database",
+   "source": "Clan MacLeod genealogy database and Norma Gillespie’s family history site",
    "line": "reeve",
    "born": 1816,
    "died": 1892,
@@ -980,7 +992,8 @@
    "link": {
     "title": "Clan MacLeod database record",
     "url": "https://mgd.clanmacleod.org/CMSC/D0023/I266.html"
-   }
+   },
+   "cool": "She left Islay with a young family, helped clear a farm in the Ontario bush, and had 13 children."
   },
   "roberta": {
    "name": "Roberta Marie Louise Milne, born Duval",
@@ -1017,13 +1030,12 @@
    "facts": [
     "Farmed at Bellevue, Saskatchewan, where his children grew up.",
     "Father of at least 11 children.",
-    "A provincial history site lists “les Duval” among families arriving in Bellevue in 1913. It is probably this family, but the page gives no first names.",
-    "The family thinks they came from Quebec, but isn’t certain.",
-    "Birthplace and parents unknown. Jean-Baptiste Duval was a common name, and many online trees feature others."
+    "Birthplace and parents unknown. Jean-Baptiste Duval was a common name, and many online trees feature others.",
+    "A Saskatchewan history says the Duval family came to Bellevue from France in 1913. That is probably this family, so France looks more likely than Quebec."
    ],
-   "source": "Roberta’s obituary, John’s obituary and Musée virtuel de la Saskatchewan",
+   "source": "Roberta’s obituary, John’s obituary and Musée virtuel de la Saskatchewan and a Saskatchewan school history of the French-speaking communities",
    "line": "duval",
-   "cool": "He and Françoise raised at least 11 children on their Bellevue farm.",
+   "cool": "He probably came straight from France in 1913, the year before the First World War. He and Françoise raised at least 11 children in Bellevue.",
    "deceased": true
   },
   "fr": {
@@ -1641,7 +1653,7 @@
   "duval": {
    "name": "Duval",
    "color": "#d9b3ff",
-   "about": "Mom’s mother. French-speaking farmers in Bellevue, Saskatchewan. The Savidans came straight from France.",
+   "about": "Mom’s mother. French-speaking farmers in Bellevue, Saskatchewan. Both the Savidans and the Duvals appear to have come straight from France.",
    "path": [
     [
      "bellevue",
@@ -1776,16 +1788,17 @@
     -80.22,
     44.5
    ],
-   "note": "Two Islay families joined here when John Jardine married Mary Gillespie in 1856.",
+   "note": "Islay families began clearing farms here around 1834, before there was a town. John Jardine and Mary Gillespie joined two of them when they married.",
    "people": [
     "johnj",
     "maryg",
     "andrew",
     "dong",
     "marymn",
-    "sarah"
+    "sarah",
+    "isabella"
    ],
-   "from": 1856,
+   "from": 1834,
    "to": 1922,
    "photo": [
     "collingwood.jpg",
@@ -1897,7 +1910,7 @@
     -105.92,
     52.78
    ],
-   "note": "A French-speaking farm community near Batoche. The Savidans came from France in 1895 and the Duvals followed in 1913.",
+   "note": "A French-speaking farm community near Batoche. The Savidans came from France in 1895, and the Duvals came from France in 1913.",
    "people": [
     "jb",
     "fr",
@@ -2095,6 +2108,18 @@
    "cool": false
   },
   {
+   "year": 1841,
+   "text": "The Gillespies leave Islay for a farm lot near Collingwood, by their son’s account",
+   "line": "reeve",
+   "people": [
+    "dong",
+    "marymn",
+    "maryg"
+   ],
+   "place": "collingwood",
+   "cool": true
+  },
+  {
    "year": 1850,
    "text": "Alexander McLeod is born in Terra Cotta, Ontario",
    "line": "reeve",
@@ -2191,13 +2216,13 @@
   },
   {
    "year": 1913,
-   "text": "The Duvals arrive in Bellevue, probably this family",
+   "text": "The Duvals arrive in Bellevue from France, probably this family",
    "line": "duval",
    "people": [
     "jb"
    ],
    "place": "bellevue",
-   "cool": false
+   "cool": true
   },
   {
    "year": 1931,
@@ -2548,6 +2573,78 @@
     "roberta"
    ],
    "note": "The mine, and the town moved there from Sherridon."
+  },
+  {
+   "title": "McCuaigs and McLeods of Islay",
+   "kind": "Story",
+   "year": 1852,
+   "url": "http://mccuaigsofislayscotland.blogspot.com/2010/10/",
+   "people": [
+    "james",
+    "donmc",
+    "alexm",
+    "annie"
+   ],
+   "note": "A family historian on why Islay McCuaigs saw themselves as McLeods, and used both names."
+  },
+  {
+   "title": "A McCuaig family that became McLeod",
+   "kind": "Grave",
+   "year": 1855,
+   "url": "https://www.findagrave.com/memorial/111709682/elizabeth-mcleod",
+   "people": [
+    "james",
+    "donmc"
+   ],
+   "note": "Not our direct line, as far as we know. Her record says the family changed its name on arriving in Ontario."
+  },
+  {
+   "title": "John Jardine and Mary Gillespie’s grave",
+   "kind": "Grave",
+   "year": 1917,
+   "url": "https://www.findagrave.com/memorial/173382153/john-jardine",
+   "people": [
+    "johnj",
+    "maryg",
+    "sarah"
+   ],
+   "note": "First Presbyterian Cemetery, Collingwood. Lists their daughter Sarah Jardine McLeod."
+  },
+  {
+   "title": "The Gillespies of Nottawasaga",
+   "kind": "Family tree",
+   "year": 1883,
+   "url": "https://normagillespie.ca/ontario-deaths-simcoe-county/",
+   "people": [
+    "dong",
+    "marymn",
+    "maryg",
+    "johnj"
+   ],
+   "note": "Deaths, burials and the 1841 crossing, pulled together by a Gillespie researcher."
+  },
+  {
+   "title": "Reminiscences of a Canadian Pioneer",
+   "kind": "Story",
+   "year": 1884,
+   "url": "https://www.fadedpage.com/link.php?file=20110327-a5.pdf",
+   "people": [
+    "andrew",
+    "johnj",
+    "isabella"
+   ],
+   "note": "A whole book, free to read, by a settler who knew the Scotch Line. It mentions Andrew Jardine and the first log shanties."
+  },
+  {
+   "title": "French settlers around Batoche",
+   "kind": "Story",
+   "year": 1913,
+   "url": "https://webtk12.sasked.gov.sk.ca/docs/francais/fransk/saskfrancais/vol2/2complete.pdf",
+   "people": [
+    "jb",
+    "fr"
+   ],
+   "note": "In French. Page 35 has the Savidans arriving from France in 1895 and the Duvals in 1913."
   }
  ],
  "questions": [
@@ -2564,16 +2661,12 @@
    "We have Robert, Pat, Ray and Jim. Was there a Keith, who died around 1991?"
   ],
   [
-   "What part of France were the Savidans from?",
-   "Brittany is the best guess from the name."
+   "What part of France were the Savidans and Duvals from?",
+   "Brittany is the best guess for the Savidans, from the name."
   ],
   [
    "Was Robert Edward Holliston born in May 1908?",
    "And did he die in Treherne in 1993? A yes confirms the whole Holliston line."
-  ],
-  [
-   "Why did the McCuaigs become McLeods?",
-   "Has anyone heard a story about it?"
   ],
   [
    "Who are the cousins, partners and kids?",
