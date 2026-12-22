@@ -701,9 +701,11 @@
     "Married Harriet Lincoln in Bungay on Christmas Day, 1823.",
     "Ziba is a name from the Old Testament.",
     "His daughter Harriet died in Lowestoft that same November, aged 28.",
-    "His parents haven’t been found. There is a strong lead in Aldeby, on the Summary page."
+    "Listed as a labourer when his son William Cobb was baptised in 1826, and as a printer when his son Ziba was baptised in 1833.",
+    "Bungay’s St Mary register has seven Beckett baptisms from 1826 to 1836: William Cobb, Matilda, George, Harriet Mary, Ziba, Harriet and Georgiana. Two entries were opened and both name Ziba and Harriet as the parents. The rest are probably theirs too.",
+    "His parents haven’t been found. His own baptism isn’t in the free transcripts for Aldeby, or under Beckett in the rest of Norfolk for 1797 to 1803."
    ],
-   "source": "Clan MacLeod genealogy database, MyHeritage and transcribed Bungay area newspapers",
+   "source": "Clan MacLeod genealogy database, MyHeritage and transcribed Bungay area newspapers and FreeREG parish register transcripts",
    "line": "reeve",
    "born": 1799,
    "died": 1863,
@@ -716,7 +718,7 @@
     "date": "December 25, 1823",
     "place": "Bungay, England"
    },
-   "cool": "His death made the newspaper in January 1863. It called him “much respected”.",
+   "cool": "Ziba was a printer in Bungay, a town known for its big book-printing works. He started out as a labourer and named a son Ziba too.",
    "deceased": true,
    "link": {
     "title": "Clan MacLeod database record",
@@ -732,7 +734,8 @@
     "Born about 1805. Died in 1881.",
     "Married Ziba Beckett in Bungay on Christmas Day, 1823.",
     "No link to Abraham Lincoln’s family has been found.",
-    "She lost her husband Ziba in January 1863 and her daughter Harriet that November."
+    "She lost her husband Ziba in January 1863 and her daughter Harriet that November.",
+    "Named as the mother in Bungay baptisms in 1826 and 1833."
    ],
    "source": "Clan MacLeod genealogy database",
    "line": "reeve",
@@ -2147,6 +2150,17 @@
    "cool": false
   },
   {
+   "year": 1833,
+   "text": "Ziba Beckett, now a printer in Bungay, baptises a son named Ziba",
+   "line": "reeve",
+   "people": [
+    "ziba",
+    "harriet"
+   ],
+   "place": "bungay",
+   "cool": false
+  },
+  {
    "year": 1841,
    "text": "The Gillespies leave Islay for a farm lot near Collingwood, by their son’s account",
    "line": "reeve",
@@ -2720,6 +2734,28 @@
     "jamesh"
    ],
    "note": "A descendant’s book of family graves. It gives the dates for Adam Wylie and Christian Orkney."
+  },
+  {
+   "title": "Baptism of Ziba’s son Ziba",
+   "kind": "Church record",
+   "year": 1833,
+   "url": "https://www.freereg.org.uk/search_records/6aace364a64459423ad09bb4/ziba-beckett-ziba-beckett-baptism-suffolk-bungay-1833-05-05",
+   "people": [
+    "ziba",
+    "harriet"
+   ],
+   "note": "St Mary, Bungay, May 5, 1833. It gives the father’s job as printer."
+  },
+  {
+   "title": "Baptism of William Cobb Beckett",
+   "kind": "Church record",
+   "year": 1826,
+   "url": "https://www.freereg.org.uk/search_records/6a731c2663bc7af4c5835157/william-cobb-beckett-william-cobb-beckett-baptism-suffolk-bungay-1826-07-17",
+   "people": [
+    "ziba",
+    "harriet"
+   ],
+   "note": "St Mary, Bungay, July 17, 1826. Ziba was a labourer then. The middle name Cobb could be a family surname worth chasing."
   }
  ],
  "questions": [
@@ -2760,17 +2796,17 @@
    "people": [
     "ziba"
    ],
-   "status": "Strong lead. One link missing.",
-   "text": "Online trees follow a Beckett family in Aldeby, Norfolk, from William (1699 to 1785) back to his father Thomas, born about 1665. One tree says our Ziba was born in Aldeby in 1799. What’s missing is a record naming his parents.",
-   "next": "Find Ziba’s baptism in the Aldeby parish registers, about 1799 to 1800.",
+   "status": "Checked in December 2026. Not proven, and weaker than it looked.",
+   "text": "Online trees follow a Beckett family in Aldeby, Norfolk, back to Thomas, born about 1665, and one tree says our Ziba was born there in 1799. The free Aldeby transcripts have dozens of Beckett entries, but no Ziba. They also make one likely father, Benjamin, very doubtful: he had a daughter baptised in April 1799.",
+   "next": "Look for Ziba in chapel registers, since many families there weren’t Church of England, and in the 1851 census, which gives his birthplace.",
    "links": [
     [
      "William Beckett on Ancestry",
      "https://www.ancestry.com/genealogy/records/william-beckett-24-cw5c13"
     ],
     [
-     "Benjamin Beckett, who married in Aldeby in 1798",
-     "https://familypedia.fandom.com/wiki/Benjamin_Beckett_(1779-1855)"
+     "Search FreeREG yourself, no account needed",
+     "https://www.freereg.org.uk/"
     ]
    ]
   },
