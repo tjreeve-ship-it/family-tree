@@ -1,0 +1,2599 @@
+{
+ "title": "Reeve and Milne family tree",
+ "people": {
+  "tyson": {
+   "name": "Tyson James McLeod Reeve",
+   "sub": "",
+   "relation": "The one who started this",
+   "group": "Tyson and his generation",
+   "facts": [
+    "Son of Tim Reeve and Louise Milne.",
+    "Brother of Rochelle, Karl and Kirk.",
+    "McLeod is his great-grandmother Annie’s maiden name, and his grandfather Robert’s middle name.",
+    "A grandson named Tyson is listed in Roberta Milne’s obituary."
+   ],
+   "source": "Tyson and Roberta’s obituary",
+   "parents": [
+    "tim",
+    "mom"
+   ]
+  },
+  "tim": {
+   "name": "Tim Reeve",
+   "sub": "Dad",
+   "relation": "Father",
+   "group": "Parents, aunts and uncles",
+   "facts": [
+    "Son of Robert Reeve and Lorna Holliston.",
+    "Brother of Michael, Andy, Jack and Robert."
+   ],
+   "source": "Tyson",
+   "line": "reeve",
+   "parents": [
+    "rreeve",
+    "lorna"
+   ]
+  },
+  "mom": {
+   "name": "Louise Milne",
+   "sub": "Mom",
+   "relation": "Mother",
+   "group": "Parents, aunts and uncles",
+   "facts": [
+    "Daughter of Robert and Roberta Milne.",
+    "Mother of Rochelle, Karl, Kirk and Tyson.",
+    "One of five children, with Kelly, Charmaine, Denise and Kevin."
+   ],
+   "source": "Tyson and Roberta’s obituary",
+   "line": "milne",
+   "parents": [
+    "rmilne",
+    "roberta"
+   ]
+  },
+  "rreeve": {
+   "name": "Robert Walter McLeod Reeve",
+   "sub": "Born 1931",
+   "relation": "Grandfather on Dad’s side",
+   "group": "Grandparents",
+   "facts": [
+    "Born in 1931 at Davis Point, Manitoba.",
+    "The youngest of three children listed for Walter and Annie.",
+    "Married Lorna Holliston in Manitoba on September 18, 1954.",
+    "Father of Tim, Michael, Andy, Jack and Robert.",
+    "His middle name McLeod came from his mother."
+   ],
+   "source": "Tyson and Clan MacLeod genealogy database",
+   "line": "reeve",
+   "parents": [
+    "walter",
+    "annie"
+   ],
+   "born": 1931,
+   "photo": {
+    "place": "winnipeg",
+    "caption": "Winnipeg, the closest city to Davis Point"
+   },
+   "wedding": {
+    "to": "lorna",
+    "date": "September 18, 1954",
+    "place": "Manitoba"
+   },
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0003/I273.html"
+   }
+  },
+  "lorna": {
+   "name": "Lorna M. Holliston",
+   "sub": "Born about 1931",
+   "relation": "Grandmother on Dad’s side",
+   "group": "Grandparents",
+   "facts": [
+    "Born about 1931 in Altamont, Manitoba.",
+    "Married Robert Reeve in Manitoba on September 18, 1954.",
+    "Mother of Tim, Michael, Andy, Jack and Robert.",
+    "Daughter of Robert Edward Holliston and Alpina Shaw."
+   ],
+   "source": "Tyson and Clan MacLeod genealogy database",
+   "line": "holliston",
+   "parents": [
+    "rhol",
+    "alpina"
+   ],
+   "born": 1931,
+   "photo": {
+    "place": "altamont",
+    "caption": "Altamont, where Lorna was born"
+   },
+   "wedding": {
+    "to": "rreeve",
+    "date": "September 18, 1954",
+    "place": "Manitoba"
+   },
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0005/I275.html"
+   }
+  },
+  "rmilne": {
+   "name": "Keith Robert Milne",
+   "sub": "1932–1991",
+   "relation": "Grandfather on Mom’s side",
+   "group": "Grandparents",
+   "facts": [
+    "Went by Robert.",
+    "Born September 4, 1932 in Edmonton, according to an Ancestry family tree.",
+    "Met Roberta Duval in Edmonton.",
+    "Worked for Sherritt Gordon, as Tyson remembers it, possibly his whole career.",
+    "Lived in Edmonton, Gunnar, Lynn Lake and Fort Saskatchewan.",
+    "Died in December 1991 in Fort Saskatchewan, before he and Roberta could retire to Olds.",
+    "The Ancestry match rests on his mother Irene Walker’s name, his middle name, and Fort Saskatchewan. The family can confirm the first name Keith."
+   ],
+   "source": "Tyson, Roberta’s obituary and an Ancestry public family tree",
+   "line": "milne",
+   "parents": [
+    "jack",
+    "irene"
+   ],
+   "born": 1932,
+   "died": 1991,
+   "photo": {
+    "place": "gunnar",
+    "caption": "The Gunnar mine. Robert and Roberta lived in its town"
+   },
+   "cool": "He lived in Gunnar, a uranium town that was the world’s top producer by 1956 and is now a ghost town.",
+   "deceased": true
+  },
+  "rhol": {
+   "name": "Robert Edward Holliston",
+   "sub": "Likely 1908–1993",
+   "relation": "Great-grandfather",
+   "group": "Great-grandparents",
+   "facts": [
+    "Father of Lorna, who was born in Altamont, Manitoba about 1931.",
+    "Very likely the Robert Holliston born in Manitoba in May 1908 to the Altamont Hollistons, who died August 1, 1993 in Treherne, Manitoba.",
+    "What fits: his name, the village, and his age. His likely father also went by Edward. What’s missing: a record naming Alpina or Lorna beside him."
+   ],
+   "source": "Tyson and Houliston Genealogy Online",
+   "line": "holliston",
+   "parents": [
+    "wmhol",
+    "verda"
+   ],
+   "born": 1908,
+   "died": 1993,
+   "photo": {
+    "place": "treherne",
+    "caption": "Treherne, where Robert died"
+   },
+   "deceased": true
+  },
+  "alpina": {
+   "name": "Margaret Alpina Shaw",
+   "sub": "“Piney”, 1910–1976",
+   "relation": "Great-grandmother",
+   "group": "Great-grandparents",
+   "facts": [
+    "Known as Piney.",
+    "Born July 6, 1910. Died December 29, 1976.",
+    "Her obituary is listed with Altamont Cemetery under Holliston, born Shaw.",
+    "The names of her parents haven’t been found."
+   ],
+   "source": "Tyson and Pembina Manitou Archive",
+   "line": "holliston",
+   "born": 1910,
+   "died": 1976,
+   "photo": {
+    "place": "altamont",
+    "caption": "Altamont, where Piney’s obituary is filed"
+   },
+   "cool": "Everyone called her Piney, from her middle name Alpina.",
+   "deceased": true
+  },
+  "wmhol": {
+   "name": "William Edmund Holliston",
+   "sub": "1863–1953",
+   "relation": "Likely great-great-grandfather",
+   "group": "Great-great-grandparents",
+   "facts": [
+    "Known as Edward.",
+    "Born September 3, 1863 in Ontario. One source says September 1864.",
+    "Married Verda Hughes on November 19, 1902.",
+    "Died March 16, 1953 in Altamont, Manitoba, aged 89.",
+    "Had at least three children: William George, Muriel (“Toots”) and Robert."
+   ],
+   "source": "Houliston Genealogy Online and Pembina Manitou Archive",
+   "line": "holliston",
+   "likely": true,
+   "parents": [
+    "georgeh",
+    "katie"
+   ],
+   "born": 1863,
+   "died": 1953,
+   "photo": {
+    "place": "altamont",
+    "caption": "Altamont, where William died"
+   },
+   "wedding": {
+    "to": "verda",
+    "date": "November 19, 1902",
+    "place": ""
+   },
+   "deceased": true
+  },
+  "verda": {
+   "name": "Alverda “Verda” Gertrude Hughes",
+   "sub": "Born 1868",
+   "relation": "Likely great-great-grandmother",
+   "group": "Great-great-grandparents",
+   "facts": [
+    "Born in August 1868 in Ontario.",
+    "Married William Edmund Holliston on November 19, 1902.",
+    "Her parents aren’t recorded."
+   ],
+   "source": "Houliston Genealogy Online",
+   "line": "holliston",
+   "likely": true,
+   "born": 1868,
+   "photo": {
+    "place": "altamont",
+    "caption": "Altamont, the family’s home"
+   },
+   "wedding": {
+    "to": "wmhol",
+    "date": "November 19, 1902",
+    "place": ""
+   },
+   "deceased": true
+  },
+  "georgeh": {
+   "name": "George Holliston",
+   "sub": "About 1835–1905",
+   "relation": "Likely 3× great-grandfather",
+   "group": "3× great-grandparents",
+   "facts": [
+    "Born about 1835 in Wolford, Ontario, near Merrickville.",
+    "Married Catherine Mussell.",
+    "Died in 1905 in Altamont, Manitoba."
+   ],
+   "source": "Houliston Genealogy Online and Ancestors of Grace Elizabeth Atkinson",
+   "line": "holliston",
+   "likely": true,
+   "parents": [
+    "jamesh",
+    "marywy"
+   ],
+   "born": 1835,
+   "died": 1905,
+   "photo": {
+    "place": "altamont",
+    "caption": "Altamont, where George died"
+   },
+   "deceased": true
+  },
+  "katie": {
+   "name": "Catherine “Katie” Mussell",
+   "sub": "About 1840–1937",
+   "relation": "Likely 3× great-grandmother",
+   "group": "3× great-grandparents",
+   "facts": [
+    "Born in Merrickville, Ontario. Sources disagree on the year: 1839 or 1842.",
+    "Died July 6, 1937 in Altamont, in her nineties.",
+    "Altamont was founded as Musselboro.",
+    "Her daughter Jemima lived to 102."
+   ],
+   "source": "Houliston Genealogy Online and Pembina Manitou Archive",
+   "line": "holliston",
+   "likely": true,
+   "born": 1842,
+   "died": 1937,
+   "photo": {
+    "place": "altamont",
+    "caption": "Altamont, first called Musselboro"
+   },
+   "cool": "Altamont was founded as Musselboro, and Katie was a Mussell. Her daughter Jemima lived to 102.",
+   "deceased": true
+  },
+  "jamesh": {
+   "name": "James Houliston",
+   "sub": "1803–1876",
+   "relation": "Likely 4× great-grandfather",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Born June 18, 1803 in the Scottish Borders. Sources disagree on Roxburgh or Duns.",
+    "Married Mary Wylie in Yetholm, Roxburghshire on June 1, 1827.",
+    "Emigrated to Ontario around 1830. His second child was born in Yetholm in 1828, and the next ones in Ontario.",
+    "Died November 2, 1876 in Merrickville, Ontario.",
+    "His name shows up as Holliston, Hollisten, Houliston, Holiston and Hawlistone."
+   ],
+   "source": "Ancestors of Grace Elizabeth Atkinson and public trees on WikiTree and Geni",
+   "line": "holliston",
+   "likely": true,
+   "parents": [
+    "adamh",
+    "agnesc"
+   ],
+   "born": 1803,
+   "died": 1876,
+   "wedding": {
+    "to": "marywy",
+    "date": "June 1, 1827",
+    "place": "Yetholm, Scotland"
+   },
+   "cool": "Records spell his name at least five ways: Holliston, Hollisten, Houliston, Holiston and Hawlistone.",
+   "deceased": true
+  },
+  "marywy": {
+   "name": "Mary Wylie",
+   "sub": "1805–1894",
+   "relation": "Likely 4× great-grandmother",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Born January 22, 1805 in Coldstream, Berwickshire, Scotland.",
+    "Married James Houliston in Yetholm on June 1, 1827.",
+    "Had at least nine children.",
+    "Died January 2, 1894 in Wolford, Ontario, aged 88."
+   ],
+   "source": "Ancestors of Grace Elizabeth Atkinson",
+   "line": "holliston",
+   "likely": true,
+   "parents": [
+    "adamw",
+    "christian"
+   ],
+   "born": 1805,
+   "died": 1894,
+   "wedding": {
+    "to": "jamesh",
+    "date": "June 1, 1827",
+    "place": "Yetholm, Scotland"
+   },
+   "deceased": true
+  },
+  "adamh": {
+   "name": "Adam Houliston",
+   "sub": "Born about 1782",
+   "relation": "Likely 5× great-grandfather",
+   "group": "5× great-grandparents",
+   "facts": [
+    "Born about 1782 in Roxburghshire, Scotland.",
+    "Married Agnes Cairns.",
+    "Father of Catherine, James, George, Agnes, Margaret and Robert.",
+    "The trail stops here. Online trees give two different sets of parents for him, so neither is shown."
+   ],
+   "source": "Roger’s Online Genealogy and WikiTree",
+   "line": "holliston",
+   "likely": true,
+   "born": 1782,
+   "cool": "The earliest birth found in the whole tree, about 1782.",
+   "deceased": true
+  },
+  "agnesc": {
+   "name": "Agnes Cairns",
+   "sub": "Born about 1786",
+   "relation": "Likely 5× great-grandmother",
+   "group": "5× great-grandparents",
+   "facts": [
+    "Born about 1786 in Roxburghshire, Scotland. One online tree says 1774.",
+    "Married Adam Houliston."
+   ],
+   "source": "Roger’s Online Genealogy and WikiTree",
+   "line": "holliston",
+   "likely": true,
+   "born": 1786,
+   "deceased": true
+  },
+  "adamw": {
+   "name": "Adam Wylie",
+   "sub": "Dates unknown",
+   "relation": "Likely 5× great-grandfather",
+   "group": "5× great-grandparents",
+   "facts": [
+    "Born in Scotland. No dates are given.",
+    "Father of Mary Wylie."
+   ],
+   "source": "Ancestors of Grace Elizabeth Atkinson",
+   "line": "holliston",
+   "likely": true,
+   "deceased": true
+  },
+  "christian": {
+   "name": "Christian Orkney",
+   "sub": "Dates unknown",
+   "relation": "Likely 5× great-grandmother",
+   "group": "5× great-grandparents",
+   "facts": [
+    "Born in Scotland. No dates are given.",
+    "Mother of Mary Wylie. Christian was a common woman’s name in Scotland."
+   ],
+   "source": "Ancestors of Grace Elizabeth Atkinson",
+   "line": "holliston",
+   "likely": true,
+   "deceased": true
+  },
+  "walter": {
+   "name": "Walter Percy Reeve",
+   "sub": "1884–1955",
+   "relation": "Great-grandfather",
+   "group": "Great-grandparents",
+   "facts": [
+    "Born January 17, 1884 in Thornton Heath, Surrey, England.",
+    "Married Annie Belle McLeod in Winnipeg on December 16, 1912.",
+    "Their children were born at Davis Point, a small place on Lake Manitoba.",
+    "Died December 10, 1955 in Winnipeg. Buried at Chapel Lawn."
+   ],
+   "source": "Tyson and Clan MacLeod genealogy database",
+   "line": "reeve",
+   "parents": [
+    "rwreeve",
+    "celia"
+   ],
+   "born": 1884,
+   "died": 1955,
+   "photo": {
+    "place": "thornton",
+    "caption": "Thornton Heath, where Walter was born"
+   },
+   "wedding": {
+    "to": "annie",
+    "date": "December 16, 1912",
+    "place": "Winnipeg, Manitoba"
+   },
+   "cool": "Walter was the Reeve who crossed the ocean. He was born in Surrey, England, and raised his children at Davis Point on Lake Manitoba.",
+   "deceased": true,
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0059/I244.html"
+   }
+  },
+  "annie": {
+   "name": "Annie Belle McLeod",
+   "sub": "1890–1958",
+   "relation": "Great-grandmother",
+   "group": "Great-grandparents",
+   "facts": [
+    "Born May 3, 1890 in Woodlands, Manitoba.",
+    "Married Walter Percy Reeve in Winnipeg on December 16, 1912.",
+    "Died July 21, 1958 in the United States. Buried at Chapel Lawn, Winnipeg.",
+    "The source of the family’s McLeod name. The database spells her first name Anne."
+   ],
+   "source": "Tyson and Clan MacLeod genealogy database",
+   "line": "reeve",
+   "parents": [
+    "alexm",
+    "sarah"
+   ],
+   "born": 1890,
+   "died": 1958,
+   "photo": {
+    "place": "winnipeg",
+    "caption": "Winnipeg, where Annie married Walter"
+   },
+   "wedding": {
+    "to": "walter",
+    "date": "December 16, 1912",
+    "place": "Winnipeg, Manitoba"
+   },
+   "cool": "The McLeod in the family names comes from her.",
+   "deceased": true,
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0060/I245.html"
+   }
+  },
+  "alexr": {
+   "name": "Alexander Jardine Reeve",
+   "sub": "Born 1918",
+   "relation": "Great-uncle",
+   "group": "Great-aunts and great-uncles",
+   "facts": [
+    "Born in 1918 at Davis Point, Manitoba.",
+    "Married Mary Elizabeth McCausland in Quebec City on March 13, 1942, in the middle of the Second World War.",
+    "Had three children.",
+    "Named after his grandparents’ families: Alexander McLeod and Sarah Jardine."
+   ],
+   "source": "Clan MacLeod genealogy database",
+   "line": "reeve",
+   "parents": [
+    "walter",
+    "annie"
+   ],
+   "born": 1918,
+   "wedding": {
+    "to": "",
+    "date": "March 13, 1942",
+    "place": "Quebec City, to Mary Elizabeth McCausland"
+   },
+   "cool": "Alexander married in Quebec City in the middle of the Second World War.",
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0057/I242.html"
+   }
+  },
+  "hazel": {
+   "name": "Hazel Celia Belle Reeve",
+   "sub": "Born 1922",
+   "relation": "Great-aunt",
+   "group": "Great-aunts and great-uncles",
+   "facts": [
+    "Born in 1922 at Davis Point, Manitoba.",
+    "Married Walter Edwin Fisher in Winnipeg on February 5, 1944.",
+    "Her middle names match her grandmother Celia and her mother Annie Belle."
+   ],
+   "source": "Clan MacLeod genealogy database",
+   "line": "reeve",
+   "parents": [
+    "walter",
+    "annie"
+   ],
+   "born": 1922,
+   "photo": {
+    "place": "winnipeg",
+    "caption": "Winnipeg, where Hazel married"
+   },
+   "wedding": {
+    "to": "",
+    "date": "February 5, 1944",
+    "place": "Winnipeg, to Walter Edwin Fisher"
+   },
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0002/I272.html"
+   }
+  },
+  "rwreeve": {
+   "name": "Robert William Reeve",
+   "sub": "Born about 1846",
+   "relation": "Great-great-grandfather",
+   "group": "Great-great-grandparents",
+   "facts": [
+    "Born about 1846 in Bungay, Suffolk, England.",
+    "Married Celia Eliza Beckett on August 28, 1871."
+   ],
+   "source": "Clan MacLeod genealogy database",
+   "line": "reeve",
+   "parents": [
+    "wreeve"
+   ],
+   "born": 1846,
+   "photo": {
+    "place": "bungay",
+    "caption": "Bungay, where Robert William was born"
+   },
+   "wedding": {
+    "to": "celia",
+    "date": "August 28, 1871",
+    "place": ""
+   },
+   "deceased": true,
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0061/I246.html"
+   }
+  },
+  "celia": {
+   "name": "Celia Eliza Beckett",
+   "sub": "Born about 1841",
+   "relation": "Great-great-grandmother",
+   "group": "Great-great-grandparents",
+   "facts": [
+    "Born about 1841 in Bungay, Suffolk, England.",
+    "Married Robert William Reeve, from the same town, on August 28, 1871."
+   ],
+   "source": "Clan MacLeod genealogy database",
+   "line": "reeve",
+   "parents": [
+    "ziba",
+    "harriet"
+   ],
+   "born": 1841,
+   "photo": {
+    "place": "bungay",
+    "caption": "Bungay, where Celia was born"
+   },
+   "wedding": {
+    "to": "rwreeve",
+    "date": "August 28, 1871",
+    "place": ""
+   },
+   "deceased": true,
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0062/I247.html"
+   }
+  },
+  "alexm": {
+   "name": "Alexander McLeod",
+   "sub": "1850–1926",
+   "relation": "Great-great-grandfather",
+   "group": "Great-great-grandparents",
+   "facts": [
+    "Born December 15, 1850 in Terra Cotta, Ontario.",
+    "Died February 22, 1926 in Winnipeg.",
+    "The database gives his wedding as December 16, 1912. That is his daughter Annie’s wedding date, so it is almost certainly a copying mistake."
+   ],
+   "source": "Clan MacLeod genealogy database",
+   "line": "reeve",
+   "parents": [
+    "james",
+    "marymc"
+   ],
+   "born": 1850,
+   "died": 1926,
+   "photo": {
+    "place": "terracotta",
+    "caption": "Terra Cotta, where Alexander was born"
+   },
+   "deceased": true,
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0039/I251.html"
+   }
+  },
+  "sarah": {
+   "name": "Sarah Jardine",
+   "sub": "1865–1954",
+   "relation": "Great-great-grandmother",
+   "group": "Great-great-grandparents",
+   "facts": [
+    "Born December 16, 1865 in Collingwood, Ontario.",
+    "Died September 30, 1954 in Winnipeg, aged 88.",
+    "She lived to see her grandson Robert married, twelve days before she died."
+   ],
+   "source": "Clan MacLeod genealogy database",
+   "line": "reeve",
+   "parents": [
+    "johnj",
+    "maryg"
+   ],
+   "born": 1865,
+   "died": 1954,
+   "photo": {
+    "place": "collingwood",
+    "caption": "Collingwood, where Sarah was born"
+   },
+   "cool": "Sarah died 12 days after her grandson Robert’s wedding in 1954. She was 88.",
+   "deceased": true,
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0040/I252.html"
+   }
+  },
+  "wreeve": {
+   "name": "William Reeve",
+   "sub": "Of Bungay",
+   "relation": "3× great-grandfather",
+   "group": "3× great-grandparents",
+   "facts": [
+    "Born in Bungay, Suffolk, England. No dates are given.",
+    "The earliest Reeve found. His wife’s name is missing."
+   ],
+   "source": "Clan MacLeod genealogy database",
+   "line": "reeve",
+   "photo": {
+    "place": "bungay",
+    "caption": "Bungay, the oldest known Reeve home"
+   },
+   "deceased": true,
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0063/I248.html"
+   }
+  },
+  "ziba": {
+   "name": "Ziba Beckett",
+   "sub": "About 1800–1863",
+   "relation": "3× great-grandfather",
+   "group": "3× great-grandparents",
+   "facts": [
+    "Born about 1800 and died about 1863, both in Bungay, Suffolk.",
+    "Married Harriet Lincoln in Bungay on Christmas Day, 1823.",
+    "Ziba is a name from the Old Testament."
+   ],
+   "source": "Clan MacLeod genealogy database",
+   "line": "reeve",
+   "born": 1800,
+   "died": 1863,
+   "photo": {
+    "place": "bungay",
+    "caption": "Bungay, where Ziba lived and died"
+   },
+   "wedding": {
+    "to": "harriet",
+    "date": "December 25, 1823",
+    "place": "Bungay, England"
+   },
+   "cool": "Ziba and Harriet married on Christmas Day, 1823.",
+   "deceased": true,
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0064/I249.html"
+   }
+  },
+  "harriet": {
+   "name": "Harriet Lincoln",
+   "sub": "About 1805–1881",
+   "relation": "3× great-grandmother",
+   "group": "3× great-grandparents",
+   "facts": [
+    "Born about 1805. Died in 1881.",
+    "Married Ziba Beckett in Bungay on Christmas Day, 1823.",
+    "No link to Abraham Lincoln’s family has been found."
+   ],
+   "source": "Clan MacLeod genealogy database",
+   "line": "reeve",
+   "born": 1805,
+   "died": 1881,
+   "photo": {
+    "place": "bungay",
+    "caption": "Bungay, where Harriet married"
+   },
+   "wedding": {
+    "to": "ziba",
+    "date": "December 25, 1823",
+    "place": "Bungay, England"
+   },
+   "cool": "A Christmas Day bride in 1823.",
+   "deceased": true,
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0038/I250.html"
+   }
+  },
+  "james": {
+   "name": "James McLeod, born McCuaig",
+   "sub": "Islay to Ontario",
+   "relation": "3× great-grandfather",
+   "group": "3× great-grandparents",
+   "facts": [
+    "Born on Islay, Scotland. Died in Terra Cotta, Ontario. No dates are given.",
+    "Recorded as James McLeod (McCuaig). His father and all four listed siblings were McCuaigs."
+   ],
+   "source": "Clan MacLeod genealogy database",
+   "line": "reeve",
+   "parents": [
+    "donmc",
+    "janet"
+   ],
+   "photo": {
+    "place": "portellen",
+    "caption": "Port Ellen on Islay, the island where James was born"
+   },
+   "cool": "He is recorded as James McLeod (McCuaig). His father and siblings were all McCuaigs, and nobody knows why he changed it.",
+   "deceased": true,
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0041/I253.html"
+   }
+  },
+  "marymc": {
+   "name": "Mary McCuick",
+   "sub": "Dates unknown",
+   "relation": "3× great-grandmother",
+   "group": "3× great-grandparents",
+   "facts": [
+    "Wife of James McLeod and mother of Alexander.",
+    "McCuick looks like it could be another spelling of McCuaig, but the database doesn’t say."
+   ],
+   "source": "Clan MacLeod genealogy database",
+   "line": "reeve",
+   "deceased": true,
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0042/I254.html"
+   }
+  },
+  "johnj": {
+   "name": "John Jardine",
+   "sub": "1829–1917",
+   "relation": "3× great-grandfather",
+   "group": "3× great-grandparents",
+   "facts": [
+    "Born January 8, 1829 on Islay, Scotland.",
+    "Married Mary Gillespie in Collingwood, Ontario on March 13, 1856.",
+    "Died there September 27, 1917, aged 88."
+   ],
+   "source": "Clan MacLeod genealogy database",
+   "line": "reeve",
+   "parents": [
+    "andrew",
+    "isabella"
+   ],
+   "born": 1829,
+   "died": 1917,
+   "photo": {
+    "place": "bowmore",
+    "caption": "Bowmore on Islay, the island where John was born"
+   },
+   "wedding": {
+    "to": "maryg",
+    "date": "March 13, 1856",
+    "place": "Collingwood, Ontario"
+   },
+   "deceased": true,
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0018/I261.html"
+   }
+  },
+  "maryg": {
+   "name": "Mary Gillespie",
+   "sub": "1833–1922",
+   "relation": "3× great-grandmother",
+   "group": "3× great-grandparents",
+   "facts": [
+    "Born May 24, 1833 on Islay, Scotland.",
+    "Married John Jardine in Collingwood, Ontario on March 13, 1856.",
+    "Died there May 22, 1922, two days before her 89th birthday."
+   ],
+   "source": "Clan MacLeod genealogy database",
+   "line": "reeve",
+   "parents": [
+    "dong",
+    "marymn"
+   ],
+   "born": 1833,
+   "died": 1922,
+   "photo": {
+    "place": "bowmore",
+    "caption": "Bowmore on Islay, the island where Mary was born"
+   },
+   "wedding": {
+    "to": "johnj",
+    "date": "March 13, 1856",
+    "place": "Collingwood, Ontario"
+   },
+   "cool": "Mary and John were both born on Islay, and married an ocean away in Ontario.",
+   "deceased": true,
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0019/I262.html"
+   }
+  },
+  "donmc": {
+   "name": "Donald McCuaig",
+   "sub": "Of Islay",
+   "relation": "4× great-grandfather",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Born on Islay, Scotland. No dates are given.",
+    "Father of Catherine, Anne, James, Peter and Alexander."
+   ],
+   "source": "Clan MacLeod genealogy database",
+   "line": "reeve",
+   "photo": {
+    "place": "portellen",
+    "caption": "Port Ellen on Islay, the family’s island"
+   },
+   "deceased": true,
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0043/I255.html"
+   }
+  },
+  "janet": {
+   "name": "Janet McDougall",
+   "sub": "Dates unknown",
+   "relation": "4× great-grandmother",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Wife of Donald McCuaig.",
+    "Mother of Catherine, Anne, James, Peter and Alexander."
+   ],
+   "source": "Clan MacLeod genealogy database",
+   "line": "reeve",
+   "deceased": true,
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0044/I256.html"
+   }
+  },
+  "andrew": {
+   "name": "Andrew Jardine",
+   "sub": "1800–1871",
+   "relation": "4× great-grandfather",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Born in 1800 in Dumfriesshire, Scotland.",
+    "Died July 20, 1871 in Collingwood, Ontario."
+   ],
+   "source": "Clan MacLeod genealogy database",
+   "line": "reeve",
+   "born": 1800,
+   "died": 1871,
+   "photo": {
+    "place": "collingwood",
+    "caption": "Collingwood, where Andrew died"
+   },
+   "deceased": true,
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0020/I263.html"
+   }
+  },
+  "isabella": {
+   "name": "Isabella Dallas",
+   "sub": "1804–1837",
+   "relation": "4× great-grandmother",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Born April 23, 1804 on Islay, Scotland. Her son John was born there in 1829.",
+    "Died August 24, 1837, aged 33.",
+    "The database puts her death in Collingwood, but the town didn’t exist until the 1850s. The place is probably wrong, or means the area."
+   ],
+   "source": "Clan MacLeod genealogy database",
+   "line": "reeve",
+   "born": 1804,
+   "died": 1837,
+   "photo": {
+    "place": "portellen",
+    "caption": "Port Ellen on Islay, the island where Isabella was born"
+   },
+   "deceased": true,
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0021/I264.html"
+   }
+  },
+  "dong": {
+   "name": "Donald Gillespie",
+   "sub": "1810–1883",
+   "relation": "4× great-grandfather",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Born in 1810 on Islay, Scotland.",
+    "Died May 23, 1883 in Collingwood, Ontario."
+   ],
+   "source": "Clan MacLeod genealogy database",
+   "line": "reeve",
+   "born": 1810,
+   "died": 1883,
+   "photo": {
+    "place": "collingwood",
+    "caption": "Collingwood, where Donald died"
+   },
+   "deceased": true,
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0022/I265.html"
+   }
+  },
+  "marymn": {
+   "name": "Mary MacNeill",
+   "sub": "1816–1892",
+   "relation": "4× great-grandmother",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Born July 18, 1816 on Islay, Scotland.",
+    "Her daughter Mary was born there in 1833, when she was 16.",
+    "Died October 2, 1892 in Collingwood, Ontario."
+   ],
+   "source": "Clan MacLeod genealogy database",
+   "line": "reeve",
+   "born": 1816,
+   "died": 1892,
+   "photo": {
+    "place": "collingwood",
+    "caption": "Collingwood, where Mary died"
+   },
+   "deceased": true,
+   "link": {
+    "title": "Clan MacLeod database record",
+    "url": "https://mgd.clanmacleod.org/CMSC/D0023/I266.html"
+   }
+  },
+  "roberta": {
+   "name": "Roberta Marie Louise Milne, born Duval",
+   "sub": "Nana, 1931–2021",
+   "relation": "Nana, on Mom’s side",
+   "group": "Grandparents",
+   "facts": [
+    "Born May 9, 1931 in Bellevue, Saskatchewan. Died June 17, 2021 in Olds, Alberta, aged 90.",
+    "The tenth child of Jean-Baptiste Duval and Françoise Savidan, raised on the family farm in a French-speaking community.",
+    "Moved to Edmonton for work and met Robert there.",
+    "Had five children and 13 grandchildren.",
+    "Active in her church, where she met many of her friends."
+   ],
+   "source": "Roberta’s obituary",
+   "line": "duval",
+   "parents": [
+    "jb",
+    "fr"
+   ],
+   "born": 1931,
+   "died": 2021,
+   "photo": {
+    "place": "olds",
+    "caption": "Olds, where Nana made her home"
+   },
+   "cool": "The tenth child on a prairie farm. When Robert died before their planned move to Olds, she went anyway.",
+   "deceased": true
+  },
+  "jb": {
+   "name": "Jean-Baptiste Duval",
+   "sub": "Great-grandfather",
+   "relation": "Great-grandfather",
+   "group": "Great-grandparents",
+   "facts": [
+    "Farmed at Bellevue, Saskatchewan, where his children grew up.",
+    "Father of at least 11 children.",
+    "A provincial history site lists “les Duval” among families arriving in Bellevue in 1913. It is probably this family, but the page gives no first names.",
+    "The family thinks they came from Quebec, but isn’t certain.",
+    "Birthplace and parents unknown. Jean-Baptiste Duval was a common name, and many online trees feature others."
+   ],
+   "source": "Roberta’s obituary, John’s obituary and Musée virtuel de la Saskatchewan",
+   "line": "duval",
+   "cool": "He and Françoise raised at least 11 children on their Bellevue farm.",
+   "deceased": true
+  },
+  "fr": {
+   "name": "Françoise Savidan",
+   "sub": "Married name Duval",
+   "relation": "Great-grandmother",
+   "group": "Great-grandparents",
+   "facts": [
+    "Louise remembers her maiden name as Savidan.",
+    "A provincial history names two families who came to Bellevue from France in 1895: the Guigons and the Savidans. She very likely belongs to that family.",
+    "Savidan is a Breton name. Family trees in France cluster it in Côtes-d’Armor, on Brittany’s north coast.",
+    "Mother of at least 11 children.",
+    "One obituary calls her Françoise, the other Francine."
+   ],
+   "source": "Louise, both obituaries and Musée virtuel de la Saskatchewan",
+   "line": "duval",
+   "cool": "The Savidans were one of only two families to come to Bellevue straight from France in 1895.",
+   "deceased": true
+  },
+  "john": {
+   "name": "Jean-Baptiste “John” Duval",
+   "sub": "1933–2014",
+   "relation": "Great-uncle",
+   "group": "Great-aunts and great-uncles",
+   "facts": [
+    "Born November 25, 1933 in Bellevue. Died June 16, 2014 in The Pas, Manitoba.",
+    "Roberta was the tenth child and he was born after her. If the 11 named children are all of them, John was the baby of the family.",
+    "Remembered as a hard worker who could fix nearly anything, and for greeting people he liked with “Hi Boo Boo!”",
+    "Loved gardening and walking his dog, Bijou.",
+    "Father of Micheline, Paul and Greg."
+   ],
+   "source": "John’s obituary",
+   "line": "duval",
+   "parents": [
+    "jb",
+    "fr"
+   ],
+   "born": 1933,
+   "died": 2014,
+   "photo": {
+    "place": "thepas",
+    "caption": "The Pas, where John lived his last years"
+   },
+   "cool": "He greeted people he liked with “Hi Boo Boo!”",
+   "deceased": true
+  },
+  "dMargaret": {
+   "name": "Margaret Duval",
+   "sub": "Died before 2014",
+   "relation": "Great-aunt",
+   "group": "Great-aunts and great-uncles",
+   "facts": [
+    "Child of Jean-Baptiste and Françoise Duval of Bellevue.",
+    "Had already died when John’s obituary was written in June 2014.",
+    "Shown under her birth name. A married name isn’t given."
+   ],
+   "source": "John’s obituary and Roberta’s obituary",
+   "line": "duval",
+   "parents": [
+    "jb",
+    "fr"
+   ],
+   "deceased": true
+  },
+  "dMaurice": {
+   "name": "Maurice Duval",
+   "sub": "Died before 2014",
+   "relation": "Great-uncle",
+   "group": "Great-aunts and great-uncles",
+   "facts": [
+    "Child of Jean-Baptiste and Françoise Duval of Bellevue.",
+    "Had already died when John’s obituary was written in June 2014."
+   ],
+   "source": "John’s obituary and Roberta’s obituary",
+   "line": "duval",
+   "parents": [
+    "jb",
+    "fr"
+   ],
+   "deceased": true
+  },
+  "dJean": {
+   "name": "Jean Duval",
+   "sub": "Died before 2014",
+   "relation": "Great-uncle",
+   "group": "Great-aunts and great-uncles",
+   "facts": [
+    "Child of Jean-Baptiste and Françoise Duval of Bellevue.",
+    "Had already died when John’s obituary was written in June 2014."
+   ],
+   "source": "John’s obituary and Roberta’s obituary",
+   "line": "duval",
+   "parents": [
+    "jb",
+    "fr"
+   ],
+   "deceased": true
+  },
+  "dSimone": {
+   "name": "Simone Duval",
+   "sub": "Died before 2014",
+   "relation": "Great-aunt",
+   "group": "Great-aunts and great-uncles",
+   "facts": [
+    "Child of Jean-Baptiste and Françoise Duval of Bellevue.",
+    "Had already died when John’s obituary was written in June 2014.",
+    "Shown under her birth name. A married name isn’t given."
+   ],
+   "source": "John’s obituary and Roberta’s obituary",
+   "line": "duval",
+   "parents": [
+    "jb",
+    "fr"
+   ],
+   "deceased": true
+  },
+  "dTherese": {
+   "name": "Thérèse Duval",
+   "sub": "Died before 2014",
+   "relation": "Great-aunt",
+   "group": "Great-aunts and great-uncles",
+   "facts": [
+    "Child of Jean-Baptiste and Françoise Duval of Bellevue.",
+    "Had already died when John’s obituary was written in June 2014.",
+    "Shown under her birth name. A married name isn’t given."
+   ],
+   "source": "John’s obituary and Roberta’s obituary",
+   "line": "duval",
+   "parents": [
+    "jb",
+    "fr"
+   ],
+   "deceased": true
+  },
+  "dDenise": {
+   "name": "Denise Duval",
+   "sub": "Died before 2014",
+   "relation": "Great-aunt",
+   "group": "Great-aunts and great-uncles",
+   "facts": [
+    "Child of Jean-Baptiste and Françoise Duval of Bellevue.",
+    "Had already died when John’s obituary was written in June 2014.",
+    "Shown under her birth name. A married name isn’t given."
+   ],
+   "source": "John’s obituary and Roberta’s obituary",
+   "line": "duval",
+   "parents": [
+    "jb",
+    "fr"
+   ],
+   "deceased": true
+  },
+  "dHenri": {
+   "name": "Henri Duval",
+   "sub": "Died before 2014",
+   "relation": "Great-uncle",
+   "group": "Great-aunts and great-uncles",
+   "facts": [
+    "Child of Jean-Baptiste and Françoise Duval of Bellevue.",
+    "Had already died when John’s obituary was written in June 2014."
+   ],
+   "source": "John’s obituary and Roberta’s obituary",
+   "line": "duval",
+   "parents": [
+    "jb",
+    "fr"
+   ],
+   "deceased": true
+  },
+  "helene": {
+   "name": "Hélène Griffin",
+   "sub": "Born Duval",
+   "relation": "Great-aunt",
+   "group": "Great-aunts and great-uncles",
+   "facts": [
+    "Daughter of Jean-Baptiste and Françoise Duval of Bellevue.",
+    "Named as a surviving sister in both the 2014 and 2021 obituaries."
+   ],
+   "source": "John’s obituary and Roberta’s obituary",
+   "line": "duval",
+   "parents": [
+    "jb",
+    "fr"
+   ]
+  },
+  "jeanne": {
+   "name": "Jeanne Leakos",
+   "sub": "Born Duval",
+   "relation": "Great-aunt",
+   "group": "Great-aunts and great-uncles",
+   "facts": [
+    "Daughter of Jean-Baptiste and Françoise Duval of Bellevue.",
+    "Named as a surviving sister in both the 2014 and 2021 obituaries."
+   ],
+   "source": "John’s obituary and Roberta’s obituary",
+   "line": "duval",
+   "parents": [
+    "jb",
+    "fr"
+   ]
+  },
+  "mKelly": {
+   "name": "Kelly",
+   "sub": "Spouse: Debbi",
+   "relation": "Aunt or uncle",
+   "group": "Parents, aunts and uncles",
+   "facts": [
+    "Child of Robert and Roberta Milne.",
+    "Partner named in the 2021 obituary: Debbi."
+   ],
+   "source": "Roberta’s obituary",
+   "line": "milne",
+   "parents": [
+    "rmilne",
+    "roberta"
+   ]
+  },
+  "mCharmaine": {
+   "name": "Charmaine",
+   "sub": "Spouse: Alain",
+   "relation": "Aunt",
+   "group": "Parents, aunts and uncles",
+   "facts": [
+    "Child of Robert and Roberta Milne.",
+    "Partner named in the 2021 obituary: Alain."
+   ],
+   "source": "Roberta’s obituary",
+   "line": "milne",
+   "parents": [
+    "rmilne",
+    "roberta"
+   ]
+  },
+  "mDenise": {
+   "name": "Denise",
+   "sub": "Spouse: Karmen",
+   "relation": "Aunt",
+   "group": "Parents, aunts and uncles",
+   "facts": [
+    "Child of Robert and Roberta Milne.",
+    "Partner named in the 2021 obituary: Karmen."
+   ],
+   "source": "Roberta’s obituary",
+   "line": "milne",
+   "parents": [
+    "rmilne",
+    "roberta"
+   ]
+  },
+  "mKevin": {
+   "name": "Kevin",
+   "sub": "Spouse: Alana",
+   "relation": "Uncle",
+   "group": "Parents, aunts and uncles",
+   "facts": [
+    "Child of Robert and Roberta Milne.",
+    "Partner named in the 2021 obituary: Alana."
+   ],
+   "source": "Roberta’s obituary",
+   "line": "milne",
+   "parents": [
+    "rmilne",
+    "roberta"
+   ]
+  },
+  "gRochelle": {
+   "name": "Rochelle",
+   "sub": "",
+   "relation": "Tyson, Karl and Kirk’s sister",
+   "group": "Tyson and his generation",
+   "facts": [
+    "Child of Tim Reeve and Louise Milne.",
+    "Named in Roberta Milne’s obituary as one of 13 grandchildren."
+   ],
+   "source": "Tyson and Roberta’s obituary",
+   "parents": [
+    "tim",
+    "mom"
+   ]
+  },
+  "gKarl": {
+   "name": "Karl",
+   "sub": "",
+   "relation": "Rochelle and Tyson’s brother",
+   "group": "Tyson and his generation",
+   "facts": [
+    "Child of Tim Reeve and Louise Milne.",
+    "Named in Roberta Milne’s obituary as one of 13 grandchildren."
+   ],
+   "source": "Tyson and Roberta’s obituary",
+   "parents": [
+    "tim",
+    "mom"
+   ]
+  },
+  "gKirk": {
+   "name": "Kirk",
+   "sub": "",
+   "relation": "Rochelle and Tyson’s brother",
+   "group": "Tyson and his generation",
+   "facts": [
+    "Child of Tim Reeve and Louise Milne.",
+    "Named in Roberta Milne’s obituary as one of 13 grandchildren."
+   ],
+   "source": "Tyson and Roberta’s obituary",
+   "parents": [
+    "tim",
+    "mom"
+   ]
+  },
+  "rMichael": {
+   "name": "Michael Reeve",
+   "sub": "Uncle",
+   "relation": "Uncle",
+   "group": "Parents, aunts and uncles",
+   "facts": [
+    "Son of Robert Reeve and Lorna Holliston. Tim’s brother.",
+    "Partner and children to be added."
+   ],
+   "source": "Tyson",
+   "line": "reeve",
+   "parents": [
+    "rreeve",
+    "lorna"
+   ]
+  },
+  "rAndy": {
+   "name": "Andy Reeve",
+   "sub": "Uncle",
+   "relation": "Uncle",
+   "group": "Parents, aunts and uncles",
+   "facts": [
+    "Son of Robert Reeve and Lorna Holliston. Tim’s brother.",
+    "Partner and children to be added."
+   ],
+   "source": "Tyson",
+   "line": "reeve",
+   "parents": [
+    "rreeve",
+    "lorna"
+   ]
+  },
+  "rJack": {
+   "name": "Jack Reeve",
+   "sub": "Uncle",
+   "relation": "Uncle",
+   "group": "Parents, aunts and uncles",
+   "facts": [
+    "Son of Robert Reeve and Lorna Holliston. Tim’s brother.",
+    "Partner and children to be added."
+   ],
+   "source": "Tyson",
+   "line": "reeve",
+   "parents": [
+    "rreeve",
+    "lorna"
+   ]
+  },
+  "rRobert": {
+   "name": "Robert Reeve",
+   "sub": "Uncle",
+   "relation": "Uncle",
+   "group": "Parents, aunts and uncles",
+   "facts": [
+    "Son of Robert Reeve and Lorna Holliston. Tim’s brother.",
+    "Partner and children to be added."
+   ],
+   "source": "Tyson",
+   "line": "reeve",
+   "parents": [
+    "rreeve",
+    "lorna"
+   ]
+  },
+  "pat": {
+   "name": "Pat Milne",
+   "sub": "Sibling of Robert Milne",
+   "relation": "Great-aunt or great-uncle",
+   "group": "Great-aunts and great-uncles",
+   "facts": [
+    "Sibling of Robert Milne. There was at least one more, whose name is missing."
+   ],
+   "source": "Tyson, from memory",
+   "line": "milne",
+   "parents": [
+    "jack",
+    "irene"
+   ]
+  },
+  "ray": {
+   "name": "Ray Milne",
+   "sub": "Sibling of Robert Milne",
+   "relation": "Great-uncle",
+   "group": "Great-aunts and great-uncles",
+   "facts": [
+    "Sibling of Robert Milne. There was at least one more, whose name is missing."
+   ],
+   "source": "Tyson, from memory",
+   "line": "milne",
+   "parents": [
+    "jack",
+    "irene"
+   ]
+  },
+  "jim": {
+   "name": "Jim Milne",
+   "sub": "Sibling of Robert Milne",
+   "relation": "Great-uncle",
+   "group": "Great-aunts and great-uncles",
+   "facts": [
+    "Sibling of Robert Milne. There was at least one more, whose name is missing."
+   ],
+   "source": "Tyson, from memory",
+   "line": "milne",
+   "parents": [
+    "jack",
+    "irene"
+   ]
+  },
+  "gBrett": {
+   "name": "Brett",
+   "sub": "Grandchild of Roberta",
+   "relation": "First cousin",
+   "group": "Tyson and his generation",
+   "facts": [
+    "Grandchild of Robert and Roberta Milne.",
+    "The obituary lists the 13 grandchildren together without naming their parents."
+   ],
+   "source": "Roberta’s obituary"
+  },
+  "gNoah": {
+   "name": "Noah",
+   "sub": "Grandchild of Roberta",
+   "relation": "First cousin",
+   "group": "Tyson and his generation",
+   "facts": [
+    "Grandchild of Robert and Roberta Milne.",
+    "The obituary lists the 13 grandchildren together without naming their parents."
+   ],
+   "source": "Roberta’s obituary"
+  },
+  "gMelissa": {
+   "name": "Melissa",
+   "sub": "Grandchild of Roberta",
+   "relation": "First cousin",
+   "group": "Tyson and his generation",
+   "facts": [
+    "Grandchild of Robert and Roberta Milne.",
+    "The obituary lists the 13 grandchildren together without naming their parents."
+   ],
+   "source": "Roberta’s obituary"
+  },
+  "gKeony": {
+   "name": "Keony",
+   "sub": "Grandchild of Roberta",
+   "relation": "First cousin",
+   "group": "Tyson and his generation",
+   "facts": [
+    "Grandchild of Robert and Roberta Milne.",
+    "The obituary lists the 13 grandchildren together without naming their parents."
+   ],
+   "source": "Roberta’s obituary"
+  },
+  "gShayleen": {
+   "name": "Shayleen",
+   "sub": "Grandchild of Roberta",
+   "relation": "First cousin",
+   "group": "Tyson and his generation",
+   "facts": [
+    "Grandchild of Robert and Roberta Milne.",
+    "The obituary lists the 13 grandchildren together without naming their parents."
+   ],
+   "source": "Roberta’s obituary"
+  },
+  "gGracie": {
+   "name": "Gracie",
+   "sub": "Grandchild of Roberta",
+   "relation": "First cousin",
+   "group": "Tyson and his generation",
+   "facts": [
+    "Grandchild of Robert and Roberta Milne.",
+    "The obituary lists the 13 grandchildren together without naming their parents."
+   ],
+   "source": "Roberta’s obituary"
+  },
+  "gKeegan": {
+   "name": "Keegan",
+   "sub": "Grandchild of Roberta",
+   "relation": "First cousin",
+   "group": "Tyson and his generation",
+   "facts": [
+    "Grandchild of Robert and Roberta Milne.",
+    "The obituary lists the 13 grandchildren together without naming their parents."
+   ],
+   "source": "Roberta’s obituary"
+  },
+  "gKieran": {
+   "name": "Kieran",
+   "sub": "Grandchild of Roberta",
+   "relation": "First cousin",
+   "group": "Tyson and his generation",
+   "facts": [
+    "Grandchild of Robert and Roberta Milne.",
+    "The obituary lists the 13 grandchildren together without naming their parents."
+   ],
+   "source": "Roberta’s obituary"
+  },
+  "gMerrin": {
+   "name": "Merrin",
+   "sub": "Grandchild of Roberta",
+   "relation": "First cousin",
+   "group": "Tyson and his generation",
+   "facts": [
+    "Grandchild of Robert and Roberta Milne.",
+    "The obituary lists the 13 grandchildren together without naming their parents."
+   ],
+   "source": "Roberta’s obituary"
+  },
+  "jack": {
+   "name": "John Peter “Jack” Milne",
+   "sub": "1885–1964",
+   "relation": "Great-grandfather",
+   "group": "Great-grandparents",
+   "source": "Louise, December 2026, and an Ancestry public family tree",
+   "facts": [
+    "Known as Jack. Louise remembers her grandparents as Jack Milne and Irene Walker.",
+    "An Ancestry family tree lists John Peter Milne, 1885 to 1964, married to Helen Anna Irene Walker, with a son born in Edmonton in 1932.",
+    "Father of Robert, Pat, Ray, Jim and at least one more.",
+    "His parents and birthplace haven’t been found."
+   ],
+   "line": "milne",
+   "born": 1885,
+   "died": 1964,
+   "photo": {
+    "place": "edmonton",
+    "caption": "Edmonton, where Jack’s family lived"
+   },
+   "deceased": true
+  },
+  "irene": {
+   "name": "Helen Anna Irene Walker",
+   "sub": "1904–1978",
+   "relation": "Great-grandmother",
+   "group": "Great-grandparents",
+   "source": "Louise, December 2026, and an Ancestry public family tree",
+   "facts": [
+    "Known as Irene.",
+    "Married Jack Milne, who was 19 years older by the years listed.",
+    "Mother of Robert, Pat, Ray, Jim and at least one more.",
+    "Her parents haven’t been found."
+   ],
+   "line": "milne",
+   "born": 1904,
+   "died": 1978,
+   "photo": {
+    "place": "edmonton",
+    "caption": "Edmonton, where Irene’s family lived"
+   },
+   "deceased": true
+  }
+ },
+ "lines": {
+  "reeve": {
+   "name": "Reeve",
+   "color": "#8cc8ff",
+   "about": "Dad’s father. English Reeves and Becketts from Suffolk, joined with McLeods, Jardines and Gillespies from the Scottish island of Islay.",
+   "path": [
+    [
+     "bungay",
+     "thornton",
+     "winnipeg",
+     "davis"
+    ],
+    [
+     "portellen",
+     "terracotta",
+     "woodlands",
+     "winnipeg"
+    ],
+    [
+     "portellen",
+     "collingwood",
+     "winnipeg"
+    ]
+   ]
+  },
+  "holliston": {
+   "name": "Holliston",
+   "color": "#ff9f80",
+   "about": "Dad’s mother. Houlistons from the Scottish Borders who farmed in Ontario, then settled in Altamont, Manitoba.",
+   "path": [
+    [
+     "yetholm",
+     "merrickville",
+     "altamont",
+     "treherne"
+    ]
+   ]
+  },
+  "milne": {
+   "name": "Milne",
+   "color": "#ffd66b",
+   "about": "Mom’s father. Jack Milne and Irene Walker’s family in Edmonton, then a life in northern mining towns.",
+   "path": [
+    [
+     "edmonton",
+     "gunnar",
+     "lynnlake",
+     "fortsask",
+     "olds"
+    ]
+   ]
+  },
+  "duval": {
+   "name": "Duval",
+   "color": "#d9b3ff",
+   "about": "Mom’s mother. French-speaking farmers in Bellevue, Saskatchewan. The Savidans came straight from France.",
+   "path": [
+    [
+     "bellevue",
+     "edmonton"
+    ]
+   ]
+  }
+ },
+ "places": {
+  "bungay": {
+   "name": "Bungay, Suffolk",
+   "at": [
+    1.44,
+    52.46
+   ],
+   "note": "A market town in eastern England. The oldest known home of the Reeves and Becketts.",
+   "people": [
+    "wreeve",
+    "rwreeve",
+    "celia",
+    "ziba",
+    "harriet"
+   ],
+   "from": 1800,
+   "to": 1871,
+   "photo": [
+    "bungay.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/7/71/Bungay_-_Market_Cross.jpg",
+    "Keith Evans, CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:Bungay_-_Market_Cross.jpg"
+   ]
+  },
+  "thornton": {
+   "name": "Thornton Heath, Surrey",
+   "at": [
+    -0.1,
+    51.4
+   ],
+   "note": "Walter Percy Reeve was born here in 1884. Today it is part of south London.",
+   "people": [
+    "walter"
+   ],
+   "from": 1884,
+   "to": 1884,
+   "photo": [
+    "thornton.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/e/e2/High_Street%2C_Thornton_Heath_-_geograph.org.uk_-_605910.jpg",
+    "Danny Robinson, CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:High_Street,_Thornton_Heath_-_geograph.org.uk_-_605910.jpg"
+   ]
+  },
+  "portellen": {
+   "name": "Islay, Scotland",
+   "at": [
+    -6.19,
+    55.68
+   ],
+   "note": "Home island of the McCuaigs, Gillespies, MacNeills, Dallases and Jardines. The records say Islay but not which village.",
+   "people": [
+    "donmc",
+    "james",
+    "isabella",
+    "johnj",
+    "maryg",
+    "dong",
+    "marymn"
+   ],
+   "from": 1804,
+   "to": 1833,
+   "photo": [
+    "portellen.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/9/9d/Port_Ellen%2C_Islay.jpg",
+    "J M Briscoe, CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:Port_Ellen,_Islay.jpg"
+   ]
+  },
+  "yetholm": {
+   "name": "Yetholm, Scotland",
+   "at": [
+    -2.28,
+    55.55
+   ],
+   "note": "James Houliston and Mary Wylie married in this village beside the English border in 1827.",
+   "people": [
+    "jamesh",
+    "marywy",
+    "adamh",
+    "agnesc"
+   ],
+   "from": 1782,
+   "to": 1828
+  },
+  "merrickville": {
+   "name": "Merrickville, Ontario",
+   "at": [
+    -75.84,
+    44.92
+   ],
+   "note": "The Hollistons settled around Wolford and Merrickville, on the Rideau Canal, by the early 1830s.",
+   "people": [
+    "jamesh",
+    "marywy",
+    "georgeh",
+    "katie"
+   ],
+   "from": 1833,
+   "to": 1894
+  },
+  "terracotta": {
+   "name": "Terra Cotta, Ontario",
+   "at": [
+    -79.94,
+    43.71
+   ],
+   "note": "James McLeod settled here from Islay. His son Alexander was born here in 1850.",
+   "people": [
+    "james",
+    "alexm"
+   ],
+   "from": 1850,
+   "to": 1850,
+   "photo": [
+    "terracotta.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ef/Terra_Cotta_Conservation_Area_%28332038813%29.jpg",
+    "Ken Mist, CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Terra_Cotta_Conservation_Area_(332038813).jpg"
+   ]
+  },
+  "collingwood": {
+   "name": "Collingwood, Ontario",
+   "at": [
+    -80.22,
+    44.5
+   ],
+   "note": "Two Islay families joined here when John Jardine married Mary Gillespie in 1856.",
+   "people": [
+    "johnj",
+    "maryg",
+    "andrew",
+    "dong",
+    "marymn",
+    "sarah"
+   ],
+   "from": 1856,
+   "to": 1922,
+   "photo": [
+    "collingwood.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/e/e3/Hurontario_St_at_Ontario_St_in_Downtown_Collingwood_2025.jpg",
+    "Canmenwalker, CC BY 4.0",
+    "https://commons.wikimedia.org/wiki/File:Hurontario_St_at_Ontario_St_in_Downtown_Collingwood_2025.jpg"
+   ]
+  },
+  "woodlands": {
+   "name": "Woodlands, Manitoba",
+   "at": [
+    -97.66,
+    50.21
+   ],
+   "note": "Annie Belle McLeod was born here in 1890.",
+   "people": [
+    "annie"
+   ],
+   "from": 1890,
+   "to": 1890
+  },
+  "winnipeg": {
+   "name": "Winnipeg, Manitoba",
+   "at": [
+    -97.14,
+    49.9
+   ],
+   "note": "Walter and Annie married here in 1912, and both are buried at Chapel Lawn.",
+   "people": [
+    "walter",
+    "annie",
+    "alexm",
+    "sarah",
+    "hazel"
+   ],
+   "from": 1912,
+   "to": 1958,
+   "photo": [
+    "winnipeg.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/9/96/Winnipeg%2C_Manitoba.jpg",
+    "Quintin Soloviev, CC BY 4.0",
+    "https://commons.wikimedia.org/wiki/File:Winnipeg,_Manitoba.jpg"
+   ]
+  },
+  "davis": {
+   "name": "Davis Point, Manitoba",
+   "at": [
+    -98.73,
+    51.35
+   ],
+   "note": "A small spot on Lake Manitoba where Alexander, Hazel and Robert Reeve were born.",
+   "people": [
+    "walter",
+    "annie",
+    "alexr",
+    "hazel",
+    "rreeve"
+   ],
+   "from": 1918,
+   "to": 1931
+  },
+  "altamont": {
+   "name": "Altamont, Manitoba",
+   "at": [
+    -98.5,
+    49.4
+   ],
+   "note": "Founded in 1884 as Musselboro. The Hollistons lived here for generations, and Lorna was born here.",
+   "people": [
+    "georgeh",
+    "katie",
+    "wmhol",
+    "verda",
+    "rhol",
+    "alpina",
+    "lorna"
+   ],
+   "from": 1884,
+   "to": 1953,
+   "photo": [
+    "altamont.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/f/f6/Altamont_Mb.jpg",
+    "Masterhatch, CC0",
+    "https://commons.wikimedia.org/wiki/File:Altamont_Mb.jpg"
+   ]
+  },
+  "treherne": {
+   "name": "Treherne, Manitoba",
+   "at": [
+    -98.7,
+    49.63
+   ],
+   "note": "Robert Holliston most likely died here in 1993.",
+   "people": [
+    "rhol"
+   ],
+   "from": 1993,
+   "to": 1993,
+   "photo": [
+    "treherne.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/6/63/Treherne_welcome_sign_Hwy_2.jpg",
+    "Masterhatch, CC0",
+    "https://commons.wikimedia.org/wiki/File:Treherne_welcome_sign_Hwy_2.jpg"
+   ]
+  },
+  "bellevue": {
+   "name": "Bellevue, Saskatchewan",
+   "at": [
+    -105.92,
+    52.78
+   ],
+   "note": "A French-speaking farm community near Batoche. The Savidans came from France in 1895 and the Duvals followed in 1913.",
+   "people": [
+    "jb",
+    "fr",
+    "roberta",
+    "john"
+   ],
+   "from": 1895,
+   "to": 1933
+  },
+  "edmonton": {
+   "name": "Edmonton, Alberta",
+   "at": [
+    -113.49,
+    53.55
+   ],
+   "note": "Robert Milne was born here, and met Roberta Duval here when she came for work.",
+   "people": [
+    "jack",
+    "irene",
+    "rmilne",
+    "roberta"
+   ],
+   "from": 1932,
+   "to": 1955,
+   "photo": [
+    "edmonton.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/7/74/Alberta_Legislature_Building_at_night.jpg",
+    "Hugh Lee, CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:Alberta_Legislature_Building_at_night.jpg"
+   ]
+  },
+  "gunnar": {
+   "name": "Gunnar, Saskatchewan",
+   "at": [
+    -108.89,
+    59.385
+   ],
+   "note": "A uranium town on Lake Athabasca. The mine ran from 1955 to 1963, then everyone left.",
+   "people": [
+    "rmilne",
+    "roberta"
+   ],
+   "from": 1955,
+   "to": 1963,
+   "photo": [
+    "gunnar.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/d/db/Gunnar-Headframe_Dusk.jpg",
+    "Tim Beckett, CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Gunnar-Headframe_Dusk.jpg"
+   ]
+  },
+  "lynnlake": {
+   "name": "Lynn Lake, Manitoba",
+   "at": [
+    -101.05,
+    56.85
+   ],
+   "note": "Sherritt Gordon’s nickel town. Over 200 buildings were hauled in from Sherridon, about 250 km away.",
+   "people": [
+    "rmilne",
+    "roberta"
+   ],
+   "from": 1953,
+   "to": 1976
+  },
+  "fortsask": {
+   "name": "Fort Saskatchewan, Alberta",
+   "at": [
+    -113.21,
+    53.71
+   ],
+   "note": "Nickel from Lynn Lake was refined here. Robert died here in 1991.",
+   "people": [
+    "rmilne",
+    "roberta"
+   ],
+   "from": 1954,
+   "to": 1991,
+   "photo": [
+    "fortsask.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/7/7d/Fort_Saskatchewan_Downtown.jpg",
+    "Matthew Boonstra, CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Fort_Saskatchewan_Downtown.jpg"
+   ]
+  },
+  "olds": {
+   "name": "Olds, Alberta",
+   "at": [
+    -114.1,
+    51.79
+   ],
+   "note": "Nana moved here in spring 1998 to be near her family.",
+   "people": [
+    "roberta"
+   ],
+   "from": 1998,
+   "to": 2021,
+   "photo": [
+    "olds.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/f/f1/Alberta_mainstreet_Olds_033.jpg",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:Alberta_mainstreet_Olds_033.jpg"
+   ]
+  },
+  "thepas": {
+   "name": "The Pas, Manitoba",
+   "at": [
+    -101.25,
+    53.82
+   ],
+   "note": "Nana’s brother John died here in 2014.",
+   "people": [
+    "john"
+   ],
+   "from": 2014,
+   "to": 2014,
+   "photo": [
+    "thepas.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/9/9a/The_Pas%2C_Manitoba.jpg",
+    "Quintin Soloviev, CC BY 4.0",
+    "https://commons.wikimedia.org/wiki/File:The_Pas,_Manitoba.jpg"
+   ]
+  },
+  "quebec": {
+   "name": "Quebec City, Quebec",
+   "at": [
+    -71.21,
+    46.81
+   ],
+   "note": "Alexander Reeve married Mary Elizabeth McCausland here in March 1942.",
+   "people": [
+    "alexr"
+   ],
+   "from": 1942,
+   "to": 1942
+  },
+  "bowmore": {
+   "hidden": true,
+   "name": "Islay, Scotland",
+   "at": [
+    -6.19,
+    55.68
+   ],
+   "note": "",
+   "people": [],
+   "photo": [
+    "bowmore.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/4/42/Bowmore%2C_main_street_-_panoramio.jpg",
+    "Martin Cígler, CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Bowmore,_main_street_-_panoramio.jpg"
+   ]
+  }
+ },
+ "events": [
+  {
+   "year": 1782,
+   "text": "Adam Houliston is born in the Scottish Borders. It is the earliest birth in the tree, give or take a year",
+   "line": "holliston",
+   "people": [
+    "adamh"
+   ],
+   "place": "yetholm",
+   "cool": false
+  },
+  {
+   "year": 1804,
+   "text": "Isabella Dallas is born on Islay",
+   "line": "reeve",
+   "people": [
+    "isabella"
+   ],
+   "place": "portellen",
+   "cool": false
+  },
+  {
+   "year": 1823,
+   "text": "Ziba Beckett marries Harriet Lincoln on Christmas Day",
+   "line": "reeve",
+   "people": [
+    "ziba",
+    "harriet"
+   ],
+   "place": "bungay",
+   "cool": true
+  },
+  {
+   "year": 1827,
+   "text": "James Houliston marries Mary Wylie in Yetholm. Within a few years they sail for Ontario",
+   "line": "holliston",
+   "people": [
+    "jamesh",
+    "marywy"
+   ],
+   "place": "yetholm",
+   "cool": false
+  },
+  {
+   "year": 1850,
+   "text": "Alexander McLeod is born in Terra Cotta, Ontario",
+   "line": "reeve",
+   "people": [
+    "alexm"
+   ],
+   "place": "terracotta",
+   "cool": false
+  },
+  {
+   "year": 1856,
+   "text": "John Jardine marries Mary Gillespie. Both were born on Islay",
+   "line": "reeve",
+   "people": [
+    "johnj",
+    "maryg"
+   ],
+   "place": "collingwood",
+   "cool": true
+  },
+  {
+   "year": 1871,
+   "text": "Robert William Reeve marries Celia Beckett",
+   "line": "reeve",
+   "people": [
+    "rwreeve",
+    "celia"
+   ],
+   "place": "bungay",
+   "cool": false
+  },
+  {
+   "year": 1884,
+   "text": "Walter Percy Reeve is born near London. The same year, Altamont is founded as Musselboro",
+   "line": "reeve",
+   "people": [
+    "walter",
+    "katie"
+   ],
+   "place": "thornton",
+   "cool": false
+  },
+  {
+   "year": 1885,
+   "text": "Jack Milne is born",
+   "line": "milne",
+   "people": [
+    "jack"
+   ],
+   "place": null,
+   "cool": false
+  },
+  {
+   "year": 1890,
+   "text": "Annie Belle McLeod is born in Woodlands, Manitoba",
+   "line": "reeve",
+   "people": [
+    "annie"
+   ],
+   "place": "woodlands",
+   "cool": false
+  },
+  {
+   "year": 1895,
+   "text": "The Savidan family arrives in Bellevue from France",
+   "line": "duval",
+   "people": [
+    "fr"
+   ],
+   "place": "bellevue",
+   "cool": true
+  },
+  {
+   "year": 1902,
+   "text": "William Edmund Holliston marries Verda Hughes",
+   "line": "holliston",
+   "people": [
+    "wmhol",
+    "verda"
+   ],
+   "place": "altamont",
+   "cool": false
+  },
+  {
+   "year": 1912,
+   "text": "Walter Reeve and Annie McLeod marry on December 16",
+   "line": "reeve",
+   "people": [
+    "walter",
+    "annie"
+   ],
+   "place": "winnipeg",
+   "cool": false
+  },
+  {
+   "year": 1913,
+   "text": "The Duvals arrive in Bellevue, probably this family",
+   "line": "duval",
+   "people": [
+    "jb"
+   ],
+   "place": "bellevue",
+   "cool": false
+  },
+  {
+   "year": 1931,
+   "text": "Two future grandparents are born: Robert Reeve at Davis Point and Roberta Duval in Bellevue",
+   "line": "duval",
+   "people": [
+    "rreeve",
+    "roberta"
+   ],
+   "place": "davis",
+   "cool": true
+  },
+  {
+   "year": 1932,
+   "text": "Robert Milne is born in Edmonton",
+   "line": "milne",
+   "people": [
+    "rmilne"
+   ],
+   "place": "edmonton",
+   "cool": false
+  },
+  {
+   "year": 1933,
+   "text": "John Duval is born in Bellevue",
+   "line": "duval",
+   "people": [
+    "john"
+   ],
+   "place": "bellevue",
+   "cool": false
+  },
+  {
+   "year": 1937,
+   "text": "Katie Mussell Holliston dies in her nineties",
+   "line": "holliston",
+   "people": [
+    "katie"
+   ],
+   "place": "altamont",
+   "cool": false
+  },
+  {
+   "year": 1942,
+   "text": "Alexander Reeve marries in Quebec City in wartime",
+   "line": "reeve",
+   "people": [
+    "alexr"
+   ],
+   "place": "quebec",
+   "cool": false
+  },
+  {
+   "year": 1954,
+   "text": "Robert Reeve marries Lorna Holliston. His grandmother Sarah dies 12 days later, aged 88",
+   "line": "reeve",
+   "people": [
+    "rreeve",
+    "lorna",
+    "sarah"
+   ],
+   "place": "winnipeg",
+   "cool": true
+  },
+  {
+   "year": 1955,
+   "text": "Gunnar’s uranium mine opens. Robert and Roberta Milne live in the town at some point before it empties in the 1960s",
+   "line": "milne",
+   "people": [
+    "rmilne",
+    "roberta"
+   ],
+   "place": "gunnar",
+   "cool": true
+  },
+  {
+   "year": 1964,
+   "text": "Jack Milne dies",
+   "line": "milne",
+   "people": [
+    "jack"
+   ],
+   "place": null,
+   "cool": false
+  },
+  {
+   "year": 1976,
+   "text": "Piney Holliston dies on December 29",
+   "line": "holliston",
+   "people": [
+    "alpina"
+   ],
+   "place": "altamont",
+   "cool": false
+  },
+  {
+   "year": 1991,
+   "text": "Robert Milne dies in Fort Saskatchewan",
+   "line": "milne",
+   "people": [
+    "rmilne"
+   ],
+   "place": "fortsask",
+   "cool": false
+  },
+  {
+   "year": 1998,
+   "text": "Nana makes the move to Olds on her own",
+   "line": "duval",
+   "people": [
+    "roberta"
+   ],
+   "place": "olds",
+   "cool": true
+  },
+  {
+   "year": 2014,
+   "text": "John Duval dies in The Pas",
+   "line": "duval",
+   "people": [
+    "john"
+   ],
+   "place": "thepas",
+   "cool": false
+  },
+  {
+   "year": 2021,
+   "text": "Nana dies in Olds on June 17, aged 90",
+   "line": "duval",
+   "people": [
+    "roberta"
+   ],
+   "place": "olds",
+   "cool": false
+  }
+ ],
+ "records": [
+  {
+   "title": "Roberta Milne’s obituary",
+   "kind": "Obituary",
+   "year": 2021,
+   "url": "https://www.heartlandfuneralservices.com/memorials/roberta-milne/4648336/",
+   "people": [
+    "roberta",
+    "rmilne",
+    "jb",
+    "fr",
+    "mom",
+    "gRochelle",
+    "gKarl",
+    "gKirk",
+    "tyson",
+    "dMargaret",
+    "dMaurice",
+    "dJean",
+    "dSimone",
+    "dTherese",
+    "dDenise",
+    "dHenri"
+   ],
+   "note": "Names her parents, ten siblings, five children and 13 grandchildren, and lists every town she lived in."
+  },
+  {
+   "title": "John Duval’s obituary",
+   "kind": "Obituary",
+   "year": 2014,
+   "url": "https://www.tributearchive.com/obituaries/11757675/Jean%20Baptiste-Duval/",
+   "people": [
+    "john",
+    "jb",
+    "fr",
+    "roberta",
+    "helene",
+    "jeanne",
+    "dMargaret",
+    "dMaurice",
+    "dJean",
+    "dSimone",
+    "dTherese",
+    "dDenise",
+    "dHenri"
+   ],
+   "note": "Matches Roberta’s sibling list, and paints a lovely picture of him."
+  },
+  {
+   "title": "Alpina “Piney” Holliston’s obituary",
+   "kind": "Obituary",
+   "year": 1976,
+   "url": "https://pembinamanitouarchive.ca/documents/48920",
+   "people": [
+    "alpina",
+    "rhol",
+    "lorna"
+   ],
+   "note": "Not read yet. A free account opens it. It could prove the Holliston line and name her Shaw parents.",
+   "todo": true
+  },
+  {
+   "title": "William Edmond Holliston’s obituary",
+   "kind": "Obituary",
+   "year": 1953,
+   "url": "https://pembinamanitouarchive.ca/documents/48922",
+   "people": [
+    "wmhol",
+    "verda",
+    "rhol"
+   ],
+   "note": "Not read yet. Needs the same free account.",
+   "todo": true
+  },
+  {
+   "title": "Katie Holliston, born Mussell: obituary listing",
+   "kind": "Obituary",
+   "year": 1937,
+   "url": "https://pembinamanitouarchive.ca/search?q=Katie+Holliston",
+   "people": [
+    "katie"
+   ],
+   "note": "Listed with Altamont Cemetery. Not read yet.",
+   "todo": true
+  },
+  {
+   "title": "Walter Reeve and Annie McLeod’s marriage",
+   "kind": "Wedding",
+   "year": 1912,
+   "url": "https://mgd.clanmacleod.org/CMSC/D0059/I244.html",
+   "people": [
+    "walter",
+    "annie"
+   ],
+   "note": "December 16, 1912 in Winnipeg, from the Clan MacLeod database."
+  },
+  {
+   "title": "Robert Reeve and Lorna Holliston’s marriage",
+   "kind": "Wedding",
+   "year": 1954,
+   "url": "https://mgd.clanmacleod.org/CMSC/D0003/I273.html",
+   "people": [
+    "rreeve",
+    "lorna"
+   ],
+   "note": "September 18, 1954 in Manitoba."
+  },
+  {
+   "title": "John Jardine and Mary Gillespie’s marriage",
+   "kind": "Wedding",
+   "year": 1856,
+   "url": "https://mgd.clanmacleod.org/CMSC/D0018/I261.html",
+   "people": [
+    "johnj",
+    "maryg"
+   ],
+   "note": "March 13, 1856 in Collingwood, Ontario."
+  },
+  {
+   "title": "Ziba Beckett and Harriet Lincoln’s marriage",
+   "kind": "Wedding",
+   "year": 1823,
+   "url": "https://mgd.clanmacleod.org/CMSC/D0064/I249.html",
+   "people": [
+    "ziba",
+    "harriet"
+   ],
+   "note": "Christmas Day, 1823 in Bungay, England."
+  },
+  {
+   "title": "James Holliston and Mary Wylie’s family",
+   "kind": "Family tree",
+   "year": 1827,
+   "url": "http://retson.ca/Retsongraceancestors.pdf",
+   "people": [
+    "jamesh",
+    "marywy",
+    "adamw",
+    "christian",
+    "georgeh"
+   ],
+   "note": "A long, detailed PDF covering their 1827 wedding and their children."
+  },
+  {
+   "title": "William Edmund Holliston family sheet",
+   "kind": "Family tree",
+   "year": 1902,
+   "url": "http://houliston.lisaandroger.com/familygroup.php?familyID=F3169&tree=Houliston",
+   "people": [
+    "wmhol",
+    "verda",
+    "rhol",
+    "georgeh",
+    "katie"
+   ],
+   "note": "From Houliston Genealogy Online. The site is sometimes slow or down."
+  },
+  {
+   "title": "Keith Robert Milne on Ancestry",
+   "kind": "Family tree",
+   "year": 1932,
+   "url": "https://www.ancestry.com/genealogy/records/keith-robert-milne-24-18t1nvy",
+   "people": [
+    "rmilne",
+    "jack",
+    "irene"
+   ],
+   "note": "Lists his parents as John Peter Milne and Helen Anna Irene Walker."
+  },
+  {
+   "title": "Houliston family on WikiTree",
+   "kind": "Family tree",
+   "year": 1803,
+   "url": "https://www.wikitree.com/wiki/Houliston-138",
+   "people": [
+    "jamesh",
+    "adamh",
+    "agnesc"
+   ],
+   "note": "James Houliston, his parents and his siblings."
+  },
+  {
+   "title": "The story of Aunt ’Mime",
+   "kind": "Story",
+   "year": 1862,
+   "url": "https://thepdgardener.wordpress.com/tag/h-h-marshall/",
+   "people": [
+    "katie",
+    "georgeh"
+   ],
+   "note": "A local writer on Jemima Holliston Wilson, Katie’s daughter, who homesteaded on her own and lived to 102."
+  },
+  {
+   "title": "How Bellevue was settled",
+   "kind": "Story",
+   "year": 1895,
+   "url": "https://musee.histoiresk.ca/saint-isidore-de-bellevue-1902-150-2002-n193-t1064.html",
+   "people": [
+    "fr",
+    "jb",
+    "roberta"
+   ],
+   "note": "In French, with old photos of the church, the school and pupils around 1915. Mentions the Savidans and the Duvals."
+  },
+  {
+   "title": "Gunnar: from Cold War boom to ghost town",
+   "kind": "Story",
+   "year": 1955,
+   "url": "https://src.sk.ca/node/1125",
+   "people": [
+    "rmilne",
+    "roberta"
+   ],
+   "note": "The Saskatchewan Research Council on the uranium town."
+  },
+  {
+   "title": "How Lynn Lake was built",
+   "kind": "Story",
+   "year": 1953,
+   "url": "https://magazine.cim.org/en/mining-the-archives/a-magnet-for-exploration-en/",
+   "people": [
+    "rmilne",
+    "roberta"
+   ],
+   "note": "The mine, and the town moved there from Sherridon."
+  }
+ ],
+ "questions": [
+  [
+   "Was Grandpa Milne’s full name Keith Robert?",
+   "And do December 1991 and September 4, 1932 sound right?"
+  ],
+  [
+   "Who were Jack Milne’s parents, and Irene Walker’s?",
+   "Where did they come from before Edmonton?"
+  ],
+  [
+   "Who was the fifth Milne child?",
+   "We have Robert, Pat, Ray and Jim."
+  ],
+  [
+   "What part of France were the Savidans from?",
+   "Brittany is the best guess from the name."
+  ],
+  [
+   "Was Robert Edward Holliston born in May 1908?",
+   "And did he die in Treherne in 1993? A yes confirms the whole Holliston line."
+  ],
+  [
+   "Why did the McCuaigs become McLeods?",
+   "Has anyone heard a story about it?"
+  ],
+  [
+   "Who are the cousins, partners and kids?",
+   "Especially for Michael, Andy, Jack and Robert Reeve."
+  ],
+  [
+   "Who has old photos, letters or clippings?",
+   "A phone picture of the original is perfect."
+  ]
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "name": "Our family tree",
+ "short_name": "Family tree",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#0d2823",
+ "theme_color": "#091e1a",
+ "icons": [
+  {
+   "src": "icons/icon.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
