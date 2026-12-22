@@ -117,27 +117,25 @@
    }
   },
   "rmilne": {
-   "name": "Keith Robert Milne",
-   "sub": "1932–1991",
+   "name": "Robert Milne",
+   "sub": "Died about 1997",
    "relation": "Grandfather on Mom’s side",
    "group": "Grandparents",
    "facts": [
-    "Went by Robert.",
-    "Born September 4, 1932 in Edmonton, according to an Ancestry family tree.",
+    "Son of Jack Milne and Irene Walker.",
     "Met Roberta Duval in Edmonton.",
     "Worked for Sherritt Gordon, as Tyson remembers it, possibly his whole career.",
     "Lived in Edmonton, Gunnar, Lynn Lake and Fort Saskatchewan.",
-    "Died in December 1991 in Fort Saskatchewan, before he and Roberta could retire to Olds.",
-    "The Ancestry match rests on his mother Irene Walker’s name, his middle name, and Fort Saskatchewan. The family can confirm the first name Keith."
+    "Died in late 1997 or early 1998, as Tyson remembers it. That fits Roberta’s obituary, which says he died before their planned move to Olds in spring 1998.",
+    "His birth date hasn’t been found."
    ],
-   "source": "Tyson, Roberta’s obituary and an Ancestry public family tree",
+   "source": "Tyson, Louise and Roberta’s obituary",
    "line": "milne",
    "parents": [
     "jack",
     "irene"
    ],
-   "born": 1932,
-   "died": 1991,
+   "died": 1997,
    "photo": {
     "place": "gunnar",
     "caption": "The Gunnar mine. Robert and Roberta lived in its town"
@@ -1552,9 +1550,10 @@
    "source": "Louise, December 2026, and an Ancestry public family tree",
    "facts": [
     "Known as Jack. Louise remembers her grandparents as Jack Milne and Irene Walker.",
-    "An Ancestry family tree lists John Peter Milne, 1885 to 1964, married to Helen Anna Irene Walker, with a son born in Edmonton in 1932.",
+    "An Ancestry family tree lists John Peter Milne, 1885 to 1964, married to Helen Anna Irene Walker. It names one son, Keith Robert, born in Edmonton in 1932.",
     "Father of Robert, Pat, Ray, Jim and at least one more.",
-    "His parents and birthplace haven’t been found."
+    "His parents and birthplace haven’t been found.",
+    "That tree says Keith Robert died in 1991, which doesn’t match Grandpa Robert. He may be the fifth Milne child, or the tree may have the date wrong."
    ],
    "line": "milne",
    "born": 1885,
@@ -1914,7 +1913,7 @@
     -113.49,
     53.55
    ],
-   "note": "Robert Milne was born here, and met Roberta Duval here when she came for work.",
+   "note": "Jack and Irene Milne’s family lived here. Robert met Roberta Duval here when she came for work.",
    "people": [
     "jack",
     "irene",
@@ -1970,13 +1969,13 @@
     -113.21,
     53.71
    ],
-   "note": "Nickel from Lynn Lake was refined here. Robert died here in 1991.",
+   "note": "Nickel from Lynn Lake was refined here. Robert and Roberta lived here before the planned move to Olds.",
    "people": [
     "rmilne",
     "roberta"
    ],
    "from": 1954,
-   "to": 1991,
+   "to": 1998,
    "photo": [
     "fortsask.jpg",
     "https://upload.wikimedia.org/wikipedia/commons/7/7d/Fort_Saskatchewan_Downtown.jpg",
@@ -2212,16 +2211,6 @@
    "cool": true
   },
   {
-   "year": 1932,
-   "text": "Robert Milne is born in Edmonton",
-   "line": "milne",
-   "people": [
-    "rmilne"
-   ],
-   "place": "edmonton",
-   "cool": false
-  },
-  {
    "year": 1933,
    "text": "John Duval is born in Bellevue",
    "line": "duval",
@@ -2295,13 +2284,13 @@
    "cool": false
   },
   {
-   "year": 1991,
-   "text": "Robert Milne dies in Fort Saskatchewan",
+   "year": 1997,
+   "text": "Robert Milne dies in late 1997 or early 1998, before the planned move to Olds",
    "line": "milne",
    "people": [
     "rmilne"
    ],
-   "place": "fortsask",
+   "place": null,
    "cool": false
   },
   {
@@ -2498,11 +2487,10 @@
    "year": 1932,
    "url": "https://www.ancestry.com/genealogy/records/keith-robert-milne-24-18t1nvy",
    "people": [
-    "rmilne",
     "jack",
     "irene"
    ],
-   "note": "Lists his parents as John Peter Milne and Helen Anna Irene Walker."
+   "note": "Lists Jack and Irene as his parents. Its 1991 death date doesn’t match Grandpa Robert, so this may be a brother."
   },
   {
    "title": "Houliston family on WikiTree",
@@ -2564,8 +2552,8 @@
  ],
  "questions": [
   [
-   "Was Grandpa Milne’s full name Keith Robert?",
-   "And do December 1991 and September 4, 1932 sound right?"
+   "When was Grandpa Robert Milne born, and when did he die?",
+   "We have late 1997 or early 1998. An exact date would help."
   ],
   [
    "Who were Jack Milne’s parents, and Irene Walker’s?",
@@ -2573,7 +2561,7 @@
   ],
   [
    "Who was the fifth Milne child?",
-   "We have Robert, Pat, Ray and Jim."
+   "We have Robert, Pat, Ray and Jim. Was there a Keith, who died around 1991?"
   ],
   [
    "What part of France were the Savidans from?",
