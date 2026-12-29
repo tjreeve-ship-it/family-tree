@@ -123,7 +123,7 @@
   },
   "rmilne": {
    "name": "Robert Keith “Bob” Milne",
-   "sub": "About 1933–1997",
+   "sub": "1933–1997",
    "relation": "Grandfather on Mom’s side",
    "group": "Grandparents",
    "facts": [
@@ -132,7 +132,7 @@
     "Worked for Sherritt Gordon, as Tyson remembers it, possibly his whole career.",
     "Lived in Edmonton, Gunnar, Lynn Lake and Fort Saskatchewan.",
     "Died November 29, 1997 in Edmonton, aged 64. That was a few months before their planned move to Olds.",
-    "Born in Edmonton. An Ancestry tree gives September 4, 1932, but his age in the newspaper points to 1933."
+    "Born in April 1933, most likely in Edmonton, where his parents were living in 1931. The family remembers the month, and his age in the newspaper gives the year."
    ],
    "source": "Tyson, Louise and Roberta’s obituary, Edmonton Journal, December 1997",
    "line": "milne",
@@ -146,7 +146,8 @@
     "caption": "The Gunnar mine. Robert and Roberta lived in its town"
    },
    "cool": "He lived in Gunnar, a uranium town that was the world’s top producer by 1956 and is now a ghost town.",
-   "deceased": true
+   "deceased": true,
+   "born": 1933
   },
   "rhol": {
    "name": "Robert Edward Holliston",
@@ -183,7 +184,7 @@
     "Known as Piney.",
     "Born July 6, 1910 in British Columbia. Died December 29, 1976.",
     "Her obituary is listed with Altamont Cemetery under Holliston, born Shaw.",
-    "Daughter of George and Louise Shaw, with a younger brother, Lorne.",
+    "Daughter of George and Louise Shaw, with an older sister, Gladys, and a younger brother, Lorne.",
     "In June 1931 she was 20, single, and working as a stenographer at a general store.",
     "In 1926 the Shaws were the very next household to the Hollistons in the census. She was 16 and Robert was 18.",
     "At ten months she is in the 1911 census in Fernie, British Columbia, spelled Alphina."
@@ -2240,7 +2241,8 @@
     "Father of Piney, who is listed with him in 1926 and 1931.",
     "A carpenter in the Altamont area in 1931.",
     "The family was in Manitoba by about 1913, when their son Lorne was born.",
-    "In 1911 he, Louise and baby Piney were living on Walker Avenue in Fernie, British Columbia."
+    "In 1911 he was on Walker Avenue in Fernie, British Columbia, with Louise, their daughters Gladys and Piney, and his single brother James, 39.",
+    "Census ages put his birth between 1879 and 1880. The 1911 census says September 1880."
    ],
    "source": "Ryley Allison’s Ancestry research, Canadian census",
    "line": "holliston",
@@ -2367,7 +2369,7 @@
    "relation": "Great-great-grandmother",
    "group": "Great-great-grandparents",
    "facts": [
-    "Born about 1882 in Ontario. Her father was born in Ireland and her mother in Ontario.",
+    "Born in Ontario between about 1882 and 1884. The 1911 census says July 1884. Her father was born in Ireland and her mother in Ontario.",
     "George Shaw’s wife in 1911, 1926 and 1931. In 1911 Piney was ten months old and living with them, so Louise was very likely her birth mother.",
     "The 1931 census spells her name Louisa.",
     "Her birth name isn’t recorded. Ryley’s research links George with a Margaret Elliott, who could be the same woman or an earlier wife."
@@ -2412,7 +2414,8 @@
     "The blacksmith at Innisville, a village in Drummond Township near Perth, Ontario.",
     "Married Christena McLaren on February 10, 1870. She died at Innisville in October 1873, aged 22.",
     "By 1881 he was married to Susan, with a two-year-old listed as Alvinda.",
-    "Why we think he is Verda’s father: the girl in his house is “Almda Gertrude” in 1891, with the right age, the right middle name and the same Irish origin. No record yet names him beside Verda Holliston."
+    "Why we think he is Verda’s father: the girl in his house is “Almda Gertrude” in 1891, with the right age, the right middle name and the same Irish origin. No record yet names him beside Verda Holliston.",
+    "In 1861 he was 16 and at home in Drummond with his parents, Robert and Isabella. By 1871 he was a blacksmith."
    ],
    "source": "Canadian census, 1881 and 1891, and Lanark County records shared by Linda Seccaspina",
    "line": "holliston",
@@ -2444,30 +2447,86 @@
   },
   "rhugsr": {
    "name": "Robert Hughes, the elder",
-   "sub": "Dates unknown",
+   "sub": "Born about 1813 in Ireland",
    "relation": "Likely 4× great-grandfather",
    "group": "4× great-grandparents",
    "facts": [
-    "Named as the father of Robert, the blacksmith, in an 1870 marriage record.",
-    "His family’s origin is given as Irish."
+    "Born about 1813 in Ireland.",
+    "In 1861 he was 48 and living in Drummond Township, Ontario, with Isabella and their children.",
+    "Died before 1881, when Isabella is listed as a widow.",
+    "Named as the father of Robert, the blacksmith, in his 1870 marriage record."
    ],
-   "source": "Lanark County marriage record, 1870",
+   "source": "Lanark County marriage record, 1870, Canadian census, 1861 and 1881",
    "line": "holliston",
    "likely": true,
-   "deceased": true
+   "deceased": true,
+   "born": 1813
   },
   "itoml": {
    "name": "Isabella Tomlinson",
-   "sub": "Dates unknown",
+   "sub": "1811 to after 1901",
    "relation": "Likely 4× great-grandmother",
    "group": "4× great-grandparents",
    "facts": [
-    "Named as the mother of Robert, the blacksmith, in an 1870 marriage record."
+    "Born in Scotland in February 1811, going by the 1901 census.",
+    "Came to Canada in 1821, at about ten. That was a peak year for Scottish families settling Lanark County, Ontario.",
+    "Married Robert Hughes, who was born in Ireland. In 1861 they were in Drummond Township with children Isabella, William, Robert and Thomas.",
+    "Widowed by 1881. Living in Drummond at 70, at 80, and at 90 with one of her children.",
+    "Named as the mother of Robert, the blacksmith, in his 1870 marriage record."
    ],
-   "source": "Lanark County marriage record, 1870",
+   "source": "Lanark County marriage record, 1870, Canadian census, 1861, 1881, 1891 and 1901",
    "line": "holliston",
    "likely": true,
-   "deceased": true
+   "deceased": true,
+   "born": 1811,
+   "cool": "She was born in Scotland in 1811, came to Canada at about ten, and was still being counted in the census at 90."
+  },
+  "gladys": {
+   "name": "Gladys Shaw",
+   "sub": "Born April 1906",
+   "relation": "Great-great-aunt",
+   "group": "Great-great-aunts and great-great-uncles",
+   "facts": [
+    "Piney’s older sister.",
+    "Born in April 1906 in Ontario.",
+    "Five years old in Fernie, British Columbia, in the 1911 census.",
+    "She isn’t with the family in 1926, when she would have been 20. We don’t know what became of her."
+   ],
+   "source": "Canadian census, 1911",
+   "line": "holliston",
+   "born": 1906,
+   "deceased": true,
+   "parents": [
+    "gshaw",
+    "lshaw"
+   ],
+   "photo": {
+    "place": "fernie",
+    "caption": "Fernie, where Gladys lived at five"
+   }
+  },
+  "lorne": {
+   "name": "Lorne Shaw",
+   "sub": "Born about 1913",
+   "relation": "Great-great-uncle",
+   "group": "Great-great-aunts and great-great-uncles",
+   "facts": [
+    "Piney’s younger brother.",
+    "Born about 1913 in Manitoba.",
+    "Thirteen in 1926, living with his parents and Piney next door to the Hollistons."
+   ],
+   "source": "Canadian census, 1926",
+   "line": "holliston",
+   "born": 1913,
+   "deceased": true,
+   "parents": [
+    "gshaw",
+    "lshaw"
+   ],
+   "photo": {
+    "place": "altamont",
+    "caption": "Altamont, where the Shaws lived"
+   }
   }
  },
  "lines": {
@@ -3087,6 +3146,15 @@
    "cool": false
   },
   {
+   "year": 1821,
+   "text": "Isabella Tomlinson, about ten, comes to Canada from Scotland",
+   "line": "holliston",
+   "people": [
+    "itoml"
+   ],
+   "place": null
+  },
+  {
    "year": 1823,
    "text": "Ziba Beckett marries Harriet Lincoln on Christmas Day",
    "line": "reeve",
@@ -3246,6 +3314,16 @@
     "fr"
    ],
    "place": "bellevue",
+   "cool": true
+  },
+  {
+   "year": 1901,
+   "text": "Isabella Tomlinson Hughes is counted in the census at 90, eighty years after she arrived",
+   "line": "holliston",
+   "people": [
+    "itoml"
+   ],
+   "place": null,
    "cool": true
   },
   {
@@ -4213,12 +4291,77 @@
     "lshaw"
    ],
    "note": "In Fernie, British Columbia. The index spells her Alphina."
+  },
+  {
+   "title": "Gladys Shaw at five, 1911",
+   "kind": "Census",
+   "year": 1911,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=6842385&ST=SCTB",
+   "people": [
+    "gladys",
+    "gshaw",
+    "lshaw"
+   ],
+   "note": "In Fernie with her parents and baby Piney."
+  },
+  {
+   "title": "James Shaw, George’s brother, 1911",
+   "kind": "Census",
+   "year": 1911,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=6842399&ST=SCTB",
+   "people": [
+    "gshaw"
+   ],
+   "note": "Single, 39, born in Ontario in March 1872, and living with the family in Fernie."
+  },
+  {
+   "title": "Robert Hughes the elder, 1861",
+   "kind": "Census",
+   "year": 1861,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=44901857&ST=SCTB",
+   "people": [
+    "rhugsr",
+    "itoml",
+    "rhughes"
+   ],
+   "note": "Born in Ireland. Isabella and the children follow on the same page."
+  },
+  {
+   "title": "Isabella Hughes, 1861",
+   "kind": "Census",
+   "year": 1861,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=44901858&ST=SCTB",
+   "people": [
+    "itoml",
+    "rhugsr"
+   ],
+   "note": "Listed on the line right after her husband. Born in Scotland."
+  },
+  {
+   "title": "Isabella Hughes at 90, 1901",
+   "kind": "Census",
+   "year": 1901,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=35903122&ST=SCTB",
+   "people": [
+    "itoml"
+   ],
+   "note": "Gives her birth month, her birthplace and the year she came to Canada."
+  },
+  {
+   "title": "Robert Hughes the blacksmith at 25, 1871",
+   "kind": "Census",
+   "year": 1871,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=358612&ST=SCTB",
+   "people": [
+    "rhughes"
+   ],
+   "note": "In Drummond, a year after his first wedding."
   }
  ],
  "questions": [
   [
-   "When exactly was Grandpa Bob Milne born?",
-   "He died on November 29, 1997. One tree says he was born September 4, 1932, but his age in the paper points to 1933."
+   "What day in April was Grandpa Bob Milne born?",
+   "We have April 1933. The day would finish it."
   ],
   [
    "Who were Jack Milne’s parents, and Irene Walker’s?",
@@ -4231,6 +4374,10 @@
   [
    "What was Louise Shaw’s birth name?",
    "She was Piney’s mother, born in Ontario about 1882 to 1884. Could she be the Margaret Elliott in Ryley’s tree?"
+  ],
+  [
+   "What happened to Gladys Shaw?",
+   "She was Piney’s older sister, born in Ontario in April 1906. Does anyone remember an Aunt Gladys?"
   ],
   [
    "Did Verda Hughes come from Innisville, Ontario?",
@@ -4304,7 +4451,7 @@
     "irene"
    ],
    "status": "None found so far, in the census or in scrip.",
-   "text": "All eight great-grandparents have a recorded origin: English, Scottish, Irish or French. We also searched the national archives for scrip, the land and money certificates issued to Métis families. Nothing turned up for the Savidans, the Hollistons, Alexander McLeod or Sarah Jardine. Several Duvals do appear, but they were Red River families, and ours came from France about 1908. The parents of Jack Milne and Irene Walker are still unnamed, so this isn’t the last word.",
+   "text": "All eight great-grandparents have a recorded origin: English, Scottish, Irish or French. We also searched the national archives for scrip, the land and money certificates issued to Métis families. Nothing turned up for the Savidans, Hollistons, Milnes, Walkers, Shaws, Alexander McLeod or Sarah Jardine. Several Duvals do appear, but they were Red River families, and ours came from France about 1908. The parents of Jack Milne and Irene Walker are still unnamed, so this isn’t the last word.",
    "next": "A DNA test in the family could back this up or surprise us.",
    "links": [
     [
@@ -4329,6 +4476,58 @@
      "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=65203661&ST=SCTB"
     ]
    ]
+  },
+  {
+   "year": "1881",
+   "title": "The Shaws of Keppel, Ontario",
+   "line": "holliston",
+   "people": [
+    "gshaw"
+   ],
+   "status": "A possible match, with real doubts.",
+   "text": "Our George Shaw had a brother James, born in March 1872. In 1881 a Benjamin and Matilda Shaw in Keppel Township had a James, 9, and a George, 3, and the family was Irish and Presbyterian. But that Matilda was born in Ontario, and our George said both his parents were born in Ireland. His age is also a year or two off, and there is a George Shaw of about the right age in Moose Jaw, where this Matilda later lived.",
+   "next": "George Shaw’s 1937 obituary, which may name his parents.",
+   "links": [
+    [
+     "See the 1881 record",
+     "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=20090103&ST=SCTB"
+    ],
+    [
+     "Find George in the cemetery list",
+     "https://www.pembinamanitouarchive.ca/cemeteries/view/45/30/"
+    ]
+   ]
+  },
+  {
+   "year": "1821",
+   "title": "Who brought Isabella Tomlinson over?",
+   "line": "holliston",
+   "people": [
+    "itoml"
+   ],
+   "status": "One good candidate.",
+   "text": "Isabella came from Scotland in 1821. A list of Scottish settlers has a Jonathan Tomilson taking up land in Ramsay Township, close to Drummond, on July 31, 1821. He could be her father, but nothing yet names them together. Stephen and William Tomlinson, in nearby Beckwith, are less likely: they came from Ireland in 1818.",
+   "next": "A ship or society list from 1821 that names Jonathan’s family.",
+   "links": [
+    [
+     "The Ramsay settler list",
+     "https://www.wikitree.com/wiki/Space:Scottish_Settlers_in_Ramsay_Township,_Lanark_County,_Upper_Canada"
+    ]
+   ]
+  },
+  {
+   "year": "France",
+   "title": "The Duvals’ village in France",
+   "line": "duval",
+   "people": [
+    "jbsr",
+    "aurelie",
+    "jb"
+   ],
+   "status": "There is a book that should say.",
+   "text": "Father Denis Dubuc and Abbé Roland Gaudet compiled a genealogy of the families of St-Isidore de Bellevue, the Duvals’ own parish. It should cover where the Duvals and the Savidans came from. We haven’t found it online.",
+   "next": "Ask a library or the Société historique de la Saskatchewan for “Généalogie des familles de la paroisse de St-Isidore de Bellevue”.",
+   "links": []
   }
  ],
  "journey": [
