@@ -127,7 +127,7 @@
     "Worked for Sherritt Gordon, as Tyson remembers it, possibly his whole career.",
     "Lived in Edmonton, Gunnar, Lynn Lake and Fort Saskatchewan.",
     "Died in late 1997 or early 1998, as Tyson remembers it. That fits Roberta’s obituary, which says he died before their planned move to Olds in spring 1998.",
-    "His birth date hasn’t been found."
+    "His birth date hasn’t been found. He isn’t with his parents in the June 1931 census, so he was probably born after it."
    ],
    "source": "Tyson, Louise and Roberta’s obituary",
    "line": "milne",
@@ -151,9 +151,10 @@
    "facts": [
     "Father of Lorna, who was born in Altamont, Manitoba about 1931.",
     "Very likely the Robert Holliston born in Manitoba in May 1908 to the Altamont Hollistons, who died August 1, 1993 in Treherne, Manitoba.",
-    "What fits: his name, the village, and his age. His likely father also went by Edward. What’s missing: a record naming Alpina or Lorna beside him."
+    "What fits: the 1921 census lists him as Robert E., son of Edward and Alverda, and in 1926 he is on the same page as Piney’s family, in the very next household.",
+    "What’s missing: a record that names him and Piney together."
    ],
-   "source": "Tyson and Houliston Genealogy Online",
+   "source": "Tyson and Houliston Genealogy Online, Canadian census",
    "line": "holliston",
    "parents": [
     "wmhol",
@@ -165,7 +166,8 @@
     "place": "treherne",
     "caption": "Treherne, where Robert died"
    },
-   "deceased": true
+   "deceased": true,
+   "cool": "He married the girl next door. In 1926 his family and Piney’s are back to back on the same census page."
   },
   "alpina": {
    "name": "Margaret Alpina Shaw",
@@ -174,11 +176,13 @@
    "group": "Great-grandparents",
    "facts": [
     "Known as Piney.",
-    "Born July 6, 1910. Died December 29, 1976.",
+    "Born July 6, 1910 in British Columbia. Died December 29, 1976.",
     "Her obituary is listed with Altamont Cemetery under Holliston, born Shaw.",
-    "Ryley’s research names her father as George Shaw. Her mother isn’t settled yet, though George’s wife Margaret Elliott is a possibility."
+    "Daughter of George and Louise Shaw, with a younger brother, Lorne.",
+    "In June 1931 she was 20, single, and working as a stenographer at a general store.",
+    "In 1926 the Shaws were the very next household to the Hollistons in the census. She was 16 and Robert was 18."
    ],
-   "source": "Tyson and Pembina Manitou Archive and Ryley Allison’s Ancestry research",
+   "source": "Tyson and Pembina Manitou Archive and Ryley Allison’s Ancestry research, Canadian census",
    "line": "holliston",
    "born": 1910,
    "died": 1976,
@@ -186,27 +190,28 @@
     "place": "altamont",
     "caption": "Altamont, where Piney’s obituary is filed"
    },
-   "cool": "Everyone called her Piney, from her middle name Alpina.",
+   "cool": "She married the boy next door. In 1926 the Shaws and the Hollistons are back to back on the same census page.",
    "deceased": true,
    "parents": [
-    "gshaw"
+    "gshaw",
+    "lshaw"
    ]
   },
   "wmhol": {
    "name": "William Edmund Holliston",
    "sub": "1863–1953",
-   "relation": "Likely great-great-grandfather",
+   "relation": "Great-great-grandfather",
    "group": "Great-great-grandparents",
    "facts": [
     "Known as Edward.",
     "Born September 3, 1863 in Ontario. One source says September 1864.",
     "Married Verda Hughes on November 19, 1902.",
     "Died March 16, 1953 in Altamont, Manitoba, aged 89.",
-    "Had at least three children: William George, Muriel (“Toots”) and Robert."
+    "His children include William George, Muriel (“Toots”), Robert and Orwood.",
+    "Listed as Edward in the 1906, 1921 and 1926 censuses, with Verda beside him."
    ],
-   "source": "Houliston Genealogy Online and Pembina Manitou Archive",
+   "source": "Houliston Genealogy Online and Pembina Manitou Archive, Canadian census",
    "line": "holliston",
-   "likely": true,
    "parents": [
     "georgeh",
     "katie"
@@ -227,16 +232,15 @@
   "verda": {
    "name": "Alverda “Verda” Gertrude Hughes",
    "sub": "Born 1868",
-   "relation": "Likely great-great-grandmother",
+   "relation": "Great-great-grandmother",
    "group": "Great-great-grandparents",
    "facts": [
     "Born in August 1868 in Ontario.",
     "Married William Edmund Holliston on November 19, 1902.",
-    "Her parents aren’t recorded."
+    "Her parents aren’t recorded. The census gives her family’s origin as Irish."
    ],
    "source": "Houliston Genealogy Online",
    "line": "holliston",
-   "likely": true,
    "born": 1868,
    "photo": {
     "place": "altamont",
@@ -436,9 +440,12 @@
     "Their children were born at Davis Point, a small place on Lake Manitoba.",
     "Died December 10, 1955 in Winnipeg. Buried at Chapel Lawn.",
     "His brothers and sisters are listed as Edith, Charles, William, Harry Ernest, Frederick, Herbert, Arthur, Reginald, Florence and Mabel.",
-    "The photo comes from a Croydon studio close to Thornton Heath, where he was born."
+    "The photo comes from a Croydon studio close to Thornton Heath, where he was born.",
+    "Came to Canada in 1905. In 1906 he was 22 and working as a servant in Winnipeg.",
+    "In 1916 he was in Winnipeg, listed right after his mother-in-law’s household.",
+    "In 1926 the family was counted in the district around Manigotagan, east of Lake Winnipeg."
    ],
-   "source": "Tyson and Clan MacLeod genealogy database and Ryley Allison’s Ancestry research",
+   "source": "Tyson and Clan MacLeod genealogy database and Ryley Allison’s Ancestry research, Canadian census",
    "line": "reeve",
    "parents": [
     "rwreeve",
@@ -475,13 +482,14 @@
    "relation": "Great-grandmother",
    "group": "Great-grandparents",
    "facts": [
-    "Born May 3, 1890 in Woodlands, Manitoba.",
+    "Born May 3, 1890 in Woodlands, Manitoba. The 1911 census has the same month and year.",
     "Married Walter Percy Reeve in Winnipeg on December 16, 1912.",
     "Died July 21, 1958 in the United States. Buried at Chapel Lawn, Winnipeg.",
     "The source of the family’s McLeod name. The database spells her first name Anne.",
-    "She married on her mother’s 47th birthday."
+    "She married on her mother’s 47th birthday.",
+    "In 1911, the year before her wedding, she was living with her parents at 747 Ross Avenue, Winnipeg."
    ],
-   "source": "Tyson and Clan MacLeod genealogy database",
+   "source": "Tyson and Clan MacLeod genealogy database, Canadian census",
    "line": "reeve",
    "parents": [
     "alexm",
@@ -669,9 +677,10 @@
     "Born December 16, 1865 in Collingwood, Ontario.",
     "Died September 30, 1954 in Winnipeg, aged 88.",
     "She lived to see her grandson Robert married, twelve days before she died.",
-    "Her daughter Annie married on December 16, 1912, which was Sarah’s 47th birthday."
+    "Her daughter Annie married on December 16, 1912, which was Sarah’s 47th birthday.",
+    "In 1901 she was in Woodlands, and by 1911 at 747 Ross Avenue in Winnipeg."
    ],
-   "source": "Clan MacLeod genealogy database",
+   "source": "Clan MacLeod genealogy database, Canadian census",
    "line": "reeve",
    "parents": [
     "johnj",
@@ -1054,9 +1063,11 @@
     "The tenth child of Jean-Baptiste Duval and Françoise Savidan, raised on the family farm in a French-speaking community.",
     "Moved to Edmonton for work and met Robert there.",
     "Had five children and 13 grandchildren.",
-    "Active in her church, where she met many of her friends."
+    "Active in her church, where she met many of her friends.",
+    "The 1931 census lists her as two months old. It was taken as of June 1, so she was really about three weeks.",
+    "Ten Duval children appear in the censuses, and she is the youngest. That matches her obituary exactly."
    ],
-   "source": "Roberta’s obituary",
+   "source": "Roberta’s obituary, Canadian census",
    "line": "duval",
    "parents": [
     "jb",
@@ -1068,7 +1079,7 @@
     "place": "olds",
     "caption": "Olds, where Nana made her home"
    },
-   "cool": "The tenth child on a prairie farm. When Robert died before their planned move to Olds, she went anyway.",
+   "cool": "She made the 1931 census as a newborn, the tenth child in a house of thirteen.",
    "deceased": true
   },
   "jb": {
@@ -1077,18 +1088,23 @@
    "relation": "Great-grandfather",
    "group": "Great-grandparents",
    "facts": [
-    "Born in 1883. Died in 1963.",
+    "Born about 1883 in France. Died in 1963.",
     "Farmed at Bellevue, Saskatchewan, where his children grew up.",
     "Father of at least 11 children.",
-    "Birthplace and parents unknown. Jean-Baptiste Duval was a common name, and many online trees feature others.",
-    "A Saskatchewan history says the Duval family came to Bellevue from France in 1913. That is probably this family, so France looks more likely than Quebec."
+    "Came to Canada between 1907 and 1909. Three censuses give three different years. His parents followed, his mother in 1914.",
+    "Became a citizen in 1912, and owned his farm.",
+    "In 1931 thirteen people shared the family’s ten-room stucco house: him, Françoise, ten children and his mother."
    ],
-   "source": "Roberta’s obituary, John’s obituary and Musée virtuel de la Saskatchewan and a Saskatchewan school history of the French-speaking communities, Ryley Allison’s Ancestry research",
+   "source": "Roberta’s obituary, John’s obituary and Musée virtuel de la Saskatchewan and a Saskatchewan school history of the French-speaking communities, Ryley Allison’s Ancestry research, Canadian census",
    "line": "duval",
-   "cool": "He probably came straight from France in 1913, the year before the First World War. He and Françoise raised at least 11 children in Bellevue.",
+   "cool": "In 1931 he had thirteen people under one roof: his wife, ten children and his mother, in a ten-room stucco farmhouse.",
    "deceased": true,
    "born": 1883,
-   "died": 1963
+   "died": 1963,
+   "parents": [
+    "jbsr",
+    "aurelie"
+   ]
   },
   "fr": {
    "name": "Françoise Marguerite Savidan",
@@ -1096,13 +1112,14 @@
    "relation": "Great-grandmother",
    "group": "Great-grandparents",
    "facts": [
-    "Born in 1888 in Brittany, France. Died about 1958.",
-    "Came to Bellevue as a child when the Savidans arrived from France in 1895.",
+    "Born in February 1888 in Brittany, France. Died about 1958.",
+    "Came to Saskatchewan as a child. A local history says 1895, and the censuses say 1896 or 1897.",
     "Louise remembers her maiden name as Savidan.",
     "Mother of at least 11 children.",
-    "One obituary calls her Françoise, the other Francine."
+    "One obituary calls her Françoise, the other Francine.",
+    "At 13 she was living with her parents, brothers and sister at St. Louis, near Bellevue."
    ],
-   "source": "Louise, both obituaries and Musée virtuel de la Saskatchewan, Ryley Allison’s Ancestry research and a family tree in France (Hamet, Geneanet)",
+   "source": "Louise, both obituaries and Musée virtuel de la Saskatchewan, Ryley Allison’s Ancestry research and a family tree in France (Hamet, Geneanet), Canadian census",
    "line": "duval",
    "cool": "Born in Brittany in 1888, she came to a Saskatchewan homestead as a girl. Her father’s family can be followed back to the 1500s.",
    "deceased": true,
@@ -1148,15 +1165,17 @@
    "facts": [
     "Child of Jean-Baptiste and Françoise Duval of Bellevue.",
     "Had already died when John’s obituary was written in June 2014.",
-    "Shown under her birth name. A married name isn’t given."
+    "Shown under her birth name. A married name isn’t given.",
+    "Born about 1917 in Saskatchewan, going by age in the census."
    ],
-   "source": "John’s obituary and Roberta’s obituary",
+   "source": "John’s obituary and Roberta’s obituary, Canadian census",
    "line": "duval",
    "parents": [
     "jb",
     "fr"
    ],
-   "deceased": true
+   "deceased": true,
+   "born": 1917
   },
   "dMaurice": {
    "name": "Maurice Duval",
@@ -1165,15 +1184,17 @@
    "group": "Great-aunts and great-uncles",
    "facts": [
     "Child of Jean-Baptiste and Françoise Duval of Bellevue.",
-    "Had already died when John’s obituary was written in June 2014."
+    "Had already died when John’s obituary was written in June 2014.",
+    "Born about 1928 in Saskatchewan, going by age in the census."
    ],
-   "source": "John’s obituary and Roberta’s obituary",
+   "source": "John’s obituary and Roberta’s obituary, Canadian census",
    "line": "duval",
    "parents": [
     "jb",
     "fr"
    ],
-   "deceased": true
+   "deceased": true,
+   "born": 1928
   },
   "dJean": {
    "name": "Jean Duval",
@@ -1182,15 +1203,17 @@
    "group": "Great-aunts and great-uncles",
    "facts": [
     "Child of Jean-Baptiste and Françoise Duval of Bellevue.",
-    "Had already died when John’s obituary was written in June 2014."
+    "Had already died when John’s obituary was written in June 2014.",
+    "Born about 1918 in Saskatchewan, going by age in the census."
    ],
-   "source": "John’s obituary and Roberta’s obituary",
+   "source": "John’s obituary and Roberta’s obituary, Canadian census",
    "line": "duval",
    "parents": [
     "jb",
     "fr"
    ],
-   "deceased": true
+   "deceased": true,
+   "born": 1918
   },
   "dSimone": {
    "name": "Simone Duval",
@@ -1200,15 +1223,17 @@
    "facts": [
     "Child of Jean-Baptiste and Françoise Duval of Bellevue.",
     "Had already died when John’s obituary was written in June 2014.",
-    "Shown under her birth name. A married name isn’t given."
+    "Shown under her birth name. A married name isn’t given.",
+    "Born about 1925 in Saskatchewan, going by age in the census."
    ],
-   "source": "John’s obituary and Roberta’s obituary",
+   "source": "John’s obituary and Roberta’s obituary, Canadian census",
    "line": "duval",
    "parents": [
     "jb",
     "fr"
    ],
-   "deceased": true
+   "deceased": true,
+   "born": 1925
   },
   "dTherese": {
    "name": "Thérèse Duval",
@@ -1218,15 +1243,17 @@
    "facts": [
     "Child of Jean-Baptiste and Françoise Duval of Bellevue.",
     "Had already died when John’s obituary was written in June 2014.",
-    "Shown under her birth name. A married name isn’t given."
+    "Shown under her birth name. A married name isn’t given.",
+    "Born about the end of 1920 in Saskatchewan, going by age in the census."
    ],
-   "source": "John’s obituary and Roberta’s obituary",
+   "source": "John’s obituary and Roberta’s obituary, Canadian census",
    "line": "duval",
    "parents": [
     "jb",
     "fr"
    ],
-   "deceased": true
+   "deceased": true,
+   "born": 1920
   },
   "dDenise": {
    "name": "Denise Duval",
@@ -1236,15 +1263,17 @@
    "facts": [
     "Child of Jean-Baptiste and Françoise Duval of Bellevue.",
     "Had already died when John’s obituary was written in June 2014.",
-    "Shown under her birth name. A married name isn’t given."
+    "Shown under her birth name. A married name isn’t given.",
+    "Born about 1919 in Saskatchewan, going by age in the census."
    ],
-   "source": "John’s obituary and Roberta’s obituary",
+   "source": "John’s obituary and Roberta’s obituary, Canadian census",
    "line": "duval",
    "parents": [
     "jb",
     "fr"
    ],
-   "deceased": true
+   "deceased": true,
+   "born": 1919
   },
   "dHenri": {
    "name": "Henri Duval",
@@ -1253,15 +1282,17 @@
    "group": "Great-aunts and great-uncles",
    "facts": [
     "Child of Jean-Baptiste and Françoise Duval of Bellevue.",
-    "Had already died when John’s obituary was written in June 2014."
+    "Had already died when John’s obituary was written in June 2014.",
+    "Born about 1922 in Saskatchewan, going by age in the census."
    ],
-   "source": "John’s obituary and Roberta’s obituary",
+   "source": "John’s obituary and Roberta’s obituary, Canadian census",
    "line": "duval",
    "parents": [
     "jb",
     "fr"
    ],
-   "deceased": true
+   "deceased": true,
+   "born": 1922
   },
   "helene": {
    "name": "Hélène Griffin",
@@ -1474,7 +1505,7 @@
    "relation": "Great-aunt or great-uncle",
    "group": "Great-aunts and great-uncles",
    "facts": [
-    "Sibling of Robert Milne. There was at least one more, whose name is missing."
+    "Sibling of Robert Milne."
    ],
    "source": "Tyson, from memory",
    "line": "milne",
@@ -1489,7 +1520,7 @@
    "relation": "Great-uncle",
    "group": "Great-aunts and great-uncles",
    "facts": [
-    "Sibling of Robert Milne. There was at least one more, whose name is missing."
+    "Sibling of Robert Milne."
    ],
    "source": "Tyson, from memory",
    "line": "milne",
@@ -1504,9 +1535,10 @@
    "relation": "Great-uncle",
    "group": "Great-aunts and great-uncles",
    "facts": [
-    "Sibling of Robert Milne. There was at least one more, whose name is missing."
+    "Sibling of Robert Milne.",
+    "Listed as J. James in the 1931 census, living with his parents in Edmonton."
    ],
-   "source": "Tyson, from memory",
+   "source": "Tyson, from memory, Canadian census",
    "line": "milne",
    "parents": [
     "jack",
@@ -1614,16 +1646,18 @@
   },
   "jack": {
    "name": "John Peter “Jack” Milne",
-   "sub": "1885–1964",
+   "sub": "1885 or 1891–1964",
    "relation": "Great-grandfather",
    "group": "Great-grandparents",
-   "source": "Louise, December 2026, and an Ancestry public family tree",
+   "source": "Louise, December 2026, and an Ancestry public family tree, Canadian census",
    "facts": [
     "Known as Jack. Louise remembers her grandparents as Jack Milne and Irene Walker.",
     "An Ancestry family tree lists John Peter Milne, 1885 to 1964, married to Helen Anna Irene Walker. It names one son, Keith Robert, born in Edmonton in 1932.",
     "Father of Robert, Pat, Ray, Jim and at least one more.",
-    "His parents and birthplace haven’t been found.",
-    "That tree says Keith Robert died in 1991, which doesn’t match Grandpa Robert. He may be the fifth Milne child, or the tree may have the date wrong."
+    "That tree says Keith Robert died in 1991, which doesn’t match Grandpa Robert. He may be the fifth Milne child, or the tree may have the date wrong.",
+    "Born in Ontario, as were both his parents. Their names haven’t been found.",
+    "In 1931 he was a brakeman on CN steam trains and owned a five-room house in Inglewood, Edmonton.",
+    "That census gives his age as 40, which would make him about five years younger than the Ancestry tree says."
    ],
    "line": "milne",
    "born": 1885,
@@ -1632,19 +1666,21 @@
     "place": "edmonton",
     "caption": "Edmonton, where Jack’s family lived"
    },
-   "deceased": true
+   "deceased": true,
+   "cool": "He was a brakeman on CN steam trains in 1931. Three generations later, Tyson worked the rails too."
   },
   "irene": {
    "name": "Helen Anna Irene Walker",
    "sub": "1904–1978",
    "relation": "Great-grandmother",
    "group": "Great-grandparents",
-   "source": "Louise, December 2026, and an Ancestry public family tree",
+   "source": "Louise, December 2026, and an Ancestry public family tree, Canadian census",
    "facts": [
     "Known as Irene.",
     "Married Jack Milne, who was 19 years older by the years listed.",
     "Mother of Robert, Pat, Ray, Jim and at least one more.",
-    "Her parents haven’t been found."
+    "Born in Ontario, as were both her parents. The census calls the family Irish and Catholic. Their names haven’t been found.",
+    "In 1931 she was 26, at home in Edmonton with two baby boys, James and John."
    ],
    "line": "milne",
    "born": 1904,
@@ -1663,7 +1699,7 @@
    "facts": [
     "Born about 1848 in Brittany, France. Died in 1933.",
     "Married Marie Yvonne Mahé in 1878.",
-    "Brought his family to Bellevue, Saskatchewan. A local history dates their arrival to 1895.",
+    "Brought his family to Saskatchewan. A local history says 1895, and he told the census 1897. He was farming near St. Louis by 1901.",
     "His children include Yves Marie (1879), Marie Louise (1883), Jeanne Marie (1885), Françoise (1888), Tugdual (1892) and Joséphine (1895).",
     "How we know it is him: his son Yves Marie’s daughter Germaine was born in Bellevue, and her obituary names the same parents as the tree in France."
    ],
@@ -1698,9 +1734,10 @@
    "facts": [
     "Born about 1850. Died in 1924.",
     "Married Marc Savidan in 1878.",
-    "Mother of at least six children."
+    "Mother of at least six children.",
+    "In 1901 she was living near St. Louis with Marc and four of their children."
    ],
-   "source": "two family trees in France",
+   "source": "two family trees in France, Canadian census",
    "line": "duval",
    "deceased": true,
    "born": 1850,
@@ -2160,18 +2197,22 @@
   "gshaw": {
    "name": "George Shaw",
    "sub": "Born about 1879",
-   "relation": "Likely great-great-grandfather",
+   "relation": "Great-great-grandfather",
    "group": "Great-great-grandparents",
    "facts": [
-    "Born about 1879.",
-    "Father of Piney.",
-    "Linked with a Margaret Elliott, but the tree doesn’t name her as Piney’s mother."
+    "Born about 1879 in Ontario. Both his parents were born in Ireland.",
+    "Father of Piney, who is listed with him in 1926 and 1931.",
+    "A carpenter in the Altamont area in 1931.",
+    "The family had been in British Columbia when Piney was born in 1910, and was in Manitoba by about 1913, when their son Lorne was born."
    ],
-   "source": "Ryley Allison’s Ancestry research",
+   "source": "Ryley Allison’s Ancestry research, Canadian census",
    "line": "holliston",
    "deceased": true,
-   "likely": true,
-   "born": 1879
+   "born": 1879,
+   "photo": {
+    "place": "altamont",
+    "caption": "Altamont, where the Shaws lived"
+   }
   },
   "wmus": {
    "name": "William Mussell",
@@ -2241,6 +2282,85 @@
    "likely": true,
    "born": 1776,
    "died": 1866
+  },
+  "jbsr": {
+   "name": "Jean-Baptiste Duval, the father",
+   "sub": "Born about 1854 in France",
+   "relation": "Great-great-grandfather",
+   "group": "Great-great-grandparents",
+   "facts": [
+    "Born about 1854 in France.",
+    "In 1916 he was 62 and living near Bellevue with Aurélie and their son Jean-Baptiste.",
+    "Died between 1916 and 1921, when Aurélie is listed as a widow.",
+    "That 1916 census doesn’t spell out who is related to whom. His name, his age and Aurélie being called “mother” in later years make it clear."
+   ],
+   "source": "Canadian census, 1916 and 1921",
+   "line": "duval",
+   "born": 1854,
+   "deceased": true,
+   "photo": {
+    "place": "bellevue",
+    "caption": "Bellevue, where he joined his son"
+   }
+  },
+  "aurelie": {
+   "name": "Aurélie Duval",
+   "sub": "Born about 1857 in France",
+   "relation": "Great-great-grandmother",
+   "group": "Great-great-grandparents",
+   "facts": [
+    "Born about 1857 in France. Her birth name isn’t recorded.",
+    "Came to Canada in 1914, when she was in her late fifties.",
+    "Lived with her son Jean-Baptiste and his family near Bellevue. She is there in 1916, 1921 and 1931.",
+    "In 1931 she was 74, a widow, and spoke only French."
+   ],
+   "source": "Canadian census, 1916, 1921 and 1931",
+   "line": "duval",
+   "born": 1857,
+   "deceased": true,
+   "cool": "She left France in 1914, the year the First World War began. In 1931 she was under the same roof as Nana, who was a newborn.",
+   "photo": {
+    "place": "bellevue",
+    "caption": "Bellevue, where Aurélie lived"
+   }
+  },
+  "lshaw": {
+   "name": "Louise Shaw",
+   "sub": "Born about 1882",
+   "relation": "Likely great-great-grandmother",
+   "group": "Great-great-grandparents",
+   "facts": [
+    "Born about 1882 in Ontario. Her father was born in Ireland and her mother in Ontario.",
+    "George Shaw’s wife in both 1926 and 1931, with Piney listed as their daughter.",
+    "The 1931 census spells her name Louisa.",
+    "Her birth name isn’t recorded. Ryley’s research links George with a Margaret Elliott, who could be the same woman or an earlier wife."
+   ],
+   "source": "Canadian census, 1926 and 1931",
+   "line": "holliston",
+   "likely": true,
+   "born": 1882,
+   "deceased": true,
+   "cool": "Two sides of the family share a name: Piney’s mother was a Louise too, going by the census.",
+   "photo": {
+    "place": "altamont",
+    "caption": "Altamont, where the Shaws lived"
+   }
+  },
+  "johnb": {
+   "name": "John B. Milne",
+   "sub": "Sibling of Robert Milne",
+   "relation": "Great-uncle",
+   "group": "Great-aunts and great-uncles",
+   "facts": [
+    "Listed as a son of Jack and Irene in the 1931 census.",
+    "Probably the fifth Milne child, whose name was missing."
+   ],
+   "source": "Canadian census, 1931",
+   "line": "milne",
+   "parents": [
+    "jack",
+    "irene"
+   ]
   }
  },
  "lines": {
@@ -2528,7 +2648,9 @@
     "verda",
     "rhol",
     "alpina",
-    "lorna"
+    "lorna",
+    "gshaw",
+    "lshaw"
    ],
    "from": 1884,
    "to": 1953,
@@ -2571,7 +2693,9 @@
     "roberta",
     "john",
     "marc",
-    "mymahe"
+    "mymahe",
+    "jbsr",
+    "aurelie"
    ],
    "from": 1895,
    "to": 1933
@@ -2994,6 +3118,26 @@
    "cool": false
   },
   {
+   "year": 1905,
+   "text": "Walter Reeve arrives in Canada, aged about 21",
+   "line": "reeve",
+   "people": [
+    "walter"
+   ],
+   "place": "winnipeg",
+   "cool": false
+  },
+  {
+   "year": 1908,
+   "text": "Jean-Baptiste Duval arrives from France, give or take a year",
+   "line": "duval",
+   "people": [
+    "jb"
+   ],
+   "place": "bellevue",
+   "cool": false
+  },
+  {
    "year": 1912,
    "text": "Walter Reeve and Annie McLeod marry on December 16",
    "line": "reeve",
@@ -3005,13 +3149,26 @@
    "cool": false
   },
   {
-   "year": 1913,
-   "text": "The Duvals arrive in Bellevue from France, probably this family",
+   "year": 1914,
+   "text": "Aurélie Duval follows her son from France to Saskatchewan",
    "line": "duval",
    "people": [
+    "aurelie",
+    "jbsr",
     "jb"
    ],
    "place": "bellevue",
+   "cool": true
+  },
+  {
+   "year": 1926,
+   "text": "The Hollistons and the Shaws are next to each other in the census. Robert is 18 and Piney is 16",
+   "line": "holliston",
+   "people": [
+    "rhol",
+    "alpina"
+   ],
+   "place": "altamont",
    "cool": true
   },
   {
@@ -3023,6 +3180,19 @@
     "roberta"
    ],
    "place": "davis",
+   "cool": true
+  },
+  {
+   "year": 1931,
+   "text": "The census finds thirteen Duvals in one farmhouse, and Jack Milne braking steam trains for CN",
+   "line": "duval",
+   "people": [
+    "jb",
+    "aurelie",
+    "roberta",
+    "jack"
+   ],
+   "place": "bellevue",
    "cool": true
   },
   {
@@ -3530,28 +3700,158 @@
     "cditor"
    ],
    "note": "From Coventry and Exeter in England to Ontario."
+  },
+  {
+   "title": "The Duval house, 1931",
+   "kind": "Census",
+   "year": 1931,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=84161872&ST=SCTB",
+   "people": [
+    "jb",
+    "fr",
+    "roberta",
+    "aurelie"
+   ],
+   "note": "Thirteen people in one farmhouse, down to newborn Roberta. The index misspells the name as Dural."
+  },
+  {
+   "title": "The Duvals near Bellevue, 1921",
+   "kind": "Census",
+   "year": 1921,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=68531656&ST=SCTB",
+   "people": [
+    "jb",
+    "fr",
+    "aurelie"
+   ],
+   "note": "The record that answered the Quebec question: Jean-Baptiste and his mother were both born in France."
+  },
+  {
+   "title": "Two Jean-Baptiste Duvals, 1916",
+   "kind": "Census",
+   "year": 1916,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=43707814&ST=SCTB",
+   "people": [
+    "jbsr",
+    "jb",
+    "aurelie"
+   ],
+   "note": "Father and son in one household, aged 62 and 33."
+  },
+  {
+   "title": "The Savidans at St. Louis, 1901",
+   "kind": "Census",
+   "year": 1901,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=34454380&ST=SCTB",
+   "people": [
+    "marc",
+    "mymahe",
+    "fr"
+   ],
+   "note": "Françoise is 13. Marc is indexed as “Marie”, one of his middle names."
+  },
+  {
+   "title": "Jack Milne, CN brakeman, 1931",
+   "kind": "Census",
+   "year": 1931,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=85042865&ST=SCTB",
+   "people": [
+    "jack",
+    "irene",
+    "jim",
+    "johnb"
+   ],
+   "note": "Jack, Irene and their first two boys in Inglewood, Edmonton."
+  },
+  {
+   "title": "The Hollistons, 1926",
+   "kind": "Census",
+   "year": 1926,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=71386833&ST=SCTB",
+   "people": [
+    "wmhol",
+    "verda",
+    "rhol"
+   ],
+   "note": "Household 10 on the page. Household 11 is the Shaws."
+  },
+  {
+   "title": "Piney next door, 1926",
+   "kind": "Census",
+   "year": 1926,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=71386841&ST=SCTB",
+   "people": [
+    "alpina",
+    "gshaw",
+    "lshaw"
+   ],
+   "note": "Piney at 16, with her parents and her brother Lorne."
+  },
+  {
+   "title": "Piney the stenographer, 1931",
+   "kind": "Census",
+   "year": 1931,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=83023350&ST=SCTB",
+   "people": [
+    "alpina",
+    "gshaw"
+   ],
+   "note": "Working at a general store for $400 a year."
+  },
+  {
+   "title": "Annie McLeod in Winnipeg, 1911",
+   "kind": "Census",
+   "year": 1911,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=6926358&ST=SCTB",
+   "people": [
+    "annie",
+    "sarah"
+   ],
+   "note": "At home on Ross Avenue, a year before she married Walter."
+  },
+  {
+   "title": "Walter Reeve, newly arrived, 1906",
+   "kind": "Census",
+   "year": 1906,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=1013065&ST=SCTB",
+   "people": [
+    "walter"
+   ],
+   "note": "A 22-year-old servant in Winnipeg, one year off the boat."
+  },
+  {
+   "title": "The Reeves east of Lake Winnipeg, 1926",
+   "kind": "Census",
+   "year": 1926,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=71720136&ST=SCTB",
+   "people": [
+    "walter",
+    "annie",
+    "alexr"
+   ],
+   "note": "Walter, Annie and eight-year-old Alexander."
   }
  ],
  "questions": [
   [
-   "When was Grandpa Robert Milne born, and when did he die?",
-   "We have late 1997 or early 1998. An exact date would help."
+   "Was Grandpa Robert’s full name Keith Robert Milne?",
+   "An Ancestry tree has a son of Jack and Irene by that name, born in Edmonton on September 4, 1932. We need his exact dates."
   ],
   [
    "Who were Jack Milne’s parents, and Irene Walker’s?",
-   "Where did they come from before Edmonton?"
+   "All four were born in Ontario. A marriage certificate would name them."
   ],
   [
-   "Who was the fifth Milne child?",
-   "We have Robert, Pat, Ray and Jim. Was there a Keith, who died around 1991?"
+   "Was there a brother named John B. Milne?",
+   "He is a baby in the 1931 census. We think he is the fifth Milne child."
   ],
   [
-   "Who was Piney’s mother?",
-   "We have her father as George Shaw. Was her mother Margaret Elliott?"
+   "What was Louise Shaw’s birth name?",
+   "She is listed as Piney’s mother. Could she be the Margaret Elliott in Ryley’s tree?"
   ],
   [
    "What part of France were the Duvals from?",
-   "The Savidans came from Brittany. The Duvals’ village is still a mystery."
+   "We now have Jean-Baptiste’s parents, Jean-Baptiste and Aurélie, but not the village or her birth name."
   ],
   [
    "Was Robert Edward Holliston born in May 1908?",
@@ -3604,6 +3904,25 @@
     [
      "Clan MacLeod history",
      "https://clanmacleod.org/about/history/"
+    ]
+   ]
+  },
+  {
+   "year": "DNA",
+   "title": "Métis or Indigenous roots?",
+   "line": "duval",
+   "people": [
+    "jb",
+    "annie",
+    "irene"
+   ],
+   "status": "None found so far, and every line has now been checked.",
+   "text": "All eight great-grandparents have a recorded origin: English, Scottish, Irish or French. The Duvals and Savidans both came straight from France, though Bellevue sits right beside Batoche. A census only records what people told it, so this isn’t the last word.",
+   "next": "A DNA test in the family could back this up or surprise us.",
+   "links": [
+    [
+     "Search the census yourself, no account needed",
+     "https://recherche-collection-search.bac-lac.gc.ca/eng/Census/Search"
     ]
    ]
   }
@@ -3703,24 +4022,26 @@
    ]
   },
   {
-   "when": "By 1912",
+   "when": "1905",
    "line": "reeve",
    "from": "thornton",
    "to": "winnipeg",
-   "text": "Walter Reeve crosses the ocean and marries Annie McLeod in Winnipeg.",
+   "text": "Walter Reeve crosses the ocean. Seven years later he marries Annie McLeod in Winnipeg.",
    "people": [
     "walter",
     "annie"
    ]
   },
   {
-   "when": "1913",
+   "when": "About 1908",
    "line": "duval",
    "from": "france",
    "to": "bellevue",
-   "text": "The Duvals arrive from France too. This is probably our family.",
+   "text": "Jean-Baptiste Duval arrives from France. His parents follow, his mother in 1914.",
    "people": [
-    "jb"
+    "jb",
+    "jbsr",
+    "aurelie"
    ]
   },
   {
