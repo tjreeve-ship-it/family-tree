@@ -724,6 +724,7 @@
    "group": "3× great-grandparents",
    "facts": [
     "Baptised at St Mary’s in Bungay, Suffolk on October 3, 1821, the son of Robert and Mary. Died about 1883.",
+    "He had two older brothers, Robert and James, and a younger sister, Mary Ann.",
     "Ryley’s research lists 13 children, from 1844 to 1865.",
     "At 59, in the 1881 census, he was head of the household at the Green Dragon Inn on Bridge Street, with Eliza.",
     "That old inn closed around 1900. The building still stands as a house called The Old Pub. Today’s Green Dragon in Bungay is a different pub."
@@ -732,7 +733,7 @@
    "line": "reeve",
    "photo": {
     "place": "bungay",
-    "caption": "Bungay, the oldest known Reeve home"
+    "caption": "Bungay, where William was baptised"
    },
    "deceased": true,
    "link": {
@@ -2121,7 +2122,7 @@
    "deceased": true,
    "born": 1580,
    "died": 1636,
-   "cool": "The oldest ancestor in the tree. He was born before 1580, in the time of Shakespeare."
+   "cool": "The oldest Savidan we can name. He was born before 1580, in the time of Shakespeare."
   },
   "mlefil": {
    "name": "Marguerite Le Filoux",
@@ -2727,13 +2728,15 @@
   },
   "robreeve": {
    "name": "Robert Reeve of Bungay",
-   "sub": "Living in 1821",
+   "sub": "About 1792 to after 1823",
    "relation": "4× great-grandfather",
    "group": "4× great-grandparents",
    "facts": [
-    "A labourer in the parish of St Mary, Bungay, in 1821.",
-    "Named as William’s father in the baptism register. His grandson Robert William shares his name.",
-    "The oldest Reeve we can name."
+    "A labourer in Bungay, Suffolk. He and Mary had Robert in 1819, James in 1820, William in 1821 and Mary Ann in 1824.",
+    "Very likely the Robert Reeve born in Earsham on April 25, 1792 and baptised there on May 3, son of Michael and Mary.",
+    "Very likely married Mary Brown at Earsham on May 6, 1811. He signed with a mark.",
+    "What ties him to Earsham: his son Robert, “of Bungay”, was buried there in April 1823, aged four.",
+    "A James Reeve “of Bungay” was buried at Earsham too, in 1819 at 33. That is the exact age of Michael’s son James, so he was probably Robert’s brother."
    ],
    "source": "FreeREG parish registers",
    "line": "reeve",
@@ -2741,16 +2744,23 @@
    "photo": {
     "place": "bungay",
     "caption": "Bungay, where Robert worked as a labourer"
-   }
+   },
+   "parents": [
+    "michreeve",
+    "mburg"
+   ],
+   "cool": "When his four-year-old son died in Bungay, the boy was buried in Earsham. That burial led us to the rest of the Reeves.",
+   "born": 1792
   },
   "maryreeve": {
    "name": "Mary Reeve",
-   "sub": "Living in 1821",
+   "sub": "Born 1788, likely",
    "relation": "4× great-grandmother",
    "group": "4× great-grandparents",
    "facts": [
-    "Wife of Robert Reeve, and mother of William.",
-    "Her birth name isn’t in the register."
+    "Wife of Robert Reeve, and mother of Robert, James, William and Mary Ann.",
+    "Very likely Mary Brown, who married a Robert Reeve at Earsham on May 6, 1811. She signed with a mark.",
+    "If so, she was baptised at Earsham on March 16, 1788, daughter of William Brown and Ann Stimpson."
    ],
    "source": "FreeREG parish registers",
    "line": "reeve",
@@ -2758,7 +2768,12 @@
    "photo": {
     "place": "bungay",
     "caption": "Bungay, where William was baptised"
-   }
+   },
+   "parents": [
+    "wbrown",
+    "astimp"
+   ],
+   "born": 1788
   },
   "wharl": {
    "name": "William Harling the younger",
@@ -4526,13 +4541,156 @@
    "line": "duval",
    "deceased": true,
    "cool": "Her surname, Lasbleiz, is Breton for “wolf killer”."
+  },
+  "michreeve": {
+   "name": "Michael Reeve",
+   "sub": "About 1757–1830",
+   "relation": "Likely 5× great-grandfather",
+   "group": "5× great-grandparents",
+   "facts": [
+    "Lived in Earsham, Norfolk, just across the river from Bungay.",
+    "Buried at All Saints, Earsham on January 12, 1830, aged 73.",
+    "He and Mary had at least six children baptised there: Michael in 1781, Sarah in 1783, James in 1785, Elizabeth in 1788, William in 1790 and Robert in 1792. Elizabeth died at five.",
+    "We haven’t found his own baptism, or his marriage to Mary.",
+    "Marked likely because the link from his son Robert to Robert of Bungay is strong, but no record states it outright."
+   ],
+   "source": "FreeREG parish registers",
+   "line": "reeve",
+   "deceased": true,
+   "likely": true,
+   "born": 1757,
+   "died": 1830,
+   "cool": "The oldest Reeve we can name. He was born about 1757.",
+   "short": "Michael Reeve (1757)"
+  },
+  "mburg": {
+   "name": "Mary Burgoyne",
+   "sub": "1755–1826",
+   "relation": "Likely 5× great-grandmother",
+   "group": "5× great-grandparents",
+   "facts": [
+    "Baptised at All Saints, Earsham on June 8, 1755, daughter of John and Sarah.",
+    "The register calls her “Mary, late Burgoyne, spinster” when her son Robert was baptised.",
+    "Buried at Earsham on October 11, 1826, aged 70.",
+    "A granddaughter was named Mary Burgoin Reeve in 1809."
+   ],
+   "source": "FreeREG parish registers",
+   "line": "reeve",
+   "deceased": true,
+   "likely": true,
+   "born": 1755,
+   "died": 1826,
+   "parents": [
+    "jburg",
+    "sdeekes"
+   ]
+  },
+  "jburg": {
+   "name": "John Burgoin",
+   "sub": "Born 1705",
+   "relation": "Likely 6× great-grandfather",
+   "group": "6× great-grandparents",
+   "facts": [
+    "Baptised at All Saints, Earsham on March 2, 1705, son of Thomas and Mary.",
+    "He had a first family with Alice, starting with a daughter Mary in 1727. Alice had died by 1744.",
+    "Married Sarah Deekes at Earsham on October 2, 1744, as a widower.",
+    "The register spells the name Burgin, Burgen, Burgoin, Burgoine and Burgoyne."
+   ],
+   "source": "FreeREG parish registers",
+   "line": "reeve",
+   "deceased": true,
+   "likely": true,
+   "born": 1705,
+   "parents": [
+    "tburg",
+    "maburg"
+   ],
+   "wedding": {
+    "to": "sdeekes",
+    "date": "October 2, 1744",
+    "place": "Earsham, Norfolk, England"
+   }
+  },
+  "sdeekes": {
+   "name": "Sarah Deekes",
+   "sub": "Died 1780",
+   "relation": "Likely 6× great-grandmother",
+   "group": "6× great-grandparents",
+   "facts": [
+    "Married John Burgoin at Earsham on October 2, 1744.",
+    "Buried at Earsham on May 10, 1780. The entry calls her the wife of John Burgoin."
+   ],
+   "source": "FreeREG parish registers",
+   "line": "reeve",
+   "deceased": true,
+   "likely": true,
+   "died": 1780
+  },
+  "tburg": {
+   "name": "Thomas Burgin",
+   "sub": "Living in 1705",
+   "relation": "Likely 7× great-grandfather",
+   "group": "7× great-grandparents",
+   "facts": [
+    "Named as John’s father at Earsham in 1705."
+   ],
+   "source": "FreeREG parish registers",
+   "line": "reeve",
+   "deceased": true,
+   "likely": true
+  },
+  "maburg": {
+   "name": "Mary Burgin",
+   "sub": "Living in 1705",
+   "relation": "Likely 7× great-grandmother",
+   "group": "7× great-grandparents",
+   "facts": [
+    "Named as John’s mother at Earsham in 1705. Her birth name isn’t in the register."
+   ],
+   "source": "FreeREG parish registers",
+   "line": "reeve",
+   "deceased": true,
+   "likely": true
+  },
+  "wbrown": {
+   "name": "William Brown",
+   "sub": "Married 1785",
+   "relation": "Likely 5× great-grandfather",
+   "group": "5× great-grandparents",
+   "facts": [
+    "Married Ann Stimpson at Earsham, Norfolk on February 8, 1785.",
+    "Their daughter Mary was baptised there on March 16, 1788. She fits the Mary Brown who married Robert Reeve."
+   ],
+   "source": "FreeREG parish registers",
+   "line": "reeve",
+   "deceased": true,
+   "likely": true,
+   "wedding": {
+    "to": "astimp",
+    "date": "February 8, 1785",
+    "place": "Earsham, Norfolk, England"
+   }
+  },
+  "astimp": {
+   "name": "Ann Stimpson",
+   "sub": "Married 1785",
+   "relation": "Likely 5× great-grandmother",
+   "group": "5× great-grandparents",
+   "facts": [
+    "Married William Brown at Earsham, Norfolk on February 8, 1785.",
+    "They had two daughters baptised there, Anne in 1786 and Mary in 1788."
+   ],
+   "source": "FreeREG parish registers",
+   "line": "reeve",
+   "deceased": true,
+   "likely": true
   }
  },
  "lines": {
   "reeve": {
    "name": "Reeve",
    "color": "#8cc8ff",
-   "about": "Dad’s father. English Reeves and Becketts from Suffolk, joined with McLeods, Jardines and Gillespies from the Scottish island of Islay.",
+   "about": "Dad’s father. English Reeves and Becketts from the Norfolk and Suffolk border, joined with McLeods, Jardines and Gillespies from the Scottish island of Islay.",
    "path": [
     [
      "bungay",
@@ -4604,7 +4762,7 @@
     1.44,
     52.46
    ],
-   "note": "A market town in eastern England. The oldest known home of the Reeves and Becketts.",
+   "note": "A market town in eastern England. Home to the Reeves and Becketts.",
    "people": [
     "wreeve",
     "rwreeve",
@@ -5202,6 +5360,28 @@
    ],
    "from": 1562,
    "to": 1735
+  },
+  "earsham": {
+   "name": "Earsham, Norfolk",
+   "at": [
+    1.415,
+    52.452
+   ],
+   "note": "A village just across the River Waveney from Bungay. The oldest known home of the Reeves.",
+   "people": [
+    "michreeve",
+    "mburg",
+    "jburg",
+    "sdeekes",
+    "tburg",
+    "maburg",
+    "wbrown",
+    "astimp",
+    "robreeve",
+    "maryreeve"
+   ],
+   "from": 1705,
+   "to": 1830
   }
  },
  "events": [
@@ -5285,6 +5465,17 @@
    "cool": false
   },
   {
+   "year": 1705,
+   "text": "John Burgoin is baptised in Earsham, Norfolk",
+   "line": "reeve",
+   "people": [
+    "jburg",
+    "tburg",
+    "maburg"
+   ],
+   "place": "earsham"
+  },
+  {
    "year": 1734,
    "text": "Edward Wardley marries Jane Turner in Dennington, Suffolk",
    "line": "reeve",
@@ -5358,6 +5549,17 @@
    ],
    "place": null,
    "cool": false
+  },
+  {
+   "year": 1792,
+   "text": "Robert Reeve is born in Earsham, the sixth child of Michael and Mary",
+   "line": "reeve",
+   "people": [
+    "robreeve",
+    "michreeve",
+    "mburg"
+   ],
+   "place": "earsham"
   },
   {
    "year": 1804,
@@ -5453,6 +5655,17 @@
     "harriet"
    ],
    "place": "bungay",
+   "cool": true
+  },
+  {
+   "year": 1823,
+   "text": "Little Robert Reeve of Bungay is buried in Earsham, aged four",
+   "line": "reeve",
+   "people": [
+    "robreeve",
+    "maryreeve"
+   ],
+   "place": "earsham",
    "cool": true
   },
   {
@@ -7035,6 +7248,62 @@
     "malasb"
    ],
    "note": "Names both sets of parents and both birthplaces."
+  },
+  {
+   "title": "Robert Reeve’s baptism",
+   "kind": "Church record",
+   "year": 1792,
+   "url": "https://www.freereg.org.uk/search_records/6845da8386557454054bc048/robert-reeve-robert-burgoyne-baptism-norfolk-earsham-1792-05-03",
+   "people": [
+    "robreeve",
+    "michreeve",
+    "mburg"
+   ],
+   "note": "Gives his birthday, April 25, and his mother’s birth name, Burgoyne."
+  },
+  {
+   "title": "Robert Reeve and Mary Brown’s marriage",
+   "kind": "Wedding",
+   "year": 1811,
+   "url": "https://www.freereg.org.uk/search_records/6845dbde86557454054c2d5c/robert-reeve-mary-brown-marriage-norfolk-earsham-1811-05-06",
+   "people": [
+    "robreeve",
+    "maryreeve"
+   ],
+   "note": "Married by banns. Both signed with a mark."
+  },
+  {
+   "title": "Little Robert Reeve’s burial",
+   "kind": "Church record",
+   "year": 1823,
+   "url": "https://www.freereg.org.uk/search_records/6845db1886557454054bf55a/robert-reeve-burial-norfolk-earsham-1823-04-13",
+   "people": [
+    "robreeve",
+    "maryreeve"
+   ],
+   "note": "Aged four, of Bungay, buried in Earsham. The clue that joined the two villages."
+  },
+  {
+   "title": "Michael Reeve’s burial",
+   "kind": "Church record",
+   "year": 1830,
+   "url": "https://www.freereg.org.uk/search_records/6845db1c86557454054bf631/michael-reeve-burial-norfolk-earsham-1830-01-12",
+   "people": [
+    "michreeve"
+   ],
+   "note": "Aged 73, so born about 1757."
+  },
+  {
+   "title": "Mary Burgoin’s baptism",
+   "kind": "Church record",
+   "year": 1755,
+   "url": "https://www.freereg.org.uk/search_records/6845da5c86557454054babaa/mary-burgoin-baptism-norfolk-earsham-1755-06-08",
+   "people": [
+    "mburg",
+    "jburg",
+    "sdeekes"
+   ],
+   "note": "Names her parents, John and Sarah."
   }
  ],
  "questions": [
@@ -7080,6 +7349,28 @@
   ]
  ],
  "trails": [
+  {
+   "year": "1757?",
+   "title": "The first Reeve",
+   "line": "reeve",
+   "people": [
+    "michreeve",
+    "robreeve"
+   ],
+   "status": "Traced to Earsham. One generation stuck.",
+   "text": "Michael Reeve died in Earsham in 1830 aged 73, but no baptism turns up for him in the free Norfolk or Suffolk registers. Two leads are close by. Other Reeves lived in Ditchingham, a couple of miles away, where a John Reeve also had a son called Michael. And a Robert Reeve married Elizabeth Mills in Earsham in 1700. Nothing joins them to our Michael yet.",
+   "next": "His marriage to Mary Burgoyne, about 1780. The entry should say which parish he came from.",
+   "links": [
+    [
+     "Michael’s burial",
+     "https://www.freereg.org.uk/search_records/6845db1c86557454054bf631/michael-reeve-burial-norfolk-earsham-1830-01-12"
+    ],
+    [
+     "The other Michael, 1792",
+     "https://www.freereg.org.uk/search_records/6845c0fe8655745405414e50/michael-reeve-burial-norfolk-ditchingham-1792-07-06"
+    ]
+   ]
+  },
   {
    "year": "1753?",
    "title": "The Becketts of Aldeby",
