@@ -208,7 +208,8 @@
     "Married Verda Hughes on November 19, 1902.",
     "Died March 16, 1953 in Altamont, Manitoba, aged 89.",
     "His children include William George, Muriel (“Toots”), Robert and Orwood.",
-    "Listed as Edward in the 1906, 1921 and 1926 censuses, with Verda beside him."
+    "Listed as Edward in the 1906, 1921 and 1926 censuses, with Verda beside him.",
+    "At 17 he was living with George and Catherine in Wolford, Ontario. In 1901 he was still with them, in Manitoba."
    ],
    "source": "Houliston Genealogy Online and Pembina Manitou Archive, Canadian census",
    "line": "holliston",
@@ -231,17 +232,19 @@
   },
   "verda": {
    "name": "Alverda “Verda” Gertrude Hughes",
-   "sub": "Born 1868",
+   "sub": "Born about 1878",
    "relation": "Great-great-grandmother",
    "group": "Great-great-grandparents",
    "facts": [
-    "Born in August 1868 in Ontario.",
+    "Born about 1878 in Ontario. One family tree says August 1868, but four of her five Manitoba censuses put it between 1877 and 1879.",
     "Married William Edmund Holliston on November 19, 1902.",
-    "Her parents aren’t recorded. The census gives her family’s origin as Irish."
+    "Her parents were very likely Robert Hughes, the blacksmith in Innisville, Ontario, and his wife Susan.",
+    "A Verda Hughes is named in a photo of the Innisville school from about 1888.",
+    "The census spells her name Alvinda, Almda, Verda, Viola, Almanda and Alverda."
    ],
-   "source": "Houliston Genealogy Online",
+   "source": "Houliston Genealogy Online, Canadian census",
    "line": "holliston",
-   "born": 1868,
+   "born": 1878,
    "photo": {
     "place": "altamont",
     "caption": "Altamont, the family’s home"
@@ -251,21 +254,27 @@
     "date": "November 19, 1902",
     "place": ""
    },
-   "deceased": true
+   "deceased": true,
+   "parents": [
+    "rhughes",
+    "susanh"
+   ],
+   "cool": "There may be a photo of her as a girl. A Verda Hughes is on the steps of the Innisville school in a picture from about 1888."
   },
   "georgeh": {
    "name": "George Holliston",
    "sub": "About 1835–1905",
-   "relation": "Likely 3× great-grandfather",
+   "relation": "3× great-grandfather",
    "group": "3× great-grandparents",
    "facts": [
     "Born about 1835 in Wolford, Ontario, near Merrickville.",
     "Married Catherine Mussell.",
-    "Died in 1905 in Altamont, Manitoba."
+    "Died in 1905 in Altamont, Manitoba.",
+    "In the census in Wolford in 1851, 1861 and 1881, and in Manitoba by 1901.",
+    "In 1851 he was 17 and living with James and Mary."
    ],
-   "source": "Houliston Genealogy Online and Ancestors of Grace Elizabeth Atkinson",
+   "source": "Houliston Genealogy Online and Ancestors of Grace Elizabeth Atkinson, Canadian census",
    "line": "holliston",
-   "likely": true,
    "parents": [
     "jamesh",
     "marywy"
@@ -281,17 +290,17 @@
   "katie": {
    "name": "Catherine “Katie” Mussell",
    "sub": "About 1840–1937",
-   "relation": "Likely 3× great-grandmother",
+   "relation": "3× great-grandmother",
    "group": "3× great-grandparents",
    "facts": [
     "Born in Merrickville, Ontario. Sources disagree on the year: 1839 or 1842.",
     "Died July 6, 1937 in Altamont, in her nineties.",
     "Altamont was founded as Musselboro.",
-    "Her daughter Jemima lived to 102."
+    "Her daughter Jemima lived to 102.",
+    "In the census with George in 1881 and 1901, and listed as a widow in 1906."
    ],
-   "source": "Houliston Genealogy Online and Pembina Manitou Archive",
+   "source": "Houliston Genealogy Online and Pembina Manitou Archive, Canadian census",
    "line": "holliston",
-   "likely": true,
    "born": 1842,
    "died": 1937,
    "photo": {
@@ -308,18 +317,18 @@
   "jamesh": {
    "name": "James Houliston",
    "sub": "1803–1876",
-   "relation": "Likely 4× great-grandfather",
+   "relation": "4× great-grandfather",
    "group": "4× great-grandparents",
    "facts": [
     "Born June 18, 1803 in the Scottish Borders. Sources disagree on Roxburgh or Duns.",
     "Married Mary Wylie in Yetholm, Roxburghshire on June 1, 1827.",
     "Emigrated to Ontario around 1830. His second child was born in Yetholm in 1828, and the next ones in Ontario.",
     "Died November 2, 1876 in Merrickville, Ontario.",
-    "His name shows up as Holliston, Hollisten, Houliston, Holiston and Hawlistone."
+    "His name shows up as Holliston, Hollisten, Houliston, Holiston and Hawlistone.",
+    "In the 1851 and 1861 censuses at Wolford, Ontario, with Mary and their children."
    ],
-   "source": "Ancestors of Grace Elizabeth Atkinson and public trees on WikiTree and Geni",
+   "source": "Ancestors of Grace Elizabeth Atkinson and public trees on WikiTree and Geni, Canadian census",
    "line": "holliston",
-   "likely": true,
    "parents": [
     "adamh",
     "agnesc"
@@ -337,17 +346,17 @@
   "marywy": {
    "name": "Mary Wylie",
    "sub": "1805–1894",
-   "relation": "Likely 4× great-grandmother",
+   "relation": "4× great-grandmother",
    "group": "4× great-grandparents",
    "facts": [
     "Born January 22, 1805 in Coldstream, Berwickshire, Scotland.",
     "Married James Houliston in Yetholm on June 1, 1827.",
     "Had at least nine children.",
-    "Died January 2, 1894 in Wolford, Ontario, aged 88."
+    "Died January 2, 1894 in Wolford, Ontario, aged 88.",
+    "In 1881 she was 74 and living at Wolford with her son Robert’s family."
    ],
-   "source": "Ancestors of Grace Elizabeth Atkinson",
+   "source": "Ancestors of Grace Elizabeth Atkinson, Canadian census",
    "line": "holliston",
-   "likely": true,
    "parents": [
     "adamw",
     "christian"
@@ -443,9 +452,10 @@
     "The photo comes from a Croydon studio close to Thornton Heath, where he was born.",
     "Came to Canada in 1905. In 1906 he was 22 and working as a servant in Winnipeg.",
     "In 1916 he was in Winnipeg, listed right after his mother-in-law’s household.",
-    "In 1926 the family was counted in the district around Manigotagan, east of Lake Winnipeg."
+    "In 1926 the family was counted in the district around Manigotagan, east of Lake Winnipeg.",
+    "Was granted a quarter section of land in 1921: the southeast quarter of section 4, township 32, range 10, west of the first meridian."
    ],
-   "source": "Tyson and Clan MacLeod genealogy database and Ryley Allison’s Ancestry research, Canadian census",
+   "source": "Tyson and Clan MacLeod genealogy database and Ryley Allison’s Ancestry research, Canadian census, Library and Archives Canada land grants",
    "line": "reeve",
    "parents": [
     "rwreeve",
@@ -1701,9 +1711,11 @@
     "Married Marie Yvonne Mahé in 1878.",
     "Brought his family to Saskatchewan. A local history says 1895, and he told the census 1897. He was farming near St. Louis by 1901.",
     "His children include Yves Marie (1879), Marie Louise (1883), Jeanne Marie (1885), Françoise (1888), Tugdual (1892) and Joséphine (1895).",
-    "How we know it is him: his son Yves Marie’s daughter Germaine was born in Bellevue, and her obituary names the same parents as the tree in France."
+    "How we know it is him: his son Yves Marie’s daughter Germaine was born in Bellevue, and her obituary names the same parents as the tree in France.",
+    "Was granted land in section 2, township 45, range 28, in 1921 or early 1922. His son Yves Marie had been granted part of the same section in 1902.",
+    "A file under “Savidan, Y.M” sits in Prime Minister Wilfrid Laurier’s papers from 1905. That is very likely his son Yves Marie."
    ],
-   "source": "Ryley Allison’s Ancestry research, two family trees in France and Germaine Georget’s obituary",
+   "source": "Ryley Allison’s Ancestry research, two family trees in France and Germaine Georget’s obituary, Library and Archives Canada",
    "line": "duval",
    "deceased": true,
    "parents": [
@@ -2361,6 +2373,73 @@
     "jack",
     "irene"
    ]
+  },
+  "rhughes": {
+   "name": "Robert Hughes",
+   "sub": "Born about 1846",
+   "relation": "Likely 3× great-grandfather",
+   "group": "3× great-grandparents",
+   "facts": [
+    "Born about 1846 in Ontario, to an Irish family.",
+    "The blacksmith at Innisville, a village in Drummond Township near Perth, Ontario.",
+    "Married Christena McLaren on February 10, 1870. She died at Innisville in October 1873, aged 22.",
+    "By 1881 he was married to Susan, with a two-year-old listed as Alvinda.",
+    "Why we think he is Verda’s father: the girl in his house is “Almda Gertrude” in 1891, with the right age, the right middle name and the same Irish origin. No record yet names him beside Verda Holliston."
+   ],
+   "source": "Canadian census, 1881 and 1891, and Lanark County records shared by Linda Seccaspina",
+   "line": "holliston",
+   "likely": true,
+   "deceased": true,
+   "born": 1846,
+   "parents": [
+    "rhugsr",
+    "itoml"
+   ],
+   "cool": "He was the village blacksmith in Innisville, Ontario."
+  },
+  "susanh": {
+   "name": "Susan Hughes",
+   "sub": "Born about 1856",
+   "relation": "Likely 3× great-grandmother",
+   "group": "3× great-grandparents",
+   "facts": [
+    "Born about 1856 in Ontario, to an Irish family.",
+    "Wife of Robert Hughes, the Innisville blacksmith, in 1881 and 1891.",
+    "Mother of Alverda and William James.",
+    "Her birth name isn’t recorded."
+   ],
+   "source": "Canadian census, 1881 and 1891",
+   "line": "holliston",
+   "likely": true,
+   "deceased": true,
+   "born": 1856
+  },
+  "rhugsr": {
+   "name": "Robert Hughes, the elder",
+   "sub": "Dates unknown",
+   "relation": "Likely 4× great-grandfather",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Named as the father of Robert, the blacksmith, in an 1870 marriage record.",
+    "His family’s origin is given as Irish."
+   ],
+   "source": "Lanark County marriage record, 1870",
+   "line": "holliston",
+   "likely": true,
+   "deceased": true
+  },
+  "itoml": {
+   "name": "Isabella Tomlinson",
+   "sub": "Dates unknown",
+   "relation": "Likely 4× great-grandmother",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Named as the mother of Robert, the blacksmith, in an 1870 marriage record."
+   ],
+   "source": "Lanark County marriage record, 1870",
+   "line": "holliston",
+   "likely": true,
+   "deceased": true
   }
  },
  "lines": {
@@ -3042,6 +3121,16 @@
    "cool": true
   },
   {
+   "year": 1870,
+   "text": "Robert Hughes, the Innisville blacksmith, marries his first wife. She dies three years later",
+   "line": "holliston",
+   "people": [
+    "rhughes"
+   ],
+   "place": null,
+   "cool": false
+  },
+  {
    "year": 1871,
    "text": "Robert William Reeve marries Celia Beckett",
    "line": "reeve",
@@ -3083,6 +3172,16 @@
    ],
    "place": null,
    "cool": false
+  },
+  {
+   "year": 1888,
+   "text": "Someone photographs the Innisville school, with a Verda Hughes on the steps",
+   "line": "holliston",
+   "people": [
+    "verda"
+   ],
+   "place": null,
+   "cool": true
   },
   {
    "year": 1890,
@@ -3128,6 +3227,16 @@
    "cool": false
   },
   {
+   "year": 1905,
+   "text": "A Savidan file lands in Prime Minister Laurier’s papers, very likely from Marc’s son Yves Marie",
+   "line": "duval",
+   "people": [
+    "marc"
+   ],
+   "place": "bellevue",
+   "cool": true
+  },
+  {
    "year": 1908,
    "text": "Jean-Baptiste Duval arrives from France, give or take a year",
    "line": "duval",
@@ -3158,6 +3267,17 @@
     "jb"
    ],
    "place": "bellevue",
+   "cool": true
+  },
+  {
+   "year": 1921,
+   "text": "Walter Reeve is granted a quarter section of land in Manitoba",
+   "line": "reeve",
+   "people": [
+    "walter",
+    "annie"
+   ],
+   "place": "davis",
    "cool": true
   },
   {
@@ -3830,6 +3950,119 @@
     "alexr"
    ],
    "note": "Walter, Annie and eight-year-old Alexander."
+  },
+  {
+   "title": "George, Katie and William Holliston, 1881",
+   "kind": "Census",
+   "year": 1881,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=18993144&ST=SCTB",
+   "people": [
+    "wmhol",
+    "georgeh",
+    "katie"
+   ],
+   "note": "William is 17, at home in Wolford, Ontario. This ties him to his parents."
+  },
+  {
+   "title": "The Hollistons in Manitoba, 1901",
+   "kind": "Census",
+   "year": 1901,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=33737707&ST=SCTB",
+   "people": [
+    "wmhol",
+    "georgeh",
+    "katie"
+   ],
+   "note": "William, 35, still with his parents. Indexed as Holleston."
+  },
+  {
+   "title": "James and Mary’s household, 1851",
+   "kind": "Census",
+   "year": 1851,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=23085632&ST=SCTB",
+   "people": [
+    "georgeh",
+    "jamesh",
+    "marywy"
+   ],
+   "note": "George at 17 with the family in Wolford. Indexed as Holiston."
+  },
+  {
+   "title": "Alverda Hughes at 12, 1891",
+   "kind": "Census",
+   "year": 1891,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=25822610&ST=SCTB",
+   "people": [
+    "verda",
+    "rhughes",
+    "susanh"
+   ],
+   "note": "Indexed as “Almda Gertrude”. The middle name is the clue."
+  },
+  {
+   "title": "Alverda Hughes at two, 1881",
+   "kind": "Census",
+   "year": 1881,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=19078388&ST=SCTB",
+   "people": [
+    "verda",
+    "rhughes",
+    "susanh"
+   ],
+   "note": "The same household ten years earlier. Her father is a blacksmith."
+  },
+  {
+   "title": "Innisville school, about 1888",
+   "kind": "Photo",
+   "year": 1888,
+   "url": "https://lindaseccaspina.wordpress.com/2020/08/05/genealogy-hello-from-calgary-hughes-innisville/",
+   "people": [
+    "verda"
+   ],
+   "note": "A class photo with Verda Hughes and Will Hughes named in the caption."
+  },
+  {
+   "title": "Robert Hughes’s first marriage, 1870",
+   "kind": "Wedding",
+   "year": 1870,
+   "url": "https://lindaseccaspina.wordpress.com/2017/10/05/an-amazing-innisville-find/",
+   "people": [
+    "rhughes",
+    "rhugsr",
+    "itoml"
+   ],
+   "note": "Gives his trade, his village and both his parents’ names."
+  },
+  {
+   "title": "Walter Reeve’s homestead, 1921",
+   "kind": "Land",
+   "year": 1921,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=fonandcol&IdNumber=7261380",
+   "people": [
+    "walter",
+    "annie"
+   ],
+   "note": "The exact quarter section, so you could go and stand on it."
+  },
+  {
+   "title": "Marc Savidan’s land, 1921",
+   "kind": "Land",
+   "year": 1921,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=fonandcol&IdNumber=7258781",
+   "people": [
+    "marc"
+   ],
+   "note": "Beside his son’s land in the same section."
+  },
+  {
+   "title": "A Savidan file in Laurier’s papers, 1905",
+   "kind": "Letter",
+   "year": 1905,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=fonandcol&IdNumber=3900654",
+   "people": [
+    "marc"
+   ],
+   "note": "The file isn’t online. A copy can be ordered from Library and Archives Canada."
   }
  ],
  "questions": [
@@ -3839,7 +4072,7 @@
   ],
   [
    "Who were Jack Milne’s parents, and Irene Walker’s?",
-   "All four were born in Ontario. A marriage certificate would name them."
+   "The 1931 census says all four were born in Ontario. Did Irene grow up in Chalk River?"
   ],
   [
    "Was there a brother named John B. Milne?",
@@ -3848,6 +4081,10 @@
   [
    "What was Louise Shaw’s birth name?",
    "She is listed as Piney’s mother. Could she be the Margaret Elliott in Ryley’s tree?"
+  ],
+  [
+   "Did Verda Hughes come from Innisville, Ontario?",
+   "We think her father was the blacksmith there. Does anyone remember a brother Will?"
   ],
   [
    "What part of France were the Duvals from?",
@@ -3916,13 +4153,30 @@
     "annie",
     "irene"
    ],
-   "status": "None found so far, and every line has now been checked.",
-   "text": "All eight great-grandparents have a recorded origin: English, Scottish, Irish or French. The Duvals and Savidans both came straight from France, though Bellevue sits right beside Batoche. A census only records what people told it, so this isn’t the last word.",
+   "status": "None found so far, in the census or in scrip.",
+   "text": "All eight great-grandparents have a recorded origin: English, Scottish, Irish or French. We also searched the national archives for scrip, the land and money certificates issued to Métis families. Nothing turned up for the Savidans, the Hollistons, Alexander McLeod or Sarah Jardine. Several Duvals do appear, but they were Red River families, and ours came from France about 1908. The parents of Jack Milne and Irene Walker are still unnamed, so this isn’t the last word.",
    "next": "A DNA test in the family could back this up or surprise us.",
    "links": [
     [
      "Search the census yourself, no account needed",
      "https://recherche-collection-search.bac-lac.gc.ca/eng/Census/Search"
+    ]
+   ]
+  },
+  {
+   "year": "1921",
+   "title": "Irene Walker of Chalk River",
+   "line": "milne",
+   "people": [
+    "irene"
+   ],
+   "status": "A good candidate, not proven.",
+   "text": "In 1921 an Irene Walker, 17 and of Irish origin, was living in Chalk River, a railway village in Ontario, with Isaac, Margaret and a sister, Loretta. The age and origin fit our Irene, who later married a railway man. What doesn’t fit is that Isaac and Margaret were born in Quebec, and our Irene’s census says her parents were born in Ontario.",
+   "next": "Irene and Jack’s marriage record, or a family memory of a sister Loretta.",
+   "links": [
+    [
+     "See the 1921 record",
+     "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=65203661&ST=SCTB"
     ]
    ]
   }
