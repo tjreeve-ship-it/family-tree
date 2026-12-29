@@ -304,7 +304,8 @@
     "Died July 6, 1937 in Altamont, in her nineties.",
     "Altamont was founded as Musselboro.",
     "Her daughter Jemima lived to 102.",
-    "In the census with George in 1881 and 1901, and listed as a widow in 1906."
+    "In the census with George in 1881 and 1901, and listed as a widow in 1906.",
+    "In 1851 she was nine, at home in Wolford with William and Jemima."
    ],
    "source": "Houliston Genealogy Online and Pembina Manitou Archive, Canadian census",
    "line": "holliston",
@@ -976,7 +977,8 @@
     "Born in 1800 in Dumfriesshire, Scotland.",
     "Died July 20, 1871 in Collingwood, Ontario.",
     "Islay families began settling Nottawasaga, near today’s Collingwood, around 1834. The settlement was called the Scotch Line.",
-    "A pioneer’s 1884 memoir remembers an Andrew Jardine as the township’s clerk or treasurer. It may well be him, though another Andrew Jardine farmed there too."
+    "A pioneer’s 1884 memoir remembers an Andrew Jardine as the township’s clerk or treasurer. It may well be him, though another Andrew Jardine farmed there too.",
+    "After Isabella died in 1837 he married Margaret McDermid, and had more children."
    ],
    "source": "Clan MacLeod genealogy database and Reminiscences of a Canadian Pioneer",
    "line": "reeve",
@@ -1023,13 +1025,14 @@
    "relation": "4× great-grandfather",
    "group": "4× great-grandparents",
    "facts": [
-    "Born in 1810 on Islay, Scotland.",
+    "Born in 1810 on Islay, Scotland. The family lived at Kilnave, on the shore of Loch Gruinart.",
     "Died May 23, 1883 in Collingwood, Ontario.",
     "Farmed Lot 30 on the 11th Concession of Nottawasaga, near Collingwood.",
-    "His son Alexander’s obituary says the family came to Canada in 1841. Another listing says by 1837.",
-    "Buried at First Presbyterian Cemetery, Collingwood."
+    "His son Alexander’s obituary says the family came to Canada in 1841. That fits, since children were still being born on Islay in 1836, 1838 and 1840.",
+    "Buried at First Presbyterian Cemetery, Collingwood.",
+    "Married Mary McNeil on Islay in 1833. One record gives May 20."
    ],
-   "source": "Clan MacLeod genealogy database and Norma Gillespie’s family history site",
+   "source": "Clan MacLeod genealogy database and Norma Gillespie’s family history site, Islay parish records on the same site",
    "line": "reeve",
    "born": 1810,
    "died": 1883,
@@ -1041,7 +1044,10 @@
    "link": {
     "title": "Clan MacLeod database record",
     "url": "https://mgd.clanmacleod.org/CMSC/D0022/I265.html"
-   }
+   },
+   "parents": [
+    "johng"
+   ]
   },
   "marymn": {
    "name": "Mary MacNeill",
@@ -1050,10 +1056,11 @@
    "group": "4× great-grandparents",
    "facts": [
     "Born July 18, 1816 on Islay, Scotland.",
-    "Her daughter Mary was born there in 1833, when she was 16.",
+    "Married Donald on Islay in 1833. Their daughter Mary was born that May.",
     "Died October 2, 1892 in Collingwood, Ontario.",
     "Raised 13 children, according to Norma Gillespie’s family history site.",
-    "Buried at First Presbyterian Cemetery, Collingwood."
+    "Buried at First Presbyterian Cemetery, Collingwood.",
+    "Sources disagree on her birth. The database says 1816, and an Ontario death record points to 1814."
    ],
    "source": "Clan MacLeod genealogy database and Norma Gillespie’s family history site",
    "line": "reeve",
@@ -2256,69 +2263,80 @@
   "wmus": {
    "name": "William Mussell",
    "sub": "Born 1812",
-   "relation": "Likely 4× great-grandfather",
+   "relation": "4× great-grandfather",
    "group": "4× great-grandparents",
    "facts": [
-    "Born in 1812 in Queenston, Ontario, the year of the Battle of Queenston Heights.",
-    "Married Jemima Lundy. They raised their family at Merrickville, Ontario."
+    "Born in 1812 in Queenston, Ontario, the year of the Battle of Queenston Heights. His father was a soldier in the 41st Regiment, which was posted along that river.",
+    "Took out a licence to marry Jemima Lundy on February 5, 1838. They raised their family at Merrickville, Ontario.",
+    "In 1851 he was 39 and living at Wolford with Jemima and their children, including Catherine, nine."
    ],
-   "source": "WikiTree and MyHeritage",
+   "source": "WikiTree and MyHeritage, Library and Archives Canada, Canadian census",
    "line": "holliston",
    "deceased": true,
    "parents": [
     "jmus",
     "cditor"
    ],
-   "likely": true,
    "born": 1812,
-   "cool": "He was born in Queenston in 1812, the year British, Canadian and Mohawk forces won a famous battle there."
+   "cool": "He was born in Queenston in 1812, the year British, Canadian and Mohawk forces won a famous battle there.",
+   "wedding": {
+    "to": "jlundy",
+    "date": "1838",
+    "place": "Ontario"
+   }
   },
   "jlundy": {
    "name": "Jemima Lundy",
    "sub": "Born 1820",
-   "relation": "Likely 4× great-grandmother",
+   "relation": "4× great-grandmother",
    "group": "4× great-grandparents",
    "facts": [
-    "Born in 1820 in Armagh, Ireland.",
-    "Married William Mussell.",
-    "The only Irish-born ancestor found so far."
+    "Born about 1820 in Ireland. Family trees say Armagh.",
+    "Married William Mussell in 1838. The licence is dated February 5.",
+    "The only Irish-born ancestor we have proof for. Robert Hughes the elder was very likely another.",
+    "She isn’t from the Lundy’s Lane family of Niagara Falls, as far as we can tell. They came from New Jersey, and she was born in Ireland."
    ],
-   "source": "WikiTree and MyHeritage",
+   "source": "WikiTree and MyHeritage, Library and Archives Canada, Canadian census",
    "line": "holliston",
    "deceased": true,
-   "likely": true,
    "born": 1820
   },
   "jmus": {
    "name": "John Mussell",
    "sub": "About 1776–1851",
-   "relation": "Likely 5× great-grandfather",
+   "relation": "5× great-grandfather",
    "group": "5× great-grandparents",
    "facts": [
-    "Born about 1776 in Coventry, England. Died in 1851 in Merrickville, Ontario.",
-    "Married Catherine Ditor in Exeter, England in August 1804."
+    "Born in England about 1776. Family trees say Coventry.",
+    "Married Catherine Ditor in Exeter, England in August 1804.",
+    "A private in the 41st Regiment of Foot, the only full British regiment in Upper Canada when the War of 1812 broke out.",
+    "The regiment’s pay lists follow him through the war: Quebec and Chippawa in the spring of 1812, then Chippawa, Fort Erie and Amherstburg that winter.",
+    "Listed as a prisoner of war in the last three months of 1813. Many of the 41st were captured at the Battle of the Thames that October, so that is most likely where. He was back on duty by the end of 1814.",
+    "Petitioned for land at Wolford in 1819, through the Perth Military Settlement for old soldiers.",
+    "In the 1851 census at Wolford, aged 74, with Catherine beside him. Died in 1851 in Merrickville."
    ],
-   "source": "WikiTree and MyHeritage",
+   "source": "WikiTree and MyHeritage, Library and Archives Canada, 41st Regiment pay lists (WO 12/5416) at the Niagara-on-the-Lake Museum, Canadian census",
    "line": "holliston",
    "deceased": true,
-   "likely": true,
    "born": 1776,
-   "died": 1851
+   "died": 1851,
+   "cool": "He was a redcoat in the War of 1812, was taken prisoner in 1813, and settled in Ontario when it was over."
   },
   "cditor": {
    "name": "Catherine Ditor",
    "sub": "About 1776–1866",
-   "relation": "Likely 5× great-grandmother",
+   "relation": "5× great-grandmother",
    "group": "5× great-grandparents",
    "facts": [
     "Born in England, about 1776 to 1780.",
     "Married John Mussell in Exeter in August 1804.",
-    "Died in February 1866 in Merrickville, Ontario."
+    "Died in February 1866 in Merrickville, Ontario.",
+    "In 1851 she was 72, living at Wolford with John.",
+    "She was an army wife. Her son William was born at Queenston in 1812, while the regiment was guarding the Niagara River."
    ],
-   "source": "WikiTree and MyHeritage and Geni",
+   "source": "WikiTree and MyHeritage and Geni, Canadian census",
    "line": "holliston",
    "deceased": true,
-   "likely": true,
    "born": 1776,
    "died": 1866
   },
@@ -2527,6 +2545,69 @@
     "place": "altamont",
     "caption": "Altamont, where the Shaws lived"
    }
+  },
+  "johng": {
+   "name": "John Gillespie",
+   "sub": "About 1780–1862",
+   "relation": "Likely 5× great-grandfather",
+   "group": "5× great-grandparents",
+   "facts": [
+    "Born about 1780 at Kilnave, on Islay, Scotland.",
+    "Died there on May 3, 1862.",
+    "Why he is marked likely: one family tree lists him as father of a Donald Gillespie with our Donald’s exact years, and parish records put our Donald at Kilnave too. We haven’t seen a record naming the two together."
+   ],
+   "source": "An Ancestry family tree, 2026",
+   "born": 1780,
+   "died": 1862,
+   "parents": [
+    "archg",
+    "mmccan"
+   ],
+   "line": "reeve",
+   "deceased": true,
+   "likely": true,
+   "photo": {
+    "place": "bowmore",
+    "caption": "Bowmore on Islay, the Gillespies’ island"
+   }
+  },
+  "archg": {
+   "name": "Archibald Gillespie",
+   "sub": "Born about 1750",
+   "relation": "Likely 6× great-grandfather",
+   "group": "6× great-grandparents",
+   "facts": [
+    "Born about 1750.",
+    "Named as John’s father in one family tree."
+   ],
+   "source": "An Ancestry family tree, 2026",
+   "born": 1750,
+   "line": "reeve",
+   "deceased": true,
+   "likely": true,
+   "photo": {
+    "place": "bowmore",
+    "caption": "Bowmore on Islay, the Gillespies’ island"
+   }
+  },
+  "mmccan": {
+   "name": "Margaret McCannell",
+   "sub": "Born about 1750",
+   "relation": "Likely 6× great-grandmother",
+   "group": "6× great-grandparents",
+   "facts": [
+    "Born about 1750.",
+    "Named as John’s mother in one family tree."
+   ],
+   "source": "An Ancestry family tree, 2026",
+   "born": 1750,
+   "line": "reeve",
+   "deceased": true,
+   "likely": true,
+   "photo": {
+    "place": "bowmore",
+    "caption": "Bowmore on Islay, the Gillespies’ island"
+   }
   }
  },
  "lines": {
@@ -2647,7 +2728,7 @@
     -6.19,
     55.68
    ],
-   "note": "Home island of the McCuaigs, Gillespies, MacNeills, Dallases and Jardines. The records say Islay but not which village.",
+   "note": "Home island of the McCuaigs, Gillespies, MacNeills, Dallases and Jardines. The Gillespies lived at Kilnave, on Loch Gruinart. For the others the records only say Islay.",
    "people": [
     "donmc",
     "james",
@@ -2655,7 +2736,8 @@
     "johnj",
     "maryg",
     "dong",
-    "marymn"
+    "marymn",
+    "johng"
    ],
    "from": 1804,
    "to": 1833,
@@ -3069,6 +3151,21 @@
    ],
    "from": 1911,
    "to": 1911
+  },
+  "niagara": {
+   "name": "Queenston and Chippawa, Ontario",
+   "at": [
+    -79.05,
+    43.12
+   ],
+   "note": "Villages on the Niagara River. John Mussell’s regiment was posted along it when the War of 1812 began, and his son William was born at Queenston that year.",
+   "people": [
+    "jmus",
+    "cditor",
+    "wmus"
+   ],
+   "from": 1812,
+   "to": 1813
   }
  },
  "events": [
@@ -3137,12 +3234,34 @@
   },
   {
    "year": 1812,
-   "text": "William Mussell is born at Queenston in the year of the famous battle",
+   "text": "William Mussell is born at Queenston while his father’s regiment guards the river. The famous battle is fought there that October",
    "line": "holliston",
    "people": [
-    "wmus"
+    "wmus",
+    "jmus"
+   ],
+   "place": "niagara",
+   "cool": false
+  },
+  {
+   "year": 1813,
+   "text": "Private John Mussell of the 41st Regiment is a prisoner of war",
+   "line": "holliston",
+   "people": [
+    "jmus"
    ],
    "place": null,
+   "cool": true
+  },
+  {
+   "year": 1819,
+   "text": "John Mussell, now an old soldier, asks for land at Wolford, Ontario",
+   "line": "holliston",
+   "people": [
+    "jmus",
+    "cditor"
+   ],
+   "place": "merrickville",
    "cool": false
   },
   {
@@ -3185,6 +3304,28 @@
     "harriet"
    ],
    "place": "bungay",
+   "cool": false
+  },
+  {
+   "year": 1833,
+   "text": "Donald Gillespie marries Mary McNeil on Islay",
+   "line": "reeve",
+   "people": [
+    "dong",
+    "marymn"
+   ],
+   "place": "portellen",
+   "cool": false
+  },
+  {
+   "year": 1838,
+   "text": "William Mussell and Jemima Lundy take out a marriage licence",
+   "line": "holliston",
+   "people": [
+    "wmus",
+    "jlundy"
+   ],
+   "place": "merrickville",
    "cool": false
   },
   {
@@ -4356,6 +4497,114 @@
     "rhughes"
    ],
    "note": "In Drummond, a year after his first wedding."
+  },
+  {
+   "title": "John Mussell, private in the 41st",
+   "kind": "Military",
+   "year": 1819,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=war1812&IdNumber=12652",
+   "people": [
+    "jmus"
+   ],
+   "note": "Filed with War of 1812 land papers. Gives his rank, his regiment and Wolford. Spelled Mussel."
+  },
+  {
+   "title": "The 41st Regiment’s pay lists, 1812 to 1814",
+   "kind": "Military",
+   "year": 1812,
+   "url": "https://notlmuseum.ca/research/download/81/5/161",
+   "people": [
+    "jmus"
+   ],
+   "note": "A long file. Search it for “Mussell” to follow him from Chippawa to prisoner of war."
+  },
+  {
+   "title": "John Mussell’s land petition, 1819",
+   "kind": "Land",
+   "year": 1819,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=lanpetuppcan&IdNumber=75855",
+   "people": [
+    "jmus"
+   ],
+   "note": "Part of the Perth Military Settlement papers."
+  },
+  {
+   "title": "William Mussell and Jemima Lundy’s marriage licence, 1838",
+   "kind": "Wedding",
+   "year": 1838,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=marbonandlic&IdNumber=11534",
+   "people": [
+    "wmus",
+    "jlundy"
+   ],
+   "note": "Dated February 5, 1838. Her name is spelled Jemina."
+  },
+  {
+   "title": "John Mussell at 74, 1851",
+   "kind": "Census",
+   "year": 1851,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=23478578&ST=SCTB",
+   "people": [
+    "jmus",
+    "cditor"
+   ],
+   "note": "Born in England. Catherine is on the next line."
+  },
+  {
+   "title": "The Mussells at Wolford, 1851",
+   "kind": "Census",
+   "year": 1851,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=23478595&ST=SCTB",
+   "people": [
+    "wmus",
+    "jlundy",
+    "katie"
+   ],
+   "note": "William, then Jemima, then the children. Katie is four lines down."
+  },
+  {
+   "title": "Donald Gillespie and Mary McNeil’s marriage",
+   "kind": "Wedding",
+   "year": 1833,
+   "url": "https://normagillespie.ca/scotland-argyll-isle-of-islay-marriages/",
+   "people": [
+    "dong",
+    "marymn"
+   ],
+   "note": "At Kilnave, on Islay. Look under D."
+  },
+  {
+   "title": "Gillespie births at Kilnave",
+   "kind": "Family tree",
+   "year": 1836,
+   "url": "https://normagillespie.ca/scotland-argyll-isle-of-islay-births/",
+   "people": [
+    "dong",
+    "marymn"
+   ],
+   "note": "Lists John in 1836, Ann in 1838 and Margaret in 1840, children of Donald and Mary."
+  },
+  {
+   "title": "John Gillespie of Kilnave on Ancestry",
+   "kind": "Family tree",
+   "year": 1862,
+   "url": "https://www.ancestry.com.au/genealogy/records/john-gillespie-24-12tlrff",
+   "people": [
+    "johng",
+    "archg",
+    "mmccan"
+   ],
+   "note": "One family tree, not a record."
+  },
+  {
+   "title": "Yves Marie Savidan’s land, 1902",
+   "kind": "Land",
+   "year": 1902,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=fonandcol&IdNumber=7123415",
+   "people": [
+    "marc"
+   ],
+   "note": "Marc’s eldest son. Granted between June and August 1902."
   }
  ],
  "questions": [
@@ -4531,6 +4780,18 @@
   }
  ],
  "journey": [
+  {
+   "when": "By 1819",
+   "line": "holliston",
+   "from": "niagara",
+   "to": "merrickville",
+   "text": "Private John Mussell leaves the army and settles at Wolford with Catherine and their children.",
+   "people": [
+    "jmus",
+    "cditor",
+    "wmus"
+   ]
+  },
   {
    "when": "About 1830",
    "line": "holliston",
