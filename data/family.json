@@ -176,9 +176,9 @@
     "Known as Piney.",
     "Born July 6, 1910. Died December 29, 1976.",
     "Her obituary is listed with Altamont Cemetery under Holliston, born Shaw.",
-    "The names of her parents haven’t been found."
+    "Ryley’s research names her father as George Shaw. Her mother isn’t settled yet, though George’s wife Margaret Elliott is a possibility."
    ],
-   "source": "Tyson and Pembina Manitou Archive",
+   "source": "Tyson and Pembina Manitou Archive and Ryley Allison’s Ancestry research",
    "line": "holliston",
    "born": 1910,
    "died": 1976,
@@ -187,7 +187,10 @@
     "caption": "Altamont, where Piney’s obituary is filed"
    },
    "cool": "Everyone called her Piney, from her middle name Alpina.",
-   "deceased": true
+   "deceased": true,
+   "parents": [
+    "gshaw"
+   ]
   },
   "wmhol": {
    "name": "William Edmund Holliston",
@@ -292,7 +295,11 @@
     "caption": "Altamont, first called Musselboro"
    },
    "cool": "Altamont was founded as Musselboro, and Katie was a Mussell. Her daughter Jemima lived to 102.",
-   "deceased": true
+   "deceased": true,
+   "parents": [
+    "wmus",
+    "jlundy"
+   ]
   },
   "jamesh": {
    "name": "James Houliston",
@@ -397,8 +404,7 @@
    "likely": true,
    "deceased": true,
    "born": 1774,
-   "died": 1834,
-   "cool": "The earliest birth in the tree: 1774, while Canada was still a British colony."
+   "died": 1834
   },
   "christian": {
    "name": "Christian Orkney",
@@ -428,9 +434,11 @@
     "Born January 17, 1884 in Thornton Heath, Surrey, England.",
     "Married Annie Belle McLeod in Winnipeg on December 16, 1912.",
     "Their children were born at Davis Point, a small place on Lake Manitoba.",
-    "Died December 10, 1955 in Winnipeg. Buried at Chapel Lawn."
+    "Died December 10, 1955 in Winnipeg. Buried at Chapel Lawn.",
+    "His brothers and sisters are listed as Edith, Charles, William, Harry Ernest, Frederick, Herbert, Arthur, Reginald, Florence and Mabel.",
+    "The photo comes from a Croydon studio close to Thornton Heath, where he was born."
    ],
-   "source": "Tyson and Clan MacLeod genealogy database",
+   "source": "Tyson and Clan MacLeod genealogy database and Ryley Allison’s Ancestry research",
    "line": "reeve",
    "parents": [
     "rwreeve",
@@ -452,7 +460,14 @@
    "link": {
     "title": "Clan MacLeod database record",
     "url": "https://mgd.clanmacleod.org/CMSC/D0059/I244.html"
-   }
+   },
+   "portrait": "walter-reeve-face.jpg",
+   "photos": [
+    {
+     "file": "walter-reeve.jpg",
+     "caption": "Walter as a young man, by Herbert Lee of 85 Whitehorse Road, Croydon. Shared from Ryley’s family research"
+    }
+   ]
   },
   "annie": {
    "name": "Annie Belle McLeod",
@@ -552,17 +567,20 @@
   },
   "rwreeve": {
    "name": "Robert William Reeve",
-   "sub": "Born about 1846",
+   "sub": "About 1846–1918",
    "relation": "Great-great-grandfather",
    "group": "Great-great-grandparents",
    "facts": [
     "Born about 1846 in Bungay, Suffolk, England.",
-    "Married Celia Eliza Beckett on August 28, 1871."
+    "Married Celia Eliza Beckett on August 28, 1871.",
+    "Died in 1918.",
+    "Father of at least eleven children, Walter Percy among them."
    ],
-   "source": "Clan MacLeod genealogy database",
+   "source": "Clan MacLeod genealogy database and Ryley Allison’s Ancestry research",
    "line": "reeve",
    "parents": [
-    "wreeve"
+    "wreeve",
+    "eharl"
    ],
    "born": 1846,
    "photo": {
@@ -578,18 +596,20 @@
    "link": {
     "title": "Clan MacLeod database record",
     "url": "https://mgd.clanmacleod.org/CMSC/D0061/I246.html"
-   }
+   },
+   "died": 1918
   },
   "celia": {
    "name": "Celia Eliza Beckett",
-   "sub": "Born about 1841",
+   "sub": "1840s–1927",
    "relation": "Great-great-grandmother",
    "group": "Great-great-grandparents",
    "facts": [
-    "Born about 1841 in Bungay, Suffolk, England.",
-    "Married Robert William Reeve, from the same town, on August 28, 1871."
+    "Born in Bungay, Suffolk, England. Sources disagree on 1841 or 1845.",
+    "Married Robert William Reeve, from the same town, on August 28, 1871.",
+    "Died in 1927."
    ],
-   "source": "Clan MacLeod genealogy database",
+   "source": "Clan MacLeod genealogy database and Ryley Allison’s Ancestry research",
    "line": "reeve",
    "parents": [
     "ziba",
@@ -609,7 +629,8 @@
    "link": {
     "title": "Clan MacLeod database record",
     "url": "https://mgd.clanmacleod.org/CMSC/D0062/I247.html"
-   }
+   },
+   "died": 1927
   },
   "alexm": {
    "name": "Alexander McLeod",
@@ -671,14 +692,14 @@
   },
   "wreeve": {
    "name": "William Reeve",
-   "sub": "Of Bungay",
+   "sub": "About 1822–1883",
    "relation": "3× great-grandfather",
    "group": "3× great-grandparents",
    "facts": [
-    "Born in Bungay, Suffolk, England. No dates are given.",
-    "The earliest Reeve found. His wife’s name is missing."
+    "Born in Bungay, Suffolk, about 1822. Died about 1883.",
+    "Ryley’s research lists 13 children, from 1844 to 1865."
    ],
-   "source": "Clan MacLeod genealogy database",
+   "source": "Clan MacLeod genealogy database and Ryley Allison’s Ancestry research",
    "line": "reeve",
    "photo": {
     "place": "bungay",
@@ -688,7 +709,9 @@
    "link": {
     "title": "Clan MacLeod database record",
     "url": "https://mgd.clanmacleod.org/CMSC/D0063/I248.html"
-   }
+   },
+   "born": 1822,
+   "died": 1883
   },
   "ziba": {
    "name": "Ziba Beckett",
@@ -703,7 +726,8 @@
     "His daughter Harriet died in Lowestoft that same November, aged 28.",
     "Listed as a labourer when his son William Cobb was baptised in 1826, and as a printer when his son Ziba was baptised in 1833.",
     "Bungay’s St Mary register has seven Beckett baptisms from 1826 to 1836: William Cobb, Matilda, George, Harriet Mary, Ziba, Harriet and Georgiana. Two entries were opened and both name Ziba and Harriet as the parents. The rest are probably theirs too.",
-    "His parents haven’t been found. His own baptism isn’t in the free transcripts for Aldeby, or under Beckett in the rest of Norfolk for 1797 to 1803."
+    "His own baptism hasn’t been found. Ryley’s research names his parents as James Beckett and Jane Wardley.",
+    "His brothers and sisters are listed as Samuel, Mary Ann, Jane, James, Edward, Henry, Hephzibah and Elizabeth."
    ],
    "source": "Clan MacLeod genealogy database, MyHeritage and transcribed Bungay area newspapers and FreeREG parish register transcripts",
    "line": "reeve",
@@ -723,11 +747,15 @@
    "link": {
     "title": "Clan MacLeod database record",
     "url": "https://mgd.clanmacleod.org/CMSC/D0064/I249.html"
-   }
+   },
+   "parents": [
+    "jbeck",
+    "jwar"
+   ]
   },
   "harriet": {
    "name": "Harriet Lincoln",
-   "sub": "About 1805–1881",
+   "sub": "1804–1881",
    "relation": "3× great-grandmother",
    "group": "3× great-grandparents",
    "facts": [
@@ -739,7 +767,7 @@
    ],
    "source": "Clan MacLeod genealogy database",
    "line": "reeve",
-   "born": 1805,
+   "born": 1804,
    "died": 1881,
    "photo": {
     "place": "bungay",
@@ -755,7 +783,11 @@
    "link": {
     "title": "Clan MacLeod database record",
     "url": "https://mgd.clanmacleod.org/CMSC/D0038/I250.html"
-   }
+   },
+   "parents": [
+    "jlin",
+    "hcobb"
+   ]
   },
   "james": {
    "name": "James McLeod, born McCuaig",
@@ -1041,36 +1073,45 @@
   },
   "jb": {
    "name": "Jean-Baptiste Duval",
-   "sub": "Great-grandfather",
+   "sub": "1883–1963",
    "relation": "Great-grandfather",
    "group": "Great-grandparents",
    "facts": [
+    "Born in 1883. Died in 1963.",
     "Farmed at Bellevue, Saskatchewan, where his children grew up.",
     "Father of at least 11 children.",
     "Birthplace and parents unknown. Jean-Baptiste Duval was a common name, and many online trees feature others.",
     "A Saskatchewan history says the Duval family came to Bellevue from France in 1913. That is probably this family, so France looks more likely than Quebec."
    ],
-   "source": "Roberta’s obituary, John’s obituary and Musée virtuel de la Saskatchewan and a Saskatchewan school history of the French-speaking communities",
+   "source": "Roberta’s obituary, John’s obituary and Musée virtuel de la Saskatchewan and a Saskatchewan school history of the French-speaking communities, Ryley Allison’s Ancestry research",
    "line": "duval",
    "cool": "He probably came straight from France in 1913, the year before the First World War. He and Françoise raised at least 11 children in Bellevue.",
-   "deceased": true
+   "deceased": true,
+   "born": 1883,
+   "died": 1963
   },
   "fr": {
-   "name": "Françoise Savidan",
-   "sub": "Married name Duval",
+   "name": "Françoise Marguerite Savidan",
+   "sub": "1888–about 1958",
    "relation": "Great-grandmother",
    "group": "Great-grandparents",
    "facts": [
+    "Born in 1888 in Brittany, France. Died about 1958.",
+    "Came to Bellevue as a child when the Savidans arrived from France in 1895.",
     "Louise remembers her maiden name as Savidan.",
-    "A provincial history names two families who came to Bellevue from France in 1895: the Guigons and the Savidans. She very likely belongs to that family.",
-    "Savidan is a Breton name. Family trees in France cluster it in Côtes-d’Armor, on Brittany’s north coast.",
     "Mother of at least 11 children.",
     "One obituary calls her Françoise, the other Francine."
    ],
-   "source": "Louise, both obituaries and Musée virtuel de la Saskatchewan",
+   "source": "Louise, both obituaries and Musée virtuel de la Saskatchewan, Ryley Allison’s Ancestry research and a family tree in France (Hamet, Geneanet)",
    "line": "duval",
-   "cool": "The Savidans were one of only two families to come to Bellevue straight from France in 1895.",
-   "deceased": true
+   "cool": "Born in Brittany in 1888, she came to a Saskatchewan homestead as a girl. Her father’s family can be followed back to the 1500s.",
+   "deceased": true,
+   "born": 1888,
+   "died": 1958,
+   "parents": [
+    "marc",
+    "mymahe"
+   ]
   },
   "john": {
    "name": "Jean-Baptiste “John” Duval",
@@ -1613,6 +1654,593 @@
     "caption": "Edmonton, where Irene’s family lived"
    },
    "deceased": true
+  },
+  "marc": {
+   "name": "Marc Marie Savidan",
+   "sub": "About 1848–1933",
+   "relation": "Great-great-grandfather",
+   "group": "Great-great-grandparents",
+   "facts": [
+    "Born about 1848 in Brittany, France. Died in 1933.",
+    "Married Marie Yvonne Mahé in 1878.",
+    "Brought his family to Bellevue, Saskatchewan. A local history dates their arrival to 1895.",
+    "His children include Yves Marie (1879), Marie Louise (1883), Jeanne Marie (1885), Françoise (1888), Tugdual (1892) and Joséphine (1895).",
+    "How we know it is him: his son Yves Marie’s daughter Germaine was born in Bellevue, and her obituary names the same parents as the tree in France."
+   ],
+   "source": "Ryley Allison’s Ancestry research, two family trees in France and Germaine Georget’s obituary",
+   "line": "duval",
+   "deceased": true,
+   "parents": [
+    "jmsav",
+    "clegall"
+   ],
+   "born": 1848,
+   "died": 1933,
+   "wedding": {
+    "to": "mymahe",
+    "date": "1878",
+    "place": "Brittany, France"
+   },
+   "portrait": "marc-savidan-face.jpg",
+   "photos": [
+    {
+     "file": "marc-savidan.jpg",
+     "caption": "Marc Marie Savidan. Shared from Ryley’s family research"
+    }
+   ],
+   "cool": "He took his family from Brittany to the Saskatchewan prairie in his late forties, and lived to about 85."
+  },
+  "mymahe": {
+   "name": "Marie Yvonne Mahé",
+   "sub": "About 1850–1924",
+   "relation": "Great-great-grandmother",
+   "group": "Great-great-grandparents",
+   "facts": [
+    "Born about 1850. Died in 1924.",
+    "Married Marc Savidan in 1878.",
+    "Mother of at least six children."
+   ],
+   "source": "two family trees in France",
+   "line": "duval",
+   "deceased": true,
+   "born": 1850,
+   "died": 1924,
+   "wedding": {
+    "to": "marc",
+    "date": "1878",
+    "place": "Brittany, France"
+   }
+  },
+  "jmsav": {
+   "name": "Jean Marie Savidan",
+   "sub": "About 1817–before 1878",
+   "relation": "3× great-grandfather",
+   "group": "3× great-grandparents",
+   "facts": [
+    "Born about 1817. Died before 1878.",
+    "Married Catherine Le Gall in 1843."
+   ],
+   "source": "a family tree in France (Hamet, Geneanet)",
+   "line": "duval",
+   "deceased": true,
+   "parents": [
+    "yvsav",
+    "frsav"
+   ],
+   "born": 1817
+  },
+  "clegall": {
+   "name": "Catherine Le Gall",
+   "sub": "About 1821–before 1878",
+   "relation": "3× great-grandmother",
+   "group": "3× great-grandparents",
+   "facts": [
+    "Born about 1821. Died before 1878.",
+    "Married Jean Marie Savidan in 1843."
+   ],
+   "source": "a family tree in France (Hamet, Geneanet)",
+   "line": "duval",
+   "deceased": true,
+   "born": 1821
+  },
+  "yvsav": {
+   "name": "Yves Savidan",
+   "sub": "1785–before 1826",
+   "relation": "4× great-grandfather",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Born in 1785. Died before 1826.",
+    "Married Françoise Savidan in 1813. She had the same last name before they married."
+   ],
+   "source": "a family tree in France (Hamet, Geneanet)",
+   "line": "duval",
+   "deceased": true,
+   "parents": [
+    "tug3",
+    "mguillou"
+   ],
+   "born": 1785
+  },
+  "frsav": {
+   "name": "Françoise Savidan, wife of Yves",
+   "sub": "About 1795–before 1843",
+   "relation": "4× great-grandmother",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Born about 1795. Died before 1843.",
+    "She was a Savidan by birth and by marriage."
+   ],
+   "source": "a family tree in France (Hamet, Geneanet)",
+   "line": "duval",
+   "deceased": true,
+   "born": 1795
+  },
+  "tug3": {
+   "name": "Tugdual Savidan, born 1753",
+   "sub": "1753–1818",
+   "relation": "5× great-grandfather",
+   "group": "5× great-grandparents",
+   "facts": [
+    "Born in 1753. Died in 1818. He lived through the French Revolution.",
+    "Married Marguerite Guillou in 1777."
+   ],
+   "source": "a family tree in France (Hamet, Geneanet)",
+   "line": "duval",
+   "deceased": true,
+   "parents": [
+    "tug2",
+    "ariou"
+   ],
+   "born": 1753,
+   "died": 1818
+  },
+  "mguillou": {
+   "name": "Marguerite Guillou",
+   "sub": "Died before 1790",
+   "relation": "5× great-grandmother",
+   "group": "5× great-grandparents",
+   "facts": [
+    "Married Tugdual Savidan in 1777. Died before 1790."
+   ],
+   "source": "a family tree in France (Hamet, Geneanet)",
+   "line": "duval",
+   "deceased": true
+  },
+  "tug2": {
+   "name": "Tugdual Savidan, born about 1709",
+   "sub": "About 1709–1785",
+   "relation": "6× great-grandfather",
+   "group": "6× great-grandparents",
+   "facts": [
+    "Born about 1709. Died in 1785.",
+    "Married Anne Riou in 1738. She was his second wife."
+   ],
+   "source": "a family tree in France (Hamet, Geneanet)",
+   "line": "duval",
+   "deceased": true,
+   "parents": [
+    "mathieu",
+    "mbobony"
+   ],
+   "born": 1709,
+   "died": 1785
+  },
+  "ariou": {
+   "name": "Anne Riou",
+   "sub": "1723–before 1789",
+   "relation": "6× great-grandmother",
+   "group": "6× great-grandparents",
+   "facts": [
+    "Born in 1723. Died before 1789.",
+    "Married Tugdual Savidan in 1738."
+   ],
+   "source": "a family tree in France (Hamet, Geneanet)",
+   "line": "duval",
+   "deceased": true,
+   "born": 1723
+  },
+  "mathieu": {
+   "name": "Mathieu Savidan",
+   "sub": "About 1681–1758",
+   "relation": "7× great-grandfather",
+   "group": "7× great-grandparents",
+   "facts": [
+    "Born about 1681 in Hengoat, Brittany.",
+    "Died February 4, 1758 in Pleudaniel, a few kilometres away, aged about 77.",
+    "Married Marie Bobony in 1703."
+   ],
+   "source": "a family tree in France (Hamet, Geneanet)",
+   "line": "duval",
+   "deceased": true,
+   "parents": [
+    "antoine",
+    "mriou"
+   ],
+   "born": 1681,
+   "died": 1758
+  },
+  "mbobony": {
+   "name": "Marie Bobony",
+   "sub": "About 1685–1723",
+   "relation": "7× great-grandmother",
+   "group": "7× great-grandparents",
+   "facts": [
+    "Born about 1685. Died in 1723.",
+    "Married Mathieu Savidan in 1703."
+   ],
+   "source": "a family tree in France (Hamet, Geneanet)",
+   "line": "duval",
+   "deceased": true,
+   "born": 1685,
+   "died": 1723
+  },
+  "antoine": {
+   "name": "Antoine Savidan",
+   "sub": "About 1644–1704",
+   "relation": "8× great-grandfather",
+   "group": "8× great-grandparents",
+   "facts": [
+    "Born about 1644. Died in 1704.",
+    "Married Marie Riou."
+   ],
+   "source": "a family tree in France (Hamet, Geneanet)",
+   "line": "duval",
+   "deceased": true,
+   "parents": [
+    "tug1",
+    "mmorvan"
+   ],
+   "born": 1644,
+   "died": 1704
+  },
+  "mriou": {
+   "name": "Marie Riou",
+   "sub": "About 1650–1715",
+   "relation": "8× great-grandmother",
+   "group": "8× great-grandparents",
+   "facts": [
+    "Born about 1650. Died in 1715."
+   ],
+   "source": "a family tree in France (Hamet, Geneanet)",
+   "line": "duval",
+   "deceased": true,
+   "born": 1650,
+   "died": 1715
+  },
+  "tug1": {
+   "name": "Tugdual “the Elder” Savidan",
+   "sub": "About 1608–1681",
+   "relation": "9× great-grandfather",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Born about 1608. Died in 1681.",
+    "Records call him “le Vieil”, French for the elder.",
+    "Tugdual is the name of a Breton saint. The family kept using it for almost 300 years."
+   ],
+   "source": "a family tree in France (Hamet, Geneanet)",
+   "line": "duval",
+   "deceased": true,
+   "parents": [
+    "francois",
+    "mlefil"
+   ],
+   "born": 1608,
+   "died": 1681,
+   "cool": "The first of three Tugduals in our direct line. It is the name of a Breton saint, and Marc still gave it to a son in 1892."
+  },
+  "mmorvan": {
+   "name": "Marguerite Morvan",
+   "sub": "About 1619–1691",
+   "relation": "9× great-grandmother",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Born about 1619. Died in 1691."
+   ],
+   "source": "a family tree in France (Hamet, Geneanet)",
+   "line": "duval",
+   "deceased": true,
+   "born": 1619,
+   "died": 1691
+  },
+  "francois": {
+   "name": "François Savidan",
+   "sub": "Before 1580–1636",
+   "relation": "10× great-grandfather",
+   "group": "10× great-grandparents",
+   "facts": [
+    "Born before 1580. Died in 1636.",
+    "Married Marguerite Le Filoux, probably before 1600.",
+    "The French tree shows one more Savidan before him, born before 1560, but the first name is lost."
+   ],
+   "source": "a family tree in France (Hamet, Geneanet)",
+   "line": "duval",
+   "deceased": true,
+   "born": 1580,
+   "died": 1636,
+   "cool": "The oldest ancestor in the tree. He was born before 1580, in the time of Shakespeare."
+  },
+  "mlefil": {
+   "name": "Marguerite Le Filoux",
+   "sub": "Before 1580–1637",
+   "relation": "10× great-grandmother",
+   "group": "10× great-grandparents",
+   "facts": [
+    "Born before 1580. Died in 1637, a year after François."
+   ],
+   "source": "a family tree in France (Hamet, Geneanet)",
+   "line": "duval",
+   "deceased": true,
+   "born": 1580,
+   "died": 1637
+  },
+  "jbeck": {
+   "name": "James Beckett",
+   "sub": "About 1764–1855",
+   "relation": "Likely 4× great-grandfather",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Probably the James Beckett baptised in Aldeby, Norfolk on May 20, 1764. Died about 1855.",
+    "Married Jane Wardley in Aldeby on November 13, 1786.",
+    "A James Beckett married Sarah Cook in Aldeby on February 11, 1806, probably him after Jane died."
+   ],
+   "source": "Ryley Allison’s Ancestry research and FreeREG parish register transcripts",
+   "line": "reeve",
+   "deceased": true,
+   "likely": true,
+   "born": 1764,
+   "died": 1855,
+   "wedding": {
+    "to": "jwar",
+    "date": "November 13, 1786",
+    "place": "Aldeby, Norfolk"
+   },
+   "cool": "If the dates are right, he lived to about 91.",
+   "photo": {
+    "place": "bungay",
+    "caption": "Bungay, the market town near Aldeby"
+   }
+  },
+  "jwar": {
+   "name": "Jane Wardley",
+   "sub": "Born about 1761",
+   "relation": "Likely 4× great-grandmother",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Born about 1761.",
+    "Married James Beckett in Aldeby on November 13, 1786.",
+    "A Jane Beckett was buried in Aldeby on October 20, 1805, probably her. Ryley’s tree says 1831, so this needs checking."
+   ],
+   "source": "Ryley Allison’s Ancestry research and FreeREG parish register transcripts",
+   "line": "reeve",
+   "deceased": true,
+   "parents": [
+    "ewar2",
+    "acraw"
+   ],
+   "likely": true,
+   "born": 1761,
+   "wedding": {
+    "to": "jbeck",
+    "date": "November 13, 1786",
+    "place": "Aldeby, Norfolk"
+   },
+   "photo": {
+    "place": "bungay",
+    "caption": "Bungay, the market town near Aldeby"
+   }
+  },
+  "ewar2": {
+   "name": "Edward Wardley, born about 1738",
+   "sub": "About 1738–1816",
+   "relation": "Likely 5× great-grandfather",
+   "group": "5× great-grandparents",
+   "facts": [
+    "Born about 1738. Died about 1816."
+   ],
+   "source": "Ryley Allison’s Ancestry research",
+   "line": "reeve",
+   "deceased": true,
+   "parents": [
+    "ewar1",
+    "jturn"
+   ],
+   "likely": true,
+   "born": 1738,
+   "died": 1816
+  },
+  "acraw": {
+   "name": "Anne Crawford",
+   "sub": "Born about 1740",
+   "relation": "Likely 5× great-grandmother",
+   "group": "5× great-grandparents",
+   "facts": [
+    "Born about 1740."
+   ],
+   "source": "Ryley Allison’s Ancestry research",
+   "line": "reeve",
+   "deceased": true,
+   "likely": true,
+   "born": 1740
+  },
+  "ewar1": {
+   "name": "Edward Wardley, born 1710",
+   "sub": "1710–1774",
+   "relation": "Likely 6× great-grandfather",
+   "group": "6× great-grandparents",
+   "facts": [
+    "Born in 1710. Died in 1774."
+   ],
+   "source": "Ryley Allison’s Ancestry research",
+   "line": "reeve",
+   "deceased": true,
+   "parents": [
+    "swar"
+   ],
+   "likely": true,
+   "born": 1710,
+   "died": 1774
+  },
+  "jturn": {
+   "name": "Jane Turner",
+   "sub": "Born about 1713",
+   "relation": "Likely 6× great-grandmother",
+   "group": "6× great-grandparents",
+   "facts": [
+    "Born about 1713."
+   ],
+   "source": "Ryley Allison’s Ancestry research",
+   "line": "reeve",
+   "deceased": true,
+   "likely": true,
+   "born": 1713
+  },
+  "swar": {
+   "name": "Samuel Wardley",
+   "sub": "Born about 1679",
+   "relation": "Likely 7× great-grandfather",
+   "group": "7× great-grandparents",
+   "facts": [
+    "Born about 1679."
+   ],
+   "source": "Ryley Allison’s Ancestry research",
+   "line": "reeve",
+   "deceased": true,
+   "likely": true,
+   "born": 1679
+  },
+  "jlin": {
+   "name": "John Lincoln",
+   "sub": "About 1776–1820",
+   "relation": "Likely 4× great-grandfather",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Born about 1776. Died about 1820.",
+    "Father of Harriet, William Cobb, John and Celia."
+   ],
+   "source": "Ryley Allison’s Ancestry research",
+   "line": "reeve",
+   "deceased": true,
+   "likely": true,
+   "born": 1776,
+   "died": 1820
+  },
+  "hcobb": {
+   "name": "Hannah Cobb",
+   "sub": "About 1777–1858",
+   "relation": "Likely 4× great-grandmother",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Born about 1777. Died about 1858.",
+    "Her surname lived on as a middle name. Both her son and her grandson were called William Cobb."
+   ],
+   "source": "Ryley Allison’s Ancestry research",
+   "line": "reeve",
+   "deceased": true,
+   "likely": true,
+   "born": 1777,
+   "died": 1858,
+   "cool": "Her surname solved a puzzle: it is why Ziba and Harriet named a son William Cobb Beckett."
+  },
+  "eharl": {
+   "name": "Eliza Esther Harling",
+   "sub": "About 1824–1902",
+   "relation": "Likely 3× great-grandmother",
+   "group": "3× great-grandparents",
+   "facts": [
+    "Born about 1824. Died about 1902.",
+    "Mother of 13 children, by Ryley’s research."
+   ],
+   "source": "Ryley Allison’s Ancestry research",
+   "line": "reeve",
+   "deceased": true,
+   "likely": true,
+   "born": 1824,
+   "died": 1902
+  },
+  "gshaw": {
+   "name": "George Shaw",
+   "sub": "Born about 1879",
+   "relation": "Likely great-great-grandfather",
+   "group": "Great-great-grandparents",
+   "facts": [
+    "Born about 1879.",
+    "Father of Piney.",
+    "Linked with a Margaret Elliott, but the tree doesn’t name her as Piney’s mother."
+   ],
+   "source": "Ryley Allison’s Ancestry research",
+   "line": "holliston",
+   "deceased": true,
+   "likely": true,
+   "born": 1879
+  },
+  "wmus": {
+   "name": "William Mussell",
+   "sub": "Born 1812",
+   "relation": "Likely 4× great-grandfather",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Born in 1812 in Queenston, Ontario, the year of the Battle of Queenston Heights.",
+    "Married Jemima Lundy. They raised their family at Merrickville, Ontario."
+   ],
+   "source": "WikiTree and MyHeritage",
+   "line": "holliston",
+   "deceased": true,
+   "parents": [
+    "jmus",
+    "cditor"
+   ],
+   "likely": true,
+   "born": 1812,
+   "cool": "He was born in Queenston in 1812, the year British, Canadian and Mohawk forces won a famous battle there."
+  },
+  "jlundy": {
+   "name": "Jemima Lundy",
+   "sub": "Born 1820",
+   "relation": "Likely 4× great-grandmother",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Born in 1820 in Armagh, Ireland.",
+    "Married William Mussell.",
+    "The only Irish-born ancestor found so far."
+   ],
+   "source": "WikiTree and MyHeritage",
+   "line": "holliston",
+   "deceased": true,
+   "likely": true,
+   "born": 1820
+  },
+  "jmus": {
+   "name": "John Mussell",
+   "sub": "About 1776–1851",
+   "relation": "Likely 5× great-grandfather",
+   "group": "5× great-grandparents",
+   "facts": [
+    "Born about 1776 in Coventry, England. Died in 1851 in Merrickville, Ontario.",
+    "Married Catherine Ditor in Exeter, England in August 1804."
+   ],
+   "source": "WikiTree and MyHeritage",
+   "line": "holliston",
+   "deceased": true,
+   "likely": true,
+   "born": 1776,
+   "died": 1851
+  },
+  "cditor": {
+   "name": "Catherine Ditor",
+   "sub": "About 1776–1866",
+   "relation": "Likely 5× great-grandmother",
+   "group": "5× great-grandparents",
+   "facts": [
+    "Born in England, about 1776 to 1780.",
+    "Married John Mussell in Exeter in August 1804.",
+    "Died in February 1866 in Merrickville, Ontario."
+   ],
+   "source": "WikiTree and MyHeritage and Geni",
+   "line": "holliston",
+   "deceased": true,
+   "likely": true,
+   "born": 1776,
+   "died": 1866
   }
  },
  "lines": {
@@ -1670,12 +2298,16 @@
   "duval": {
    "name": "Duval",
    "color": "#d9b3ff",
-   "about": "Mom’s mother. French-speaking farmers in Bellevue, Saskatchewan. Both the Savidans and the Duvals appear to have come straight from France.",
+   "about": "Mom’s mother. Savidans from Brittany, followed back to the 1500s, and Duvals from France. They farmed at Bellevue, Saskatchewan.",
    "path": [
     [
-     "france",
+     "hengoat",
      "bellevue",
      "edmonton"
+    ],
+    [
+     "france",
+     "bellevue"
     ]
    ]
   }
@@ -1775,7 +2407,11 @@
     "jamesh",
     "marywy",
     "georgeh",
-    "katie"
+    "katie",
+    "jmus",
+    "cditor",
+    "wmus",
+    "jlundy"
    ],
    "from": 1833,
    "to": 1894
@@ -1928,12 +2564,14 @@
     -105.92,
     52.78
    ],
-   "note": "A French-speaking farm community near Batoche. The Savidans came from France in 1895, and the Duvals came from France in 1913.",
+   "note": "A French-speaking farm community near Batoche, the heart of Métis country. The Savidans came from Brittany in 1895, and the Duvals from France in 1913.",
    "people": [
     "jb",
     "fr",
     "roberta",
-    "john"
+    "john",
+    "marc",
+    "mymahe"
    ],
    "from": 1895,
    "to": 1933
@@ -2087,19 +2725,73 @@
     2.5,
     46.8
    ],
-   "note": "The Savidans came from France in 1895 and the Duvals in 1913. We don’t know which villages, so this pin sits in the middle of the country. The Savidan name points to Brittany.",
+   "note": "The Duvals came from France in 1913. We don’t know which village, so this pin sits in the middle of the country.",
    "people": [
-    "fr",
     "jb"
    ],
-   "from": 1895,
+   "from": 1913,
    "to": 1913
+  },
+  "hengoat": {
+   "name": "Hengoat, Brittany",
+   "at": [
+    -3.2,
+    48.75
+   ],
+   "note": "The Savidans lived in this corner of Brittany’s north coast. Mathieu Savidan was born in Hengoat about 1681 and died in nearby Pleudaniel.",
+   "people": [
+    "mathieu",
+    "antoine",
+    "tug1",
+    "tug2",
+    "tug3",
+    "marc",
+    "fr"
+   ],
+   "from": 1681,
+   "to": 1895
+  },
+  "aldeby": {
+   "name": "Aldeby, Norfolk",
+   "at": [
+    1.6,
+    52.48
+   ],
+   "note": "A village near Bungay. The church register has James Beckett and Jane Wardley’s wedding in 1786.",
+   "people": [
+    "jbeck",
+    "jwar"
+   ],
+   "from": 1764,
+   "to": 1805
   }
  },
  "events": [
   {
+   "year": 1636,
+   "text": "François Savidan dies in Brittany. He is the oldest ancestor we can name",
+   "line": "duval",
+   "people": [
+    "francois",
+    "mlefil"
+   ],
+   "place": null,
+   "cool": true
+  },
+  {
+   "year": 1681,
+   "text": "Tugdual “the Elder” Savidan dies, about the time his grandson Mathieu is born",
+   "line": "duval",
+   "people": [
+    "tug1",
+    "mathieu"
+   ],
+   "place": "hengoat",
+   "cool": false
+  },
+  {
    "year": 1774,
-   "text": "Adam Wylie is born in Scotland. It is the earliest birth in the tree",
+   "text": "Adam Wylie is born in Scotland",
    "line": "holliston",
    "people": [
     "adamw"
@@ -2118,6 +2810,17 @@
    "cool": false
   },
   {
+   "year": 1786,
+   "text": "James Beckett marries Jane Wardley in Aldeby church",
+   "line": "reeve",
+   "people": [
+    "jbeck",
+    "jwar"
+   ],
+   "place": "aldeby",
+   "cool": false
+  },
+  {
    "year": 1804,
    "text": "Isabella Dallas is born on Islay",
    "line": "reeve",
@@ -2125,6 +2828,16 @@
     "isabella"
    ],
    "place": "portellen",
+   "cool": false
+  },
+  {
+   "year": 1812,
+   "text": "William Mussell is born at Queenston in the year of the famous battle",
+   "line": "holliston",
+   "people": [
+    "wmus"
+   ],
+   "place": null,
    "cool": false
   },
   {
@@ -2216,6 +2929,17 @@
    "cool": false
   },
   {
+   "year": 1878,
+   "text": "Marc Savidan marries Marie Yvonne Mahé in Brittany",
+   "line": "duval",
+   "people": [
+    "marc",
+    "mymahe"
+   ],
+   "place": "hengoat",
+   "cool": false
+  },
+  {
    "year": 1884,
    "text": "Walter Percy Reeve is born near London. The same year, Altamont is founded as Musselboro",
    "line": "reeve",
@@ -2248,9 +2972,11 @@
   },
   {
    "year": 1895,
-   "text": "The Savidan family arrives in Bellevue from France",
+   "text": "Marc and Marie Yvonne Savidan arrive in Bellevue from Brittany with their children",
    "line": "duval",
    "people": [
+    "marc",
+    "mymahe",
     "fr"
    ],
    "place": "bellevue",
@@ -2307,6 +3033,16 @@
     "john"
    ],
    "place": "bellevue",
+   "cool": false
+  },
+  {
+   "year": 1933,
+   "text": "Marc Savidan dies, about 85 years old",
+   "line": "duval",
+   "people": [
+    "marc"
+   ],
+   "place": null,
    "cool": false
   },
   {
@@ -2756,6 +3492,44 @@
     "harriet"
    ],
    "note": "St Mary, Bungay, July 17, 1826. Ziba was a labourer then. The middle name Cobb could be a family surname worth chasing."
+  },
+  {
+   "title": "The Savidans of Brittany",
+   "kind": "Family tree",
+   "year": 1636,
+   "url": "https://gw.geneanet.org/hamety?lang=fr&m=N&v=SAVIDAN",
+   "people": [
+    "marc",
+    "fr",
+    "mathieu",
+    "tug1",
+    "francois"
+   ],
+   "note": "In French. Search the page for “Marc Marie” to see the whole line, back to before 1580."
+  },
+  {
+   "title": "Germaine (Savidan) Georget’s obituary",
+   "kind": "Obituary",
+   "year": 2021,
+   "url": "https://kushnerykfuneralservice.frontrunnerpro.com/book-of-memories/4737605/Georget-Germaine/index.php?FILogin=1",
+   "people": [
+    "marc",
+    "fr"
+   ],
+   "note": "Marc’s granddaughter, born in Bellevue in 1917. She lived to 104. Her parents’ names tie the Bellevue family to the tree in France."
+  },
+  {
+   "title": "The Mussells of Merrickville",
+   "kind": "Family tree",
+   "year": 1851,
+   "url": "https://www.wikitree.com/wiki/Mussell-31",
+   "people": [
+    "katie",
+    "wmus",
+    "jmus",
+    "cditor"
+   ],
+   "note": "From Coventry and Exeter in England to Ontario."
   }
  ],
  "questions": [
@@ -2772,8 +3546,12 @@
    "We have Robert, Pat, Ray and Jim. Was there a Keith, who died around 1991?"
   ],
   [
-   "What part of France were the Savidans and Duvals from?",
-   "Brittany is the best guess for the Savidans, from the name."
+   "Who was Piney’s mother?",
+   "We have her father as George Shaw. Was her mother Margaret Elliott?"
+  ],
+  [
+   "What part of France were the Duvals from?",
+   "The Savidans came from Brittany. The Duvals’ village is still a mystery."
   ],
   [
    "Was Robert Edward Holliston born in May 1908?",
@@ -2794,11 +3572,12 @@
    "title": "The Becketts of Aldeby",
    "line": "reeve",
    "people": [
+    "jbeck",
     "ziba"
    ],
-   "status": "Checked in December 2026. Not proven, and weaker than it looked.",
-   "text": "Online trees follow a Beckett family in Aldeby, Norfolk, back to Thomas, born about 1665, and one tree says our Ziba was born there in 1799. The free Aldeby transcripts have dozens of Beckett entries, but no Ziba. They also make one likely father, Benjamin, very doubtful: he had a daughter baptised in April 1799.",
-   "next": "Look for Ziba in chapel registers, since many families there weren’t Church of England, and in the 1851 census, which gives his birthplace.",
+   "status": "One link missing: James Beckett’s parents.",
+   "text": "Ziba’s likely father James was probably the boy baptised in Aldeby in May 1764. Two Beckett couples were having children there then. If his parents were James Beckett and Mary Cooper, online trees carry the line back to Thomas Beckett, born about 1665.",
+   "next": "Open James’s parents on Ancestry, or find the 1764 baptism entry with the parents’ names.",
    "links": [
     [
      "William Beckett on Ancestry",
@@ -2807,27 +3586,6 @@
     [
      "Search FreeREG yourself, no account needed",
      "https://www.freereg.org.uk/"
-    ]
-   ]
-  },
-  {
-   "year": "1678",
-   "title": "The Savidans of Brittany",
-   "line": "duval",
-   "people": [
-    "fr"
-   ],
-   "status": "Same surname, not a proven link.",
-   "text": "Savidan is a Breton name, found mostly around Tréguier on the north coast. French trees reach a Vincent Savidan born near there in 1678. Whether he is ours depends on finding which village Françoise’s family left in 1895.",
-   "next": "Find the family’s village on a ship list, census or homestead file from 1895.",
-   "links": [
-    [
-     "Vincent Savidan, 1678",
-     "https://gw.geneanet.org/hamety?lang=en&n=savidan&oc=20&p=vincent"
-    ],
-    [
-     "About the name",
-     "https://www.geneanet.org/nom-de-famille/SAVIDAN"
     ]
    ]
   },
@@ -2935,10 +3693,12 @@
   {
    "when": "1895",
    "line": "duval",
-   "from": "france",
+   "from": "hengoat",
    "to": "bellevue",
-   "text": "The Savidans come from France to a French-speaking farm town in Saskatchewan.",
+   "text": "Marc and Marie Yvonne Savidan bring their children from Brittany to a farm town in Saskatchewan.",
    "people": [
+    "marc",
+    "mymahe",
     "fr"
    ]
   },

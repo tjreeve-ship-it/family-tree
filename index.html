@@ -4,7 +4,7 @@
 <title>Reeve and Milne family tree</title>
 <meta name="claude:search" content="An explorable family tree app for the Reeve, Holliston, Milne and Duval families. Pan and zoom a colour-coded ancestor tree, open any person for their story, wedding, records and photos, browse a timeline and a map of places, and search everyone. Deep green full-screen design. Also called an ancestry chart, pedigree chart or genealogy site.">
 <meta name="robots" content="noindex"><meta name="theme-color" content="#091e1a">
-<meta property="og:title" content="Our family tree"><meta property="og:description" content="Eight generations of the Reeve, Holliston, Milne and Duval families. Tap anyone for their story."><meta property="og:image" content="https://tjreeve-ship-it.github.io/family-tree/icons/preview.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Our family tree"><meta property="og:description" content="Thirteen generations of the Reeve, Holliston, Milne and Duval families. Tap anyone for their story."><meta property="og:image" content="https://tjreeve-ship-it.github.io/family-tree/icons/preview.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" href="icons/icon.png"><link rel="icon" href="icons/icon.png"><link rel="manifest" href="manifest.json"><meta name="apple-mobile-web-app-title" content="Family tree">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
 <style>
@@ -133,13 +133,13 @@ main{position:relative;overflow:hidden}
 .go{min-height:48px;border-radius:24px;background:var(--star);color:var(--deep);font-weight:700;padding:0 24px}
 @media(max-width:560px){.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
 </style>
-<section class="view" id="summary" hidden><div class="wrap"><h2>Where we come from</h2><p class="soft">Suffolk farmland, a Scottish island, the English border, villages in France, and a string of Prairie towns.</p><div class="stats" id="stats"></div>
+<section class="view" id="summary" hidden><div class="wrap"><h2>Where we come from</h2><p class="soft">Suffolk farmland, a Scottish island, the English border, the coast of Brittany, and a string of Prairie towns.</p><div class="stats" id="stats"></div>
 <div class="big2"><button data-journey><b>Watch the journey</b>See each family cross the ocean and head west, one step at a time.</button><button data-rel><b>How are we related?</b>Pick any two people and see the path between them.</button><a href="https://tjreeve-ship-it.github.io/family-tree/poster.pdf"><b>Print the poster</b>The whole tree on one sheet, 36 by 24 inches.</a></div>
 <h3 class="big" style="margin-top:0">Good stories to start with</h3><div class="finds" id="finds"></div>
 <h3 class="big">Four grandparents, four lines</h3><div class="fam" id="fam"></div>
-<h3 class="big">Reaching for the 1600s</h3><p class="soft">These trails go back further than our tree does. None is proven yet, so nobody here has been added to the tree.</p><div class="finds" id="trails"></div>
+<h3 class="big">Leads we’re still chasing</h3><p class="soft">Older connections that need more proof before anyone gets added to the tree.</p><div class="finds" id="trails"></div>
 <h3 class="big">Can you help fill a gap?</h3><p class="soft">Copy these, answer what you can, and send them to Tyson with any photos.</p><ul id="qs"></ul><button class="go" id="copy">Copy the questions</button> <span id="said" role="status"></span>
-<h3 class="big">How sure are we?</h3><p>Every person shows their sources. A solid circle means a record or a relative names them in this family. A dashed circle means a likely match that still needs proof. The Holliston line above Robert Edward is likely, not proven. The Scottish and English lines come from a clan database that doesn’t cite its documents.</p><p class="soft small">Relatives who may be living are shown by name only. Place photos come from Wikimedia Commons, credited on each one. They show the places today, not the family.</p></div></section>
+<h3 class="big">How sure are we?</h3><p>Every person shows their sources. A solid circle means a record or a relative names them in this family. A dashed circle means a likely match that still needs proof. The Holliston line above Robert Edward is likely, not proven, and so are Ziba’s and Harriet’s parents. The Scottish and English lines come from a clan database, and the Brittany line from a family tree in France. We haven’t seen the original documents for either. Much of the newer research is Ryley’s.</p><p class="soft small">Relatives who may be living are shown by name only. Place photos come from Wikimedia Commons, credited on each one. They show the places today, not the family.</p></div></section>
 
 <style>
 .trail{background:var(--card);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px}.trail time{font:44px/1 "Young Serif",serif;color:var(--c)}.trail h4{font:400 22px/1.2 "Young Serif",serif;margin:0}.trail p{margin:0}.trail a{display:block;padding:9px 0}.trail .who{margin-top:0}
@@ -165,6 +165,7 @@ audio{width:100%;height:48px;margin:4px 0 2px}
 dialog{border:0;color:var(--ink);background:var(--deep);padding:0}dialog::backdrop{background:#04110eb0}
 #who{position:fixed;margin:0;inset:0 0 0 auto;width:min(460px,100vw);height:100%;max-height:none;max-width:none;overflow:auto;animation:in .22s ease-out}@keyframes in{from{transform:translateX(40px);opacity:0}}
 #who figure{margin:0;position:relative}#who figure img{display:block;width:100%;height:230px;object-fit:cover}
+#who figure.own img{height:auto;max-height:68vh;object-fit:contain;background:#04110e}
 #who figcaption{font-size:13px;color:var(--soft);padding:8px 20px 0}
 .x{position:fixed;top:12px;right:12px;width:46px;height:46px;border-radius:50%;background:var(--ink);color:var(--deep);font-size:24px;line-height:1;display:grid;place-items:center;z-index:2}
 .pb{padding:20px 20px 50px}.pb h2{font-size:31px;margin-bottom:4px;padding-right:44px}.pb h3{font-size:20px;margin:26px 0 10px}
@@ -215,7 +216,7 @@ const bgs=r=>r.querySelectorAll('[data-bg]').forEach(e=>{const t=(u,f)=>{const m
 
 // ---- tree ----
 const W=214,H=68,CX=300,GAP=20,pos={};
-const label={roberta:'Roberta Duval Milne',rmilne:'Robert Milne',rreeve:'Robert Reeve',alpina:'Alpina Shaw',lorna:'Lorna Holliston',rhol:'Robert E. Holliston',wmhol:'William E. Holliston',verda:'Verda Hughes',katie:'Katie Mussell',jack:'Jack Milne',irene:'Irene Walker',james:'James McLeod',annie:'Annie McLeod',tyson:'Tyson Reeve',john:'John Duval'};
+const label={marc:'Marc Savidan',frsav:'Françoise Savidan (1795)',tug3:'Tugdual Savidan (1753)',tug2:'Tugdual Savidan (1709)',tug1:'Tugdual the Elder',ewar2:'Edward Wardley (1738)',ewar1:'Edward Wardley (1710)',fr:'Françoise Savidan',roberta:'Roberta Duval Milne',rmilne:'Robert Milne',rreeve:'Robert Reeve',alpina:'Alpina Shaw',lorna:'Lorna Holliston',rhol:'Robert E. Holliston',wmhol:'William E. Holliston',verda:'Verda Hughes',katie:'Katie Mussell',jack:'Jack Milne',irene:'Irene Walker',james:'James McLeod',annie:'Annie McLeod',tyson:'Tyson Reeve',john:'John Duval'};
 const nm=i=>label[i]||short(P[i].name);
 const G0=['gRochelle','gKarl','tyson','gKirk'].filter(i=>P[i]),wide=innerWidth>=900;
 const near=['tyson','tim','mom'],all=[...anc,...G0];
@@ -233,7 +234,7 @@ const drawTree=()=>{for(const k in pos)delete pos[k];let hh='',dd='';const TH=Ma
  for(const i in pos){const[x,y,s]=pos[i],p=P[i];hh+=`<button class="n ${p.likely?'likely':''}" data-p="${i}" style="left:${x}px;top:${y-H/2}px">${av(i,1)}<span><b>${esc(nm(i))}</b><span>${esc(p.sub||'')}</span></span></button>`;
   if(s.length)hh+=`<div class="sib" data-s="${i}" style="left:${x}px;top:${y+H/2+6}px">${s.map(z=>`<button data-p="${z}">${esc(first(P[z].name))}</button>`).join('')}</div>`;
   if(p.parents&&!G0.includes(i))hh+=`<button class="fold" data-f="${i}" aria-expanded="${open.has(i)}" aria-label="${open.has(i)?'Hide':'Show'} the parents of ${esc(nm(i))}" style="left:${x+W-20}px;top:${y-22}px;--c:${col(p)}"><i>${open.has(i)?'−':'+'}</i></button>`}
- $('world').innerHTML=`<svg width="${8*CX}" height="${TH}">${dd}</svg>${hh}`;dimmer()};
+ $('world').innerHTML=`<svg width="${14*CX}" height="${TH}">${dd}</svg>${hh}`;dimmer()};
 let focus=null;const dimmer=()=>document.querySelectorAll('#world [data-p],#world [data-l],#world [data-f]').forEach(e=>{const i=e.dataset.p||e.dataset.l||e.dataset.f,p=P[i];e.classList.toggle('dim',!!focus&&!!p.line&&p.line!=focus&&!G0.includes(i))});
 $('world').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;const i=b.dataset.f,was=open.has(i),old=pos[i][1];
  if(was){const cl=k=>{open.delete(k);(P[k].parents||[]).forEach(cl)};cl(i)}else open.add(i);drawTree();
@@ -335,7 +336,7 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-journey]')){nav
 $('trails').innerHTML=(D.trails||[]).map(t=>`<article class="trail" style="--c:${L[t.line].color}"><time>${esc(t.year)}</time><h4>${esc(t.title)}</h4><p class="small soft">${esc(t.status)}</p><p>${esc(t.text)}</p><p><b>Next clue:</b> ${esc(t.next)}</p><div>${t.links.map(a=>`<a href="${esc(a[1])}">${esc(a[0])}</a>`).join('')}</div><div class="who">${t.people.map(chip).join('')}</div></article>`).join('');
 const deep=i=>1+Math.max(0,...(P[i].parents||[]).map(deep));
 $('stats').innerHTML=[[deep('tyson'),'generations'],[Object.keys(P).length,'people'],[anc.size,'direct ancestors'],[Math.min(...Object.values(P).map(p=>p.born||9999)),'earliest birth, roughly']].map(([n,t])=>`<div><b>${n}</b>${t}</div>`).join('');
-$('finds').innerHTML=['james','rmilne','jb','fr','andrew','ziba','walter','marymn','sarah','katie','john','roberta'].filter(i=>P[i]?.cool).map(i=>{const p=P[i],ph=p.photo&&pl[p.photo.place]?.photo;return `<button class="find" data-p="${i}" style="--c:${col(p)}"><span class="im" ${ph?`data-bg="${esc(ph[0])}" data-alt="${esc(ph[1])}"`:''} style="padding:0">${esc(ini(nm(i)))}</span><span><b>${esc(nm(i))}</b>${esc(p.cool)}</span></button>`}).join('');
+$('finds').innerHTML=['francois','marc','walter','james','rmilne','tug1','hcobb','fr','andrew','ziba','marymn','sarah','katie','john','roberta'].filter(i=>P[i]?.cool).map(i=>{const p=P[i],ph=p.photo&&pl[p.photo.place]?.photo;return `<button class="find" data-p="${i}" style="--c:${col(p)}"><span class="im" ${ph?`data-bg="${esc(ph[0])}" data-alt="${esc(ph[1])}"`:''} style="padding:0">${esc(ini(nm(i)))}</span><span><b>${esc(nm(i))}</b>${esc(p.cool)}</span></button>`}).join('');
 bgs($('finds'));
 $('fam').innerHTML=Object.entries(L).map(([k,l])=>`<button data-go="${k}" style="--c:${l.color}"><b>${esc(l.name)}</b>${esc(l.about)}</button>`).join('');
 $('fam').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){step=false;nav('tree');step=false;show('tree');focus=null;setFocus(b.dataset.go)}});
@@ -348,7 +349,7 @@ const row=(t,a)=>a.length?`<h3>${t}</h3><div class="who" style="padding:0">${a.m
 const panel=h=>{$('pc').innerHTML=h;if(!$('who').open)$('who').showModal();$('who').scrollTop=0};
 const openP=i=>{const p=P[i];if(!p)return;const ph=p.photo&&pl[p.photo.place]?.photo,r=D.records.filter(r=>r.people.includes(i)),w=p.wedding,n=encodeURIComponent(short(p.name)),f=encodeURIComponent(short(p.name).split(' ')[0]),l=encodeURIComponent(short(p.name).split(' ').at(-1)),yr=p.died||'';
  const where=Object.entries(pl).filter(([,q])=>!q.hidden&&q.people.includes(i));
- panel(`${p.photos?.length?p.photos.map(x=>`<figure>${img([x.file,x.online||''],x.caption||p.name)}<figcaption>${esc(x.caption||'')}</figcaption></figure>`).join(''):ph?fig(ph,p.photo.caption+', as it looks today'):''}
+ panel(`${p.photos?.length?p.photos.map(x=>`<figure class="own">${img([x.file,x.online||''],x.caption||p.name)}<figcaption>${esc(x.caption||'')}</figcaption></figure>`).join(''):ph?fig(ph,p.photo.caption+', as it looks today'):''}
 <div class="pb" ${ph||p.photos?.length?'':'style="padding-top:70px"'}><h2 id="pn">${esc(p.name)}</h2><div class="soft">${esc(p.relation)}${p.sub&&/\d/.test(p.sub)?', '+esc(p.sub.replace(/^Born/,'born').replace(/^Died/,'died').replace(/^About/,'about').replace(/^Likely/,'likely').replace(/^Nana, /,'').replace(/“.*?”, /,'')):''}</div>
 ${p.line?`<div class="tag"><span class="dot" style="--c:${col(p)}"></span>${esc(L[p.line].name)} line${p.likely?', likely match':''}</div>`:''}
 <div class="share" style="display:flex;flex-wrap:wrap;gap:8px"><button class="pill" data-rel="${esc(i)}">How are we related?</button>${self===top?`<button class="pill" data-share="${esc(i)}">Share</button>`:''}</div>${p.voices?.length?`<h3>Listen</h3>${p.voices.map(v=>`<audio controls preload="none" src="voices/${esc(v.file)}"></audio><p class="small soft">${esc(v.title||'')}</p>`).join('')}`:''}${p.cool?`<div class="note">${esc(p.cool)}</div>`:''}
