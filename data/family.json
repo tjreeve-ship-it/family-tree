@@ -85,23 +85,25 @@
    }
   },
   "lorna": {
-   "name": "Lorna M. Holliston",
-   "sub": "Born about 1931",
+   "name": "Lorna Margaret Reeve, born Holliston",
+   "sub": "1932–2014",
    "relation": "Grandmother on Dad’s side",
    "group": "Grandparents",
    "facts": [
-    "Born about 1931 in Altamont, Manitoba.",
+    "Born January 9, 1932 in Altamont, Manitoba. Died April 9, 2014, aged 82.",
     "Married Robert Reeve in Manitoba on September 18, 1954.",
     "Mother of Tim, Michael, Andy, Jack and Robert.",
-    "Daughter of Robert Edward Holliston and Alpina Shaw."
+    "Daughter of Robert Edward Holliston and Alpina Shaw.",
+    "Ran a restaurant in Pilot Mound, Manitoba. A friend who worked for her remembered it.",
+    "Her middle name was her mother’s first name."
    ],
-   "source": "Tyson and Clan MacLeod genealogy database",
+   "source": "Tyson and Clan MacLeod genealogy database, Stubberfield Funeral Home and Ryley Allison’s Ancestry research",
    "line": "holliston",
    "parents": [
     "rhol",
     "alpina"
    ],
-   "born": 1931,
+   "born": 1932,
    "photo": {
     "place": "altamont",
     "caption": "Altamont, where Lorna was born"
@@ -114,11 +116,14 @@
    "link": {
     "title": "Clan MacLeod database record",
     "url": "https://mgd.clanmacleod.org/CMSC/D0005/I275.html"
-   }
+   },
+   "died": 2014,
+   "deceased": true,
+   "cool": "She ran her own restaurant in Pilot Mound, Manitoba."
   },
   "rmilne": {
-   "name": "Robert Milne",
-   "sub": "Died about 1997",
+   "name": "Robert Keith “Bob” Milne",
+   "sub": "About 1933–1997",
    "relation": "Grandfather on Mom’s side",
    "group": "Grandparents",
    "facts": [
@@ -126,10 +131,10 @@
     "Met Roberta Duval in Edmonton.",
     "Worked for Sherritt Gordon, as Tyson remembers it, possibly his whole career.",
     "Lived in Edmonton, Gunnar, Lynn Lake and Fort Saskatchewan.",
-    "Died in late 1997 or early 1998, as Tyson remembers it. That fits Roberta’s obituary, which says he died before their planned move to Olds in spring 1998.",
-    "His birth date hasn’t been found. He isn’t with his parents in the June 1931 census, so he was probably born after it."
+    "Died November 29, 1997 in Edmonton, aged 64. That was a few months before their planned move to Olds.",
+    "Born in Edmonton. An Ancestry tree gives September 4, 1932, but his age in the newspaper points to 1933."
    ],
-   "source": "Tyson, Louise and Roberta’s obituary",
+   "source": "Tyson, Louise and Roberta’s obituary, Edmonton Journal, December 1997",
    "line": "milne",
    "parents": [
     "jack",
@@ -149,7 +154,7 @@
    "relation": "Great-grandfather",
    "group": "Great-grandparents",
    "facts": [
-    "Father of Lorna, who was born in Altamont, Manitoba about 1931.",
+    "Father of Lorna, who was born in Altamont, Manitoba in 1932.",
     "Very likely the Robert Holliston born in Manitoba in May 1908 to the Altamont Hollistons, who died August 1, 1993 in Treherne, Manitoba.",
     "What fits: the 1921 census lists him as Robert E., son of Edward and Alverda, and in 1926 he is on the same page as Piney’s family, in the very next household.",
     "What’s missing: a record that names him and Piney together."
@@ -180,7 +185,8 @@
     "Her obituary is listed with Altamont Cemetery under Holliston, born Shaw.",
     "Daughter of George and Louise Shaw, with a younger brother, Lorne.",
     "In June 1931 she was 20, single, and working as a stenographer at a general store.",
-    "In 1926 the Shaws were the very next household to the Hollistons in the census. She was 16 and Robert was 18."
+    "In 1926 the Shaws were the very next household to the Hollistons in the census. She was 16 and Robert was 18.",
+    "At ten months she is in the 1911 census in Fernie, British Columbia, spelled Alphina."
    ],
    "source": "Tyson and Pembina Manitou Archive and Ryley Allison’s Ancestry research, Canadian census",
    "line": "holliston",
@@ -1511,49 +1517,67 @@
   },
   "pat": {
    "name": "Pat Milne",
-   "sub": "Sibling of Robert Milne",
-   "relation": "Great-aunt or great-uncle",
+   "sub": "1938–2023",
+   "relation": "Great-uncle",
    "group": "Great-aunts and great-uncles",
    "facts": [
-    "Sibling of Robert Milne."
+    "Full name Patrick William Milne.",
+    "Born September 30, 1938. Died February 15, 2023 in Edmonton, aged 84.",
+    "The youngest of the five Milne brothers, as far as we can tell.",
+    "Started as an apprentice painter and decorator in 1954, and worked across Canada for 62 years.",
+    "Remembered for a teeth trick and duck noises that delighted children."
    ],
-   "source": "Tyson, from memory",
+   "source": "Pat’s obituary",
    "line": "milne",
    "parents": [
     "jack",
     "irene"
-   ]
+   ],
+   "born": 1938,
+   "died": 2023,
+   "deceased": true,
+   "cool": "Children loved his teeth trick and his duck noises."
   },
   "ray": {
    "name": "Ray Milne",
-   "sub": "Sibling of Robert Milne",
+   "sub": "Died before 2023",
    "relation": "Great-uncle",
    "group": "Great-aunts and great-uncles",
    "facts": [
-    "Sibling of Robert Milne."
+    "Raymond Milne, one of the five sons of Jack and Irene.",
+    "Still living in 1997, when Robert died. Had died by February 2023."
    ],
-   "source": "Tyson, from memory",
+   "source": "Pat’s obituary and Robert’s 1997 death notice",
    "line": "milne",
    "parents": [
     "jack",
     "irene"
-   ]
+   ],
+   "deceased": true
   },
   "jim": {
    "name": "Jim Milne",
-   "sub": "Sibling of Robert Milne",
+   "sub": "1928–2024",
    "relation": "Great-uncle",
    "group": "Great-aunts and great-uncles",
    "facts": [
-    "Sibling of Robert Milne.",
-    "Listed as J. James in the 1931 census, living with his parents in Edmonton."
+    "Full name Joseph James Milne.",
+    "Born June 15, 1928 in Edmonton. Died July 11, 2024 in Washington State, aged 96.",
+    "The eldest of the five brothers. He is two in the 1931 census, listed as J. James.",
+    "Married Marie Hanna in Edmonton, then moved the family to Seattle.",
+    "A founding member of the Granite Curling Club in Seattle.",
+    "Swam in the Senior Olympics into his 90s and won gold medals."
    ],
-   "source": "Tyson, from memory, Canadian census",
+   "source": "Jim’s obituary, Pat’s obituary, Canadian census",
    "line": "milne",
    "parents": [
     "jack",
     "irene"
-   ]
+   ],
+   "born": 1928,
+   "died": 2024,
+   "deceased": true,
+   "cool": "Jim won gold medals for swimming at the Senior Olympics, and was still competing in his 90s."
   },
   "gBrett": {
    "name": "Brett",
@@ -1662,9 +1686,8 @@
    "source": "Louise, December 2026, and an Ancestry public family tree, Canadian census",
    "facts": [
     "Known as Jack. Louise remembers her grandparents as Jack Milne and Irene Walker.",
-    "An Ancestry family tree lists John Peter Milne, 1885 to 1964, married to Helen Anna Irene Walker. It names one son, Keith Robert, born in Edmonton in 1932.",
-    "Father of Robert, Pat, Ray, Jim and at least one more.",
-    "That tree says Keith Robert died in 1991, which doesn’t match Grandpa Robert. He may be the fifth Milne child, or the tree may have the date wrong.",
+    "An Ancestry family tree lists John Peter Milne, 1885 to 1964, married to Helen Anna Irene Walker.",
+    "Father of five sons: Jim, Bernie, Robert, Ray and Pat.",
     "Born in Ontario, as were both his parents. Their names haven’t been found.",
     "In 1931 he was a brakeman on CN steam trains and owned a five-room house in Inglewood, Edmonton.",
     "That census gives his age as 40, which would make him about five years younger than the Ancestry tree says."
@@ -1684,13 +1707,14 @@
    "sub": "1904–1978",
    "relation": "Great-grandmother",
    "group": "Great-grandparents",
-   "source": "Louise, December 2026, and an Ancestry public family tree, Canadian census",
+   "source": "Louise, December 2026, and an Ancestry public family tree, Canadian census, Edmonton Journal, August 1978",
    "facts": [
-    "Known as Irene.",
+    "Known as Irene, and in some records as Helen.",
     "Married Jack Milne, who was 19 years older by the years listed.",
-    "Mother of Robert, Pat, Ray, Jim and at least one more.",
+    "Mother of five sons: Jim, Bernie, Robert, Ray and Pat.",
     "Born in Ontario, as were both her parents. The census calls the family Irish and Catholic. Their names haven’t been found.",
-    "In 1931 she was 26, at home in Edmonton with two baby boys, James and John."
+    "In 1931 she was 26, at home in Edmonton with two baby boys, James and John.",
+    "Died August 16, 1978 in Abbotsford, British Columbia, aged 74."
    ],
    "line": "milne",
    "born": 1904,
@@ -2215,7 +2239,8 @@
     "Born about 1879 in Ontario. Both his parents were born in Ireland.",
     "Father of Piney, who is listed with him in 1926 and 1931.",
     "A carpenter in the Altamont area in 1931.",
-    "The family had been in British Columbia when Piney was born in 1910, and was in Manitoba by about 1913, when their son Lorne was born."
+    "The family was in Manitoba by about 1913, when their son Lorne was born.",
+    "In 1911 he, Louise and baby Piney were living on Walker Avenue in Fernie, British Columbia."
    ],
    "source": "Ryley Allison’s Ancestry research, Canadian census",
    "line": "holliston",
@@ -2339,17 +2364,16 @@
   "lshaw": {
    "name": "Louise Shaw",
    "sub": "Born about 1882",
-   "relation": "Likely great-great-grandmother",
+   "relation": "Great-great-grandmother",
    "group": "Great-great-grandparents",
    "facts": [
     "Born about 1882 in Ontario. Her father was born in Ireland and her mother in Ontario.",
-    "George Shaw’s wife in both 1926 and 1931, with Piney listed as their daughter.",
+    "George Shaw’s wife in 1911, 1926 and 1931. In 1911 Piney was ten months old and living with them, so Louise was very likely her birth mother.",
     "The 1931 census spells her name Louisa.",
     "Her birth name isn’t recorded. Ryley’s research links George with a Margaret Elliott, who could be the same woman or an earlier wife."
    ],
-   "source": "Canadian census, 1926 and 1931",
+   "source": "Canadian census, 1911, 1926 and 1931",
    "line": "holliston",
-   "likely": true,
    "born": 1882,
    "deceased": true,
    "cool": "Two sides of the family share a name: Piney’s mother was a Louise too, going by the census.",
@@ -2359,20 +2383,24 @@
    }
   },
   "johnb": {
-   "name": "John B. Milne",
-   "sub": "Sibling of Robert Milne",
+   "name": "Bernard “Bernie” Milne",
+   "sub": "Born about 1930, died before 1998",
    "relation": "Great-uncle",
    "group": "Great-aunts and great-uncles",
    "facts": [
-    "Listed as a son of Jack and Irene in the 1931 census.",
-    "Probably the fifth Milne child, whose name was missing."
+    "Listed as John B., aged one, in the 1931 census.",
+    "The brother whose name was missing. Pat’s obituary calls him Bernard.",
+    "Was living in Calgary in 1978.",
+    "Had died before his brother Robert, in or before 1997."
    ],
-   "source": "Canadian census, 1931",
+   "source": "Pat’s obituary, Irene’s 1978 death notice, Canadian census",
    "line": "milne",
    "parents": [
     "jack",
     "irene"
-   ]
+   ],
+   "born": 1930,
+   "deceased": true
   },
   "rhughes": {
    "name": "Robert Hughes",
@@ -2967,6 +2995,21 @@
    ],
    "from": 1764,
    "to": 1805
+  },
+  "fernie": {
+   "name": "Fernie, British Columbia",
+   "at": [
+    -115.06,
+    49.5
+   ],
+   "note": "A coal town in the Rockies, rebuilt after a fire flattened it in 1908. The Shaws lived here in 1911, when Piney was a baby.",
+   "people": [
+    "alpina",
+    "gshaw",
+    "lshaw"
+   ],
+   "from": 1911,
+   "to": 1911
   }
  },
  "events": [
@@ -3247,6 +3290,18 @@
    "cool": false
   },
   {
+   "year": 1911,
+   "text": "Baby Piney Shaw is counted in Fernie, British Columbia, at ten months old",
+   "line": "holliston",
+   "people": [
+    "alpina",
+    "gshaw",
+    "lshaw"
+   ],
+   "place": "fernie",
+   "cool": false
+  },
+  {
    "year": 1912,
    "text": "Walter Reeve and Annie McLeod marry on December 16",
    "line": "reeve",
@@ -3290,6 +3345,18 @@
    ],
    "place": "altamont",
    "cool": true
+  },
+  {
+   "year": 1928,
+   "text": "Jim Milne, the eldest of five brothers, is born in Edmonton",
+   "line": "milne",
+   "people": [
+    "jim",
+    "jack",
+    "irene"
+   ],
+   "place": "edmonton",
+   "cool": false
   },
   {
    "year": 1931,
@@ -3399,13 +3466,23 @@
    "cool": false
   },
   {
+   "year": 1978,
+   "text": "Irene Milne dies in Abbotsford, British Columbia, aged 74",
+   "line": "milne",
+   "people": [
+    "irene"
+   ],
+   "place": null,
+   "cool": false
+  },
+  {
    "year": 1997,
-   "text": "Robert Milne dies in late 1997 or early 1998, before the planned move to Olds",
+   "text": "Bob Milne dies on November 29, a few months before the planned move to Olds",
    "line": "milne",
    "people": [
     "rmilne"
    ],
-   "place": null,
+   "place": "edmonton",
    "cool": false
   },
   {
@@ -4063,24 +4140,97 @@
     "marc"
    ],
    "note": "The file isn’t online. A copy can be ordered from Library and Archives Canada."
+  },
+  {
+   "title": "Bob Milne’s death notice, 1997",
+   "kind": "Obituary",
+   "year": 1997,
+   "url": "https://www.newspapers.com/newspage/474553796/",
+   "people": [
+    "rmilne",
+    "roberta",
+    "mom"
+   ],
+   "note": "Names Roberta, all five children and three brothers. The Edmonton Journal, partly readable for free."
+  },
+  {
+   "title": "Irene Milne’s death notice, 1978",
+   "kind": "Obituary",
+   "year": 1978,
+   "url": "https://www.newspapers.com/newspage/471564490/",
+   "people": [
+    "irene",
+    "jim",
+    "johnb",
+    "rmilne"
+   ],
+   "note": "The Edmonton Journal, August 18. The full notice may name her brothers and sisters."
+  },
+  {
+   "title": "Pat Milne’s obituary",
+   "kind": "Obituary",
+   "year": 2023,
+   "url": "https://www.trinityfuneralhome.ca/obituary/patrick-william-milne/",
+   "people": [
+    "pat",
+    "jack",
+    "irene",
+    "johnb",
+    "rmilne",
+    "ray",
+    "jim"
+   ],
+   "note": "The one that names all five Milne brothers."
+  },
+  {
+   "title": "Jim Milne’s obituary",
+   "kind": "Obituary",
+   "year": 2024,
+   "url": "https://www.legacy.com/us/obituaries/heraldnet/name/joseph-milne-obituary?id=55901517",
+   "people": [
+    "jim"
+   ],
+   "note": "Edmonton to Seattle, curling and swimming medals."
+  },
+  {
+   "title": "Lorna Reeve’s tribute page",
+   "kind": "Obituary",
+   "year": 2014,
+   "url": "https://www.stubberfieldfh.com/obituary/lorna-margaret-reeve-12152/",
+   "people": [
+    "lorna"
+   ],
+   "note": "Her dates, and a memory of her restaurant."
+  },
+  {
+   "title": "Piney at ten months, 1911",
+   "kind": "Census",
+   "year": 1911,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=6843314&ST=SCTB",
+   "people": [
+    "alpina",
+    "gshaw",
+    "lshaw"
+   ],
+   "note": "In Fernie, British Columbia. The index spells her Alphina."
   }
  ],
  "questions": [
   [
-   "Was Grandpa Robert’s full name Keith Robert Milne?",
-   "An Ancestry tree has a son of Jack and Irene by that name, born in Edmonton on September 4, 1932. We need his exact dates."
+   "When exactly was Grandpa Bob Milne born?",
+   "He died on November 29, 1997. One tree says he was born September 4, 1932, but his age in the paper points to 1933."
   ],
   [
    "Who were Jack Milne’s parents, and Irene Walker’s?",
    "The 1931 census says all four were born in Ontario. Did Irene grow up in Chalk River?"
   ],
   [
-   "Was there a brother named John B. Milne?",
-   "He is a baby in the 1931 census. We think he is the fifth Milne child."
+   "Who were Irene Milne’s brothers and sisters?",
+   "Her 1978 death notice in the Edmonton Journal may name them, which would lead to her parents."
   ],
   [
    "What was Louise Shaw’s birth name?",
-   "She is listed as Piney’s mother. Could she be the Margaret Elliott in Ryley’s tree?"
+   "She was Piney’s mother, born in Ontario about 1882 to 1884. Could she be the Margaret Elliott in Ryley’s tree?"
   ],
   [
    "Did Verda Hughes come from Innisville, Ontario?",
@@ -4172,7 +4322,7 @@
    ],
    "status": "A good candidate, not proven.",
    "text": "In 1921 an Irene Walker, 17 and of Irish origin, was living in Chalk River, a railway village in Ontario, with Isaac, Margaret and a sister, Loretta. The age and origin fit our Irene, who later married a railway man. What doesn’t fit is that Isaac and Margaret were born in Quebec, and our Irene’s census says her parents were born in Ontario.",
-   "next": "Irene and Jack’s marriage record, or a family memory of a sister Loretta.",
+   "next": "Irene’s full 1978 death notice, her marriage record, or a family memory of a sister Loretta.",
    "links": [
     [
      "See the 1921 record",
