@@ -435,7 +435,6 @@
    "facts": [
     "Born about 1780 in Scotland.",
     "Died May 17, 1873, aged about 93.",
-    "Mother of Mary Wylie. Christian was a common woman’s name in Scotland.",
     "Mother of Mary Wylie and at least five others. Christian was a common woman’s name in Scotland."
    ],
    "source": "Ancestors of Grace Elizabeth Atkinson, the Retson Virtual Cemetery and WikiTree",
@@ -726,10 +725,11 @@
     "Baptised at St Mary’s in Bungay, Suffolk on October 3, 1821, the son of Robert and Mary. Died about 1883.",
     "He had two older brothers, Robert and James, and a younger sister, Mary Ann.",
     "Ryley’s research lists 13 children, from 1844 to 1865.",
+    "In 1871 he was a tailor, aged 49, living behind the old theatre in Bungay with Eliza and four of the children: Frederick, a bricklayer, Charles, a printer at 13, Alice and Lois.",
     "At 59, in the 1881 census, he was head of the household at the Green Dragon Inn on Bridge Street, with Eliza.",
     "That old inn closed around 1900. The building still stands as a house called The Old Pub. Today’s Green Dragon in Bungay is a different pub."
    ],
-   "source": "Clan MacLeod genealogy database and Ryley Allison’s Ancestry research, FreeREG parish registers, 1881 census, Suffolk CAMRA",
+   "source": "Clan MacLeod genealogy database and Ryley Allison’s Ancestry research, FreeREG parish registers, 1881 census, Suffolk CAMRA, FreeCEN census transcripts",
    "line": "reeve",
    "photo": {
     "place": "bungay",
@@ -762,9 +762,10 @@
     "Listed as a labourer when his son William Cobb was baptised in 1826, and as a printer when his son Ziba was baptised in 1833.",
     "Bungay’s St Mary register has seven Beckett baptisms from 1826 to 1836: William Cobb, Matilda, George, Harriet Mary, Ziba, Harriet and Georgiana. Two entries were opened and both name Ziba and Harriet as the parents. The rest are probably theirs too.",
     "His own baptism hasn’t been found. Ryley’s research names his parents as James Beckett and Jane Wardley, and the timing fits: that couple baptised a son in 1796 and a daughter in January 1802, with a gap right where Ziba belongs.",
-    "His brothers and sisters are listed as Samuel, Mary Ann, Jane, James, Edward, Henry, Hephzibah and Elizabeth."
+    "His brothers and sisters are listed as Samuel, Mary Ann, Jane, James, Edward, Henry, Hephzibah and Elizabeth.",
+    "His son Ziba became a dock worker in London. In 1891 he was a widower of 57 in the St Pancras workhouse."
    ],
-   "source": "Clan MacLeod genealogy database, MyHeritage and transcribed Bungay area newspapers and FreeREG parish register transcripts",
+   "source": "Clan MacLeod genealogy database, MyHeritage and transcribed Bungay area newspapers and FreeREG parish register transcripts, FreeCEN census transcripts",
    "line": "reeve",
    "born": 1799,
    "died": 1863,
@@ -798,9 +799,11 @@
     "Married Ziba Beckett in Bungay on Christmas Day, 1823.",
     "No link to Abraham Lincoln’s family has been found.",
     "She lost her husband Ziba in January 1863 and her daughter Harriet that November.",
-    "Named as the mother in Bungay baptisms in 1826 and 1833."
+    "Named as the mother in Bungay baptisms in 1826 and 1833.",
+    "In 1871 she was a widow of 66, working as a laundress on Priory Lane in Bungay. Her daughter Eliza, a dressmaker, lived with her, and they had a young printer as a lodger.",
+    "That census gives Bungay as her birthplace."
    ],
-   "source": "Clan MacLeod genealogy database",
+   "source": "Clan MacLeod genealogy database, FreeCEN census transcripts",
    "line": "reeve",
    "born": 1804,
    "died": 1881,
@@ -833,9 +836,11 @@
     "Born on Islay, Scotland. Died in Terra Cotta, Ontario. No dates are given.",
     "Recorded as James McLeod (McCuaig). His father and all four listed siblings were McCuaigs.",
     "He wasn’t alone. Another Islay family’s record says they changed McCuaig to McLeod when they arrived in Ontario in 1852.",
-    "By tradition the McCuaigs descend from a MacLeod who settled on Islay, and took a new name while in exile."
+    "By tradition the McCuaigs descend from a MacLeod who settled on Islay, and took a new name while in exile.",
+    "In the old censuses, nearly every McCuaig in Argyll lived at the southern end of Islay, in the Oa, Kildalton and Bowmore. Ours very likely came from there.",
+    "Only one James McCuaig turns up in Argyll in 1841, and he lived with a Peggy, not a Mary. Ours had probably left by then."
    ],
-   "source": "Clan MacLeod genealogy database, Find a Grave and McLeod family histories",
+   "source": "Clan MacLeod genealogy database, Find a Grave and McLeod family histories, FreeCEN census transcripts",
    "line": "reeve",
    "parents": [
     "donmc",
@@ -945,9 +950,10 @@
    "group": "4× great-grandparents",
    "facts": [
     "Born on Islay, Scotland. No dates are given.",
-    "Father of Catherine, Anne, James, Peter and Alexander."
+    "Father of Catherine, Anne, James, Peter and Alexander.",
+    "In the old censuses, nearly every McCuaig in Argyll lived at the southern end of Islay, in the Oa, Kildalton and Bowmore. Ours very likely came from there."
    ],
-   "source": "Clan MacLeod genealogy database",
+   "source": "Clan MacLeod genealogy database, FreeCEN census transcripts",
    "line": "reeve",
    "photo": {
     "place": "portellen",
@@ -1038,9 +1044,10 @@
     "Farmed Lot 30 on the 11th Concession of Nottawasaga, near Collingwood.",
     "His son Alexander’s obituary says the family came to Canada in 1841. That fits, since children were still being born on Islay in 1836, 1838 and 1840.",
     "Buried at First Presbyterian Cemetery, Collingwood.",
-    "Married Mary McNeil on Islay in 1833. One record gives May 20."
+    "Married Mary McNeil on Islay in 1833. One record gives May 20.",
+    "Their daughter Mary, who was 8, isn’t with them in the June 1841 census of Islay. They had probably sailed by then."
    ],
-   "source": "Clan MacLeod genealogy database and Norma Gillespie’s family history site, Islay parish records on the same site",
+   "source": "Clan MacLeod genealogy database and Norma Gillespie’s family history site, Islay parish records on the same site, FreeCEN census transcripts",
    "line": "reeve",
    "born": 1810,
    "died": 1883,
@@ -2337,9 +2344,10 @@
     "Baptised at St Nicholas in Great Yarmouth, Norfolk on June 1, 1824. Died about 1902.",
     "Mother of 13 children, by Ryley’s research.",
     "A sailor’s daughter. Her brothers and sisters in the same register include Sarah Anne Harris, William Benjamin, Anna Maria and Frederic Miller.",
-    "In 1881 she was 57 and living at the Green Dragon Inn in Bungay with William. That census gives Yarmouth as her birthplace, which matches."
+    "In 1881 she was 57 and living at the Green Dragon Inn in Bungay with William. That census gives Yarmouth as her birthplace, which matches.",
+    "In 1871 she was 46 and living behind the old theatre in Bungay, where William worked as a tailor."
    ],
-   "source": "Ryley Allison’s Ancestry research, FreeREG parish registers, 1881 census",
+   "source": "Ryley Allison’s Ancestry research, FreeREG parish registers, 1881 census, FreeCEN census transcripts",
    "line": "reeve",
    "deceased": true,
    "born": 1824,
@@ -2671,9 +2679,10 @@
    "facts": [
     "Born about 1780 at Kilnave, on Islay, Scotland.",
     "Died there on May 3, 1862.",
-    "Why he is marked likely: one family tree lists him as father of a Donald Gillespie with our Donald’s exact years, and parish records put our Donald at Kilnave too. We haven’t seen a record naming the two together."
+    "Why he is marked likely: one family tree lists him as father of a Donald Gillespie with our Donald’s exact years, and parish records put our Donald at Kilnave too. We haven’t seen a record naming the two together.",
+    "In the 1861 census he was at Kilnave, a widower of 81, staying with a young Campbell family. It lists him as a pauper, which meant he was getting help from the parish. That was a year before he died."
    ],
-   "source": "An Ancestry family tree, 2026",
+   "source": "An Ancestry family tree, 2026, FreeCEN census transcripts",
    "born": 1780,
    "died": 1862,
    "parents": [
@@ -5790,6 +5799,16 @@
    "cool": false
   },
   {
+   "year": 1871,
+   "text": "William Reeve is a tailor in Bungay, and his son Charles is already a printer at 13",
+   "line": "reeve",
+   "people": [
+    "wreeve",
+    "eharl"
+   ],
+   "place": "bungay"
+  },
+  {
    "year": 1878,
    "text": "Marc Savidan marries Marie Yvonne Mahé in Brittany",
    "line": "duval",
@@ -7304,6 +7323,37 @@
     "sdeekes"
    ],
    "note": "Names her parents, John and Sarah."
+  },
+  {
+   "title": "William Reeve in the 1871 census",
+   "kind": "Census",
+   "year": 1871,
+   "url": "https://www.freecen.org.uk/search_records/59ef9c0cf4040b559688e62e/william-reeve-1871-suffolk-bungay-1822-",
+   "people": [
+    "wreeve",
+    "eharl"
+   ],
+   "note": "A tailor in Bungay, ten years before the Green Dragon Inn."
+  },
+  {
+   "title": "Harriet Beckett in the 1871 census",
+   "kind": "Census",
+   "year": 1871,
+   "url": "https://www.freecen.org.uk/search_records/5969bfdaf4040b947e643da9/harriet-beckett-1871-suffolk-bungay-1805-",
+   "people": [
+    "harriet"
+   ],
+   "note": "A widow of 66 working as a laundress."
+  },
+  {
+   "title": "John Gillespie in the 1861 census",
+   "kind": "Census",
+   "year": 1861,
+   "url": "https://www.freecen.org.uk/search_records/5a141ab3f4040b9d6e03224f/john-gillespie-1861-argyllshire-kilchoman-1780-",
+   "people": [
+    "johng"
+   ],
+   "note": "At Kilnave on Islay, aged 81."
   }
  ],
  "questions": [
@@ -7390,6 +7440,24 @@
     [
      "The 1759 baptism",
      "https://www.freereg.org.uk/search_records/659164e7f493fd126d4c93df/james-becket-baptism-norfolk-toft-monks-1759-06-03"
+    ]
+   ]
+  },
+  {
+   "year": "1779?",
+   "title": "Was William Cobb Hannah’s father?",
+   "line": "reeve",
+   "people": [
+    "hcobb",
+    "jlin"
+   ],
+   "status": "A good fit, not proven.",
+   "text": "A Hannah Cobb was baptised at Redenhall, about seven miles from Bungay, on October 31, 1779. Her parents were William and Ann Cobb. Our Hannah named a son William Cobb Lincoln, and a grandson was William Cobb Beckett. That points to a William Cobb in the family. Her age is a couple of years off, though, and we haven’t found her marriage to John Lincoln.",
+   "next": "Her marriage, about 1800. It should say which parish she came from.",
+   "links": [
+    [
+     "The 1779 baptism",
+     "https://www.freereg.org.uk/search_records/5f72dceff493fd176fa90c6b/hannah-cobb-baptism-norfolk-redenhall-1779-10-31"
     ]
    ]
   },
@@ -7524,8 +7592,8 @@
     "adamh"
    ],
    "status": "Two family trees, two answers.",
-   "text": "One Ancestry tree has Adam born in June 1782 to James Houliston and Betty Jeffrey. By that tree’s own dates Betty would have been 13, so something in it is wrong. Another has him born in Kelso in May 1756 to John Houliston and Margaret Thomson. Adam named his first son James, and Scottish families often named the first son after the father’s father. That is a small point for James.",
-   "next": "The baptism and marriage registers at ScotlandsPeople, which charges a small fee.",
+   "text": "One Ancestry tree has Adam born in June 1782 to James Houliston and Betty Jeffrey. By that tree’s own dates Betty would have been 13, so something in it is wrong. Another has him born in Kelso in May 1756 to John Houliston and Margaret Thomson. Adam named his first son James, and Scottish families often named the first son after the father’s father. That is a small point for James. One more clue: in the 1851 census, three Houlistons close to James’s age, John, James and William, all gave their birthplace as Makerstoun, a village near Kelso.",
+   "next": "The Makerstoun and Kelso registers at ScotlandsPeople, which charges a small fee.",
    "links": [
     [
      "The 1782 tree",
