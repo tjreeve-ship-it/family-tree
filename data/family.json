@@ -723,10 +723,12 @@
    "relation": "3× great-grandfather",
    "group": "3× great-grandparents",
    "facts": [
-    "Born in Bungay, Suffolk, about 1822. Died about 1883.",
-    "Ryley’s research lists 13 children, from 1844 to 1865."
+    "Baptised at St Mary’s in Bungay, Suffolk on October 3, 1821, the son of Robert and Mary. Died about 1883.",
+    "Ryley’s research lists 13 children, from 1844 to 1865.",
+    "At 59, in the 1881 census, he was head of the household at the Green Dragon Inn on Bridge Street, with Eliza.",
+    "That old inn closed around 1900. The building still stands as a house called The Old Pub. Today’s Green Dragon in Bungay is a different pub."
    ],
-   "source": "Clan MacLeod genealogy database and Ryley Allison’s Ancestry research",
+   "source": "Clan MacLeod genealogy database and Ryley Allison’s Ancestry research, FreeREG parish registers, 1881 census, Suffolk CAMRA",
    "line": "reeve",
    "photo": {
     "place": "bungay",
@@ -738,7 +740,12 @@
     "url": "https://mgd.clanmacleod.org/CMSC/D0063/I248.html"
    },
    "born": 1822,
-   "died": 1883
+   "died": 1883,
+   "cool": "In 1881 he and Eliza were living at the Green Dragon Inn in Bungay. The building is still there, and it’s called The Old Pub.",
+   "parents": [
+    "robreeve",
+    "maryreeve"
+   ]
   },
   "ziba": {
    "name": "Ziba Beckett",
@@ -2225,18 +2232,23 @@
   "eharl": {
    "name": "Eliza Esther Harling",
    "sub": "About 1824–1902",
-   "relation": "Likely 3× great-grandmother",
+   "relation": "3× great-grandmother",
    "group": "3× great-grandparents",
    "facts": [
-    "Born about 1824. Died about 1902.",
-    "Mother of 13 children, by Ryley’s research."
+    "Baptised at St Nicholas in Great Yarmouth, Norfolk on June 1, 1824. Died about 1902.",
+    "Mother of 13 children, by Ryley’s research.",
+    "A sailor’s daughter. Her brothers and sisters in the same register include Sarah Anne Harris, William Benjamin, Anna Maria and Frederic Miller.",
+    "In 1881 she was 57 and living at the Green Dragon Inn in Bungay with William. That census gives Yarmouth as her birthplace, which matches."
    ],
-   "source": "Ryley Allison’s Ancestry research",
+   "source": "Ryley Allison’s Ancestry research, FreeREG parish registers, 1881 census",
    "line": "reeve",
    "deceased": true,
-   "likely": true,
    "born": 1824,
-   "died": 1902
+   "died": 1902,
+   "parents": [
+    "wharl",
+    "sharris"
+   ]
   },
   "gshaw": {
    "name": "George Shaw",
@@ -2287,19 +2299,25 @@
   },
   "jlundy": {
    "name": "Jemima Lundy",
-   "sub": "Born 1820",
+   "sub": "About 1820–1905",
    "relation": "4× great-grandmother",
    "group": "4× great-grandparents",
    "facts": [
     "Born about 1820 in Ireland. Family trees say Armagh.",
     "Married William Mussell in 1838. The licence is dated February 5.",
     "The only Irish-born ancestor we have proof for. Robert Hughes the elder was very likely another.",
-    "She isn’t from the Lundy’s Lane family of Niagara Falls, as far as we can tell. They came from New Jersey, and she was born in Ireland."
+    "She isn’t from the Lundy’s Lane family of Niagara Falls, as far as we can tell. They came from New Jersey, and she was born in Ireland.",
+    "One family tree gives her death as May 25, 1905."
    ],
    "source": "WikiTree and MyHeritage, Library and Archives Canada, Canadian census",
    "line": "holliston",
    "deceased": true,
-   "born": 1820
+   "born": 1820,
+   "died": 1905,
+   "parents": [
+    "jamesl",
+    "janel"
+   ]
   },
   "jmus": {
    "name": "John Mussell",
@@ -2608,6 +2626,146 @@
     "place": "bowmore",
     "caption": "Bowmore on Islay, the Gillespies’ island"
    }
+  },
+  "robreeve": {
+   "name": "Robert Reeve of Bungay",
+   "sub": "Living in 1821",
+   "relation": "4× great-grandfather",
+   "group": "4× great-grandparents",
+   "facts": [
+    "A labourer in the parish of St Mary, Bungay, in 1821.",
+    "Named as William’s father in the baptism register. His grandson Robert William shares his name.",
+    "The oldest Reeve we can name."
+   ],
+   "source": "FreeREG parish registers",
+   "line": "reeve",
+   "deceased": true,
+   "photo": {
+    "place": "bungay",
+    "caption": "Bungay, where Robert worked as a labourer"
+   }
+  },
+  "maryreeve": {
+   "name": "Mary Reeve",
+   "sub": "Living in 1821",
+   "relation": "4× great-grandmother",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Wife of Robert Reeve, and mother of William.",
+    "Her birth name isn’t in the register."
+   ],
+   "source": "FreeREG parish registers",
+   "line": "reeve",
+   "deceased": true,
+   "photo": {
+    "place": "bungay",
+    "caption": "Bungay, where William was baptised"
+   }
+  },
+  "wharl": {
+   "name": "William Harling the younger",
+   "sub": "Married 1817",
+   "relation": "4× great-grandfather",
+   "group": "4× great-grandparents",
+   "facts": [
+    "A sailor from Great Yarmouth, Norfolk. One entry calls him a mariner.",
+    "Married Sarah Ann Harris at St Clement, Norwich on January 1, 1817. The register calls him “the younger”, so his father was a William too.",
+    "He was still a sailor in 1830, when his son Frederic was baptised."
+   ],
+   "source": "FreeREG parish registers",
+   "line": "reeve",
+   "deceased": true,
+   "parents": [
+    "wharl1",
+    "amiller"
+   ],
+   "wedding": {
+    "to": "sharris",
+    "date": "January 1, 1817",
+    "place": "St Clement, Norwich, England"
+   },
+   "cool": "He was a sailor out of Great Yarmouth, and he married on New Year’s Day, 1817."
+  },
+  "sharris": {
+   "name": "Sarah Ann Harris",
+   "sub": "Married 1817",
+   "relation": "4× great-grandmother",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Married William Harling, a sailor, in Norwich on New Year’s Day, 1817.",
+    "They had at least six children baptised in Great Yarmouth between 1819 and 1830.",
+    "Her first daughter was baptised Sarah Anne Harris Harling, which is how we know this is the right couple."
+   ],
+   "source": "FreeREG parish registers",
+   "line": "reeve",
+   "deceased": true
+  },
+  "wharl1": {
+   "name": "William Harling the elder",
+   "sub": "Married 1791",
+   "relation": "Likely 5× great-grandfather",
+   "group": "5× great-grandparents",
+   "facts": [
+    "A William Harling married Ann Miller at All Saints, Norwich on March 7, 1791.",
+    "Why he is marked likely: the sailor was “the younger”, so his father was a William. The sailor also named a son Frederic Miller Harling, which points to Ann Miller as his mother. We haven’t found the sailor’s own baptism."
+   ],
+   "source": "FreeREG parish registers",
+   "line": "reeve",
+   "deceased": true,
+   "likely": true,
+   "wedding": {
+    "to": "amiller",
+    "date": "March 7, 1791",
+    "place": "All Saints, Norwich, England"
+   }
+  },
+  "amiller": {
+   "name": "Ann Miller",
+   "sub": "Married 1791",
+   "relation": "Likely 5× great-grandmother",
+   "group": "5× great-grandparents",
+   "facts": [
+    "Married William Harling in Norwich on March 7, 1791.",
+    "Her surname seems to live on in her likely grandson, Frederic Miller Harling."
+   ],
+   "source": "FreeREG parish registers",
+   "line": "reeve",
+   "deceased": true,
+   "likely": true
+  },
+  "jamesl": {
+   "name": "James Lundy",
+   "sub": "Born about 1796 in Ireland",
+   "relation": "Likely 5× great-grandfather",
+   "group": "5× great-grandparents",
+   "facts": [
+    "Born about 1796 in Ireland.",
+    "In 1851 he was 55 and living at Wolford, Ontario, a few doors from Jemima and William Mussell.",
+    "In 1861 he was 65, still at Wolford, with Jane. Their church was the Church of Scotland.",
+    "Why this is marked likely: a family tree names James as Jemima’s father, and in 1851 he is on the same census page as Jemima and William, nine lines above them. No record we’ve seen states it outright."
+   ],
+   "source": "WikiTree, Canadian census, 1851 and 1861",
+   "line": "holliston",
+   "deceased": true,
+   "likely": true,
+   "born": 1796,
+   "cool": "If the match is right, he lived a few doors from his daughter. They are on the same page of the 1851 census."
+  },
+  "janel": {
+   "name": "Jane Lundy",
+   "sub": "Born about 1796 in Ireland",
+   "relation": "Likely 5× great-grandmother",
+   "group": "5× great-grandparents",
+   "facts": [
+    "Born about 1796 in Ireland.",
+    "Wife of James Lundy in the 1861 census at Wolford, Ontario.",
+    "Marked likely because no record we’ve seen names her as Jemima’s mother."
+   ],
+   "source": "Canadian census, 1861",
+   "line": "holliston",
+   "deceased": true,
+   "likely": true,
+   "born": 1796
   }
  },
  "lines": {
@@ -2692,10 +2850,13 @@
     "rwreeve",
     "celia",
     "ziba",
-    "harriet"
+    "harriet",
+    "robreeve",
+    "maryreeve",
+    "eharl"
    ],
    "from": 1800,
-   "to": 1871,
+   "to": 1881,
    "photo": [
     "bungay.jpg",
     "https://upload.wikimedia.org/wikipedia/commons/7/71/Bungay_-_Market_Cross.jpg",
@@ -2779,7 +2940,9 @@
     "jmus",
     "cditor",
     "wmus",
-    "jlundy"
+    "jlundy",
+    "jamesl",
+    "janel"
    ],
    "from": 1833,
    "to": 1894
@@ -3166,6 +3329,21 @@
    ],
    "from": 1812,
    "to": 1813
+  },
+  "yarmouth": {
+   "name": "Great Yarmouth, Norfolk",
+   "at": [
+    1.73,
+    52.61
+   ],
+   "note": "A fishing and trading port on the North Sea. William Harling sailed from here, and his daughter Eliza was baptised here in 1824.",
+   "people": [
+    "wharl",
+    "sharris",
+    "eharl"
+   ],
+   "from": 1819,
+   "to": 1830
   }
  },
  "events": [
@@ -3223,6 +3401,17 @@
    "cool": false
   },
   {
+   "year": 1791,
+   "text": "A William Harling marries Ann Miller in Norwich. They are probably our ancestors",
+   "line": "reeve",
+   "people": [
+    "wharl1",
+    "amiller"
+   ],
+   "place": null,
+   "cool": false
+  },
+  {
    "year": 1804,
    "text": "Isabella Dallas is born on Islay",
    "line": "reeve",
@@ -3254,6 +3443,17 @@
    "cool": true
   },
   {
+   "year": 1817,
+   "text": "William Harling, a sailor, marries Sarah Ann Harris in Norwich on New Year’s Day",
+   "line": "reeve",
+   "people": [
+    "wharl",
+    "sharris"
+   ],
+   "place": null,
+   "cool": true
+  },
+  {
    "year": 1819,
    "text": "John Mussell, now an old soldier, asks for land at Wolford, Ontario",
    "line": "holliston",
@@ -3274,6 +3474,18 @@
    "place": null
   },
   {
+   "year": 1821,
+   "text": "William Reeve is baptised in Bungay, the son of a labourer",
+   "line": "reeve",
+   "people": [
+    "wreeve",
+    "robreeve",
+    "maryreeve"
+   ],
+   "place": "bungay",
+   "cool": false
+  },
+  {
    "year": 1823,
    "text": "Ziba Beckett marries Harriet Lincoln on Christmas Day",
    "line": "reeve",
@@ -3283,6 +3495,18 @@
    ],
    "place": "bungay",
    "cool": true
+  },
+  {
+   "year": 1824,
+   "text": "Eliza Esther Harling, a sailor’s daughter, is baptised in Great Yarmouth",
+   "line": "reeve",
+   "people": [
+    "eharl",
+    "wharl",
+    "sharris"
+   ],
+   "place": "yarmouth",
+   "cool": false
   },
   {
    "year": 1827,
@@ -3403,6 +3627,17 @@
    ],
    "place": "hengoat",
    "cool": false
+  },
+  {
+   "year": 1881,
+   "text": "William and Eliza Reeve are living at the Green Dragon Inn in Bungay",
+   "line": "reeve",
+   "people": [
+    "wreeve",
+    "eharl"
+   ],
+   "place": "bungay",
+   "cool": true
   },
   {
    "year": 1884,
@@ -4605,6 +4840,98 @@
     "marc"
    ],
    "note": "Marc’s eldest son. Granted between June and August 1902."
+  },
+  {
+   "title": "William Reeve’s baptism, 1821",
+   "kind": "Church record",
+   "year": 1821,
+   "url": "https://www.freereg.org.uk/search_records/6a6766e2b764814cd460547e/william-reeve-william-reeve-baptism-suffolk-bungay-1821-10-03",
+   "people": [
+    "wreeve",
+    "robreeve",
+    "maryreeve"
+   ],
+   "note": "Names his parents and says Robert was a labourer."
+  },
+  {
+   "title": "Eliza Esther Harling’s baptism, 1824",
+   "kind": "Church record",
+   "year": 1824,
+   "url": "https://www.freereg.org.uk/search_records/6846953586557454058f8b25/eliza-esther-harling-baptism-norfolk-great-yarmouth-1824-06-01",
+   "people": [
+    "eharl",
+    "wharl",
+    "sharris"
+   ],
+   "note": "Her father is Willm, a sailor. Her mother is Sarah."
+  },
+  {
+   "title": "William Harling and Sarah Ann Harris’s marriage, 1817",
+   "kind": "Wedding",
+   "year": 1817,
+   "url": "https://www.freereg.org.uk/search_records/6848766286557454052276a2/william-harling-sarah-ann-harris-marriage-norfolk-norwich-1817-01-01",
+   "people": [
+    "wharl",
+    "sharris",
+    "wharl1"
+   ],
+   "note": "The note says the groom is called “the younger”."
+  },
+  {
+   "title": "Frederic Miller Harling’s baptism, 1830",
+   "kind": "Church record",
+   "year": 1830,
+   "url": "https://www.freereg.org.uk/search_records/6846d69a8655745405a18436/frederic-miller-harling-baptism-norfolk-great-yarmouth-1830-11-08",
+   "people": [
+    "wharl",
+    "sharris",
+    "amiller"
+   ],
+   "note": "The middle name is the clue to an earlier generation."
+  },
+  {
+   "title": "The Reeves at the Green Dragon, 1881",
+   "kind": "Census",
+   "year": 1881,
+   "url": "https://www.rootspoint.com/record/1881-UK-Census/William-Reeve-1822-Bungay-Suffolk-Bungay-St-Mary/fb3c1a6b-c783-495f-b73f-86063ba1f954/",
+   "people": [
+    "wreeve",
+    "eharl"
+   ],
+   "note": "William, 59, and Eliza, 57, at the inn on Bridge Street, Bungay."
+  },
+  {
+   "title": "The old Green Dragon in Bungay",
+   "kind": "Story",
+   "year": 1881,
+   "url": "https://suffolk.camra.org.uk/pub/2208",
+   "people": [
+    "wreeve",
+    "eharl"
+   ],
+   "note": "A short history of the inn, and what the building is now."
+  },
+  {
+   "title": "James Lundy at Wolford, 1851",
+   "kind": "Census",
+   "year": 1851,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=23276958&ST=SCTB",
+   "people": [
+    "jamesl",
+    "jlundy"
+   ],
+   "note": "Page 9, line 7. William and Jemima Mussell are on lines 16 and 17."
+  },
+  {
+   "title": "James and Jane Lundy, 1861",
+   "kind": "Census",
+   "year": 1861,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=44030171&ST=SCTB",
+   "people": [
+    "jamesl",
+    "janel"
+   ],
+   "note": "Both 65 and born in Ireland."
   }
  ],
  "questions": [
@@ -4777,6 +5104,23 @@
    "text": "Father Denis Dubuc and Abbé Roland Gaudet compiled a genealogy of the families of St-Isidore de Bellevue, the Duvals’ own parish. It should cover where the Duvals and the Savidans came from. We haven’t found it online.",
    "next": "Ask a library or the Société historique de la Saskatchewan for “Généalogie des familles de la paroisse de St-Isidore de Bellevue”.",
    "links": []
+  },
+  {
+   "year": "1820",
+   "title": "Corporal John Hughes, Royal Artillery",
+   "line": "holliston",
+   "people": [
+    "rhugsr"
+   ],
+   "status": "Right name, right place. Nothing more yet.",
+   "text": "A Corporal John Hughes of the Royal Artillery was given land in Drummond Township in 1820, with other old soldiers. Our Robert Hughes the elder was born in Ireland about 1813 and lived in Drummond as a man. John could be his father.",
+   "next": "John’s 1820 land petition, which may list his children.",
+   "links": [
+    [
+     "See the record",
+     "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=war1812&IdNumber=13348"
+    ]
+   ]
   }
  ],
  "journey": [
