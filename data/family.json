@@ -150,17 +150,20 @@
    "born": 1933
   },
   "rhol": {
-   "name": "Robert Edward Holliston",
-   "sub": "Likely 1908–1993",
+   "name": "Robert Edmund Holliston",
+   "sub": "1908–1993",
    "relation": "Great-grandfather",
    "group": "Great-grandparents",
    "facts": [
-    "Father of Lorna, who was born in Altamont, Manitoba in 1932.",
-    "Very likely the Robert Holliston born in Manitoba in May 1908 to the Altamont Hollistons, who died August 1, 1993 in Treherne, Manitoba.",
-    "What fits: the 1921 census lists him as Robert E., son of Edward and Alverda, and in 1926 he is on the same page as Piney’s family, in the very next household.",
-    "What’s missing: a record that names him and Piney together."
+    "Born May 19, 1908 in Altamont, Manitoba, son of William Holliston and Alverda Hughes.",
+    "The family remembers his middle name as Edward. The government’s birth index says Edmund, like his father.",
+    "Married Margaret Alpina “Piney” Shaw on July 19, 1931 in South Norfolk, Manitoba.",
+    "Father of Lorna, who was born in Altamont in 1932.",
+    "Died in Treherne, Manitoba. A family tree gives the date as August 1, 1993.",
+    "In the 1926 census his family is on the same page as Piney’s, in the very next household.",
+    "This link was marked “likely” until December 2026, when the marriage record settled it."
    ],
-   "source": "Tyson and Houliston Genealogy Online, Canadian census",
+   "source": "Tyson and Houliston Genealogy Online, Canadian census, Manitoba birth, marriage and death index",
    "line": "holliston",
    "parents": [
     "wmhol",
@@ -173,7 +176,12 @@
     "caption": "Treherne, where Robert died"
    },
    "deceased": true,
-   "cool": "He married the girl next door. In 1926 his family and Piney’s are back to back on the same census page."
+   "cool": "He married the girl next door. In 1926 his family and Piney’s are back to back on the same census page.",
+   "wedding": {
+    "to": "alpina",
+    "date": "July 19, 1931",
+    "place": "South Norfolk, Manitoba"
+   }
   },
   "alpina": {
    "name": "Margaret Alpina Shaw",
@@ -183,13 +191,14 @@
    "facts": [
     "Known as Piney.",
     "Born July 6, 1910 in British Columbia. Died December 29, 1976.",
+    "Married Robert Holliston on July 19, 1931 in South Norfolk, Manitoba. She had just turned 21.",
     "Her obituary is listed with Altamont Cemetery under Holliston, born Shaw.",
     "Daughter of George and Louise Shaw, with an older sister, Gladys, and a younger brother, Lorne.",
     "In June 1931 she was 20, single, and working as a stenographer at a general store.",
     "In 1926 the Shaws were the very next household to the Hollistons in the census. She was 16 and Robert was 18.",
     "At ten months she is in the 1911 census in Fernie, British Columbia, spelled Alphina."
    ],
-   "source": "Tyson and Pembina Manitou Archive and Ryley Allison’s Ancestry research, Canadian census",
+   "source": "Tyson and Pembina Manitou Archive and Ryley Allison’s Ancestry research, Canadian census, Manitoba birth, marriage and death index",
    "line": "holliston",
    "born": 1910,
    "died": 1976,
@@ -202,7 +211,12 @@
    "parents": [
     "gshaw",
     "lshaw"
-   ]
+   ],
+   "wedding": {
+    "to": "rhol",
+    "date": "July 19, 1931",
+    "place": "South Norfolk, Manitoba"
+   }
   },
   "wmhol": {
    "name": "William Edmund Holliston",
@@ -211,14 +225,14 @@
    "group": "Great-great-grandparents",
    "facts": [
     "Known as Edward.",
-    "Born September 3, 1863 in Ontario. One source says September 1864.",
+    "Born September 3, 1863 or 1864 in Ontario. The sources disagree on the year.",
     "Married Verda Hughes on November 19, 1902.",
     "Died March 16, 1953 in Altamont, Manitoba, aged 89.",
     "His children include William George, Muriel (“Toots”), Robert and Orwood.",
     "Listed as Edward in the 1906, 1921 and 1926 censuses, with Verda beside him.",
     "At 17 he was living with George and Catherine in Wolford, Ontario. In 1901 he was still with them, in Manitoba."
    ],
-   "source": "Houliston Genealogy Online and Pembina Manitou Archive, Canadian census",
+   "source": "Houliston Genealogy Online and Pembina Manitou Archive, Canadian census, Manitoba birth, marriage and death index",
    "line": "holliston",
    "parents": [
     "georgeh",
@@ -244,12 +258,13 @@
    "group": "Great-great-grandparents",
    "facts": [
     "Born about 1878 in Ontario. One family tree says August 1868, but four of her five Manitoba censuses put it between 1877 and 1879.",
-    "Married William Edmund Holliston on November 19, 1902.",
+    "Married William Edmund Holliston on November 19, 1902. It was registered at Pembina, Manitoba.",
     "Her parents were very likely Robert Hughes, the blacksmith in Innisville, Ontario, and his wife Susan.",
     "A Verda Hughes is named in a photo of the Innisville school from about 1888.",
-    "The census spells her name Alvinda, Almda, Verda, Viola, Almanda and Alverda."
+    "The census spells her name Alvinda, Almda, Verda, Viola, Almanda and Alverda.",
+    "Her son Robert’s birth record gives her full name as Alverda Gertrude Hughes. That matches the “Almda Gertrude” living with the Innisville blacksmith in 1891."
    ],
-   "source": "Houliston Genealogy Online, Canadian census",
+   "source": "Houliston Genealogy Online, Canadian census, Manitoba birth, marriage and death index",
    "line": "holliston",
    "born": 1878,
    "photo": {
@@ -296,26 +311,26 @@
   },
   "katie": {
    "name": "Catherine “Katie” Mussell",
-   "sub": "About 1840–1937",
+   "sub": "1839–1937",
    "relation": "3× great-grandmother",
    "group": "3× great-grandparents",
    "facts": [
-    "Born in Merrickville, Ontario. Sources disagree on the year: 1839 or 1842.",
-    "Died July 6, 1937 in Altamont, in her nineties.",
+    "Born December 8, 1839 in Merrickville, Ontario, going by her death record. The 1851 census has her as nine, which points to 1842.",
+    "Died July 1, 1937 in the Altamont area, aged 97. Another source says July 6.",
     "Altamont was founded as Musselboro.",
     "Her daughter Jemima lived to 102.",
     "In the census with George in 1881 and 1901, and listed as a widow in 1906.",
-    "In 1851 she was nine, at home in Wolford with William and Jemima."
+    "In 1851 she was at home in Wolford with William and Jemima."
    ],
-   "source": "Houliston Genealogy Online and Pembina Manitou Archive, Canadian census",
+   "source": "Houliston Genealogy Online and Pembina Manitou Archive, Canadian census, Manitoba birth, marriage and death index",
    "line": "holliston",
-   "born": 1842,
+   "born": 1839,
    "died": 1937,
    "photo": {
     "place": "altamont",
     "caption": "Altamont, first called Musselboro"
    },
-   "cool": "Altamont was founded as Musselboro, and Katie was a Mussell. Her daughter Jemima lived to 102.",
+   "cool": "Altamont was founded as Musselboro, and Katie was a Mussell. She lived to 97, and her daughter Jemima to 102.",
    "deceased": true,
    "parents": [
     "wmus",
@@ -452,7 +467,7 @@
    "group": "Great-grandparents",
    "facts": [
     "Born January 17, 1884 in Thornton Heath, Surrey, England.",
-    "Married Annie Belle McLeod in Winnipeg on December 16, 1912.",
+    "Married Annie Belle McLeod in Winnipeg on December 16, 1912. The Manitoba index says December 17.",
     "Their children were born at Davis Point, a small place on Lake Manitoba.",
     "Died December 10, 1955 in Winnipeg. Buried at Chapel Lawn.",
     "His brothers and sisters are listed as Edith, Charles, William, Harry Ernest, Frederick, Herbert, Arthur, Reginald, Florence and Mabel.",
@@ -462,7 +477,7 @@
     "In 1926 the family was counted in the district around Manigotagan, east of Lake Winnipeg.",
     "Was granted a quarter section of land in 1921: the southeast quarter of section 4, township 32, range 10, west of the first meridian."
    ],
-   "source": "Tyson and Clan MacLeod genealogy database and Ryley Allison’s Ancestry research, Canadian census, Library and Archives Canada land grants",
+   "source": "Tyson and Clan MacLeod genealogy database and Ryley Allison’s Ancestry research, Canadian census, Library and Archives Canada land grants, Manitoba birth, marriage and death index",
    "line": "reeve",
    "parents": [
     "rwreeve",
@@ -503,10 +518,10 @@
     "Married Walter Percy Reeve in Winnipeg on December 16, 1912.",
     "Died July 21, 1958 in the United States. Buried at Chapel Lawn, Winnipeg.",
     "The source of the family’s McLeod name. The database spells her first name Anne.",
-    "She married on her mother’s 47th birthday.",
+    "By the Clan MacLeod database, she married on her mother’s 47th birthday. The Manitoba index says December 17, a day later.",
     "In 1911, the year before her wedding, she was living with her parents at 747 Ross Avenue, Winnipeg."
    ],
-   "source": "Tyson and Clan MacLeod genealogy database, Canadian census",
+   "source": "Tyson and Clan MacLeod genealogy database, Canadian census, Manitoba birth, marriage and death index",
    "line": "reeve",
    "parents": [
     "alexm",
@@ -536,12 +551,12 @@
    "relation": "Great-uncle",
    "group": "Great-aunts and great-uncles",
    "facts": [
-    "Born in 1918 at Davis Point, Manitoba.",
+    "Born March 24, 1918 at Davis Point, Manitoba.",
     "Married Mary Elizabeth McCausland in Quebec City on March 13, 1942, in the middle of the Second World War.",
     "Had three children.",
     "Named after his grandparents’ families: Alexander McLeod and Sarah Jardine."
    ],
-   "source": "Clan MacLeod genealogy database",
+   "source": "Clan MacLeod genealogy database, Manitoba birth, marriage and death index",
    "line": "reeve",
    "parents": [
     "walter",
@@ -565,11 +580,11 @@
    "relation": "Great-aunt",
    "group": "Great-aunts and great-uncles",
    "facts": [
-    "Born in 1922 at Davis Point, Manitoba.",
+    "Born March 10, 1922 at Davis Point, Manitoba.",
     "Married Walter Edwin Fisher in Winnipeg on February 5, 1944.",
     "Her middle names match her grandmother Celia and her mother Annie Belle."
    ],
-   "source": "Clan MacLeod genealogy database",
+   "source": "Clan MacLeod genealogy database, Manitoba birth, marriage and death index",
    "line": "reeve",
    "parents": [
     "walter",
@@ -665,9 +680,10 @@
    "facts": [
     "Born December 15, 1850 in Terra Cotta, Ontario.",
     "Died February 22, 1926 in Winnipeg.",
-    "The database gives his wedding as December 16, 1912. That is his daughter Annie’s wedding date, so it is almost certainly a copying mistake."
+    "Married Sarah Euphemia Jardine in Winnipeg on September 29, 1886. The Clan MacLeod database has the wrong date for this.",
+    "He and Sarah had at least five children at Woodlands: Annie in 1890, Florence in 1892, James in 1893, Harry in 1900 and Grace in 1902."
    ],
-   "source": "Clan MacLeod genealogy database",
+   "source": "Clan MacLeod genealogy database, Manitoba birth, marriage and death index",
    "line": "reeve",
    "parents": [
     "james",
@@ -683,21 +699,27 @@
    "link": {
     "title": "Clan MacLeod database record",
     "url": "https://mgd.clanmacleod.org/CMSC/D0039/I251.html"
+   },
+   "wedding": {
+    "to": "sarah",
+    "date": "September 29, 1886",
+    "place": "Winnipeg, Manitoba"
    }
   },
   "sarah": {
-   "name": "Sarah Jardine",
+   "name": "Sarah Euphemia Jardine",
    "sub": "1865–1954",
    "relation": "Great-great-grandmother",
    "group": "Great-great-grandparents",
    "facts": [
     "Born December 16, 1865 in Collingwood, Ontario.",
+    "Married Alexander McLeod in Winnipeg on September 29, 1886, when she was 20.",
     "Died September 30, 1954 in Winnipeg, aged 88.",
     "She lived to see her grandson Robert married, twelve days before she died.",
-    "Her daughter Annie married on December 16, 1912, which was Sarah’s 47th birthday.",
+    "Her daughter Annie married on December 16, 1912, which was Sarah’s 47th birthday. The government index says it was the day after.",
     "In 1901 she was in Woodlands, and by 1911 at 747 Ross Avenue in Winnipeg."
    ],
-   "source": "Clan MacLeod genealogy database, Canadian census",
+   "source": "Clan MacLeod genealogy database, Canadian census, Manitoba birth, marriage and death index",
    "line": "reeve",
    "parents": [
     "johnj",
@@ -714,6 +736,11 @@
    "link": {
     "title": "Clan MacLeod database record",
     "url": "https://mgd.clanmacleod.org/CMSC/D0040/I252.html"
+   },
+   "wedding": {
+    "to": "alexm",
+    "date": "September 29, 1886",
+    "place": "Winnipeg, Manitoba"
    }
   },
   "wreeve": {
@@ -1703,37 +1730,49 @@
   },
   "jack": {
    "name": "John Peter “Jack” Milne",
-   "sub": "1885 or 1891–1964",
+   "sub": "1885–1964",
    "relation": "Great-grandfather",
    "group": "Great-grandparents",
-   "source": "Louise, December 2026, and an Ancestry public family tree, Canadian census",
+   "source": "Louise, December 2026, and an Ancestry public family tree, Canadian census, Alberta death and marriage indexes",
    "facts": [
     "Known as Jack. Louise remembers her grandparents as Jack Milne and Irene Walker.",
     "An Ancestry family tree lists John Peter Milne, 1885 to 1964, married to Helen Anna Irene Walker.",
     "Father of five sons: Jim, Bernie, Robert, Ray and Pat.",
-    "Born in Ontario, as were both his parents. Their names haven’t been found.",
+    "Born April 17, 1885 in Ontario, the youngest child we know of in a big farm family just outside London.",
     "In 1931 he was a brakeman on CN steam trains and owned a five-room house in Inglewood, Edmonton.",
-    "That census gives his age as 40, which would make him about five years younger than the Ancestry tree says."
+    "That census gives his age as 40. He was really about 45. It also says his parents were born in Ontario, but they were both Scottish.",
+    "Died April 4, 1964 in Edmonton, aged 78. The Alberta death index gives his mother’s maiden name as Anderson.",
+    "Married Irene Walker in Edmonton in 1927. The certificate is No. 763.",
+    "In 1901 he was 15 and at home on the farm. In 1891 he was six, and the census taker wrote him down as John Robert."
    ],
    "line": "milne",
    "born": 1885,
    "died": 1964,
    "photo": {
     "place": "edmonton",
-    "caption": "Edmonton, where Jack’s family lived"
+    "caption": "Edmonton, where Jack and Irene married"
    },
    "deceased": true,
-   "cool": "He was a brakeman on CN steam trains in 1931. Three generations later, Tyson worked the rails too."
+   "cool": "He was a brakeman on CN steam trains in 1931. Three generations later, Tyson worked the rails too.",
+   "parents": [
+    "jmilne",
+    "elizaa"
+   ],
+   "wedding": {
+    "to": "irene",
+    "date": "1927",
+    "place": "Edmonton, Alberta"
+   }
   },
   "irene": {
    "name": "Helen Anna Irene Walker",
    "sub": "1904–1978",
    "relation": "Great-grandmother",
    "group": "Great-grandparents",
-   "source": "Louise, December 2026, and an Ancestry public family tree, Canadian census, Edmonton Journal, August 1978",
+   "source": "Louise, December 2026, and an Ancestry public family tree, Canadian census, Edmonton Journal, August 1978, Alberta marriage index",
    "facts": [
     "Known as Irene, and in some records as Helen.",
-    "Married Jack Milne, who was 19 years older by the years listed.",
+    "Married Jack Milne in Edmonton in 1927. The certificate is No. 763. He was 19 years older by the years listed.",
     "Mother of five sons: Jim, Bernie, Robert, Ray and Pat.",
     "Born in Ontario, as were both her parents. The census calls the family Irish and Catholic. Their names haven’t been found.",
     "In 1931 she was 26, at home in Edmonton with two baby boys, James and John.",
@@ -1746,7 +1785,12 @@
     "place": "edmonton",
     "caption": "Edmonton, where Irene’s family lived"
    },
-   "deceased": true
+   "deceased": true,
+   "wedding": {
+    "to": "jack",
+    "date": "1927",
+    "place": "Edmonton, Alberta"
+   }
   },
   "marc": {
    "name": "Marc Marie Savidan",
@@ -2359,25 +2403,26 @@
   },
   "gshaw": {
    "name": "George Shaw",
-   "sub": "Born about 1879",
+   "sub": "1879–1937",
    "relation": "Great-great-grandfather",
    "group": "Great-great-grandparents",
    "facts": [
-    "Born about 1879 in Ontario. Both his parents were born in Ireland.",
+    "Born September 17, 1879 in Ontario. Both his parents were born in Ireland.",
     "Father of Piney, who is listed with him in 1926 and 1931.",
     "A carpenter in the Altamont area in 1931.",
-    "The family was in Manitoba by about 1913, when their son Lorne was born.",
+    "The family was in Manitoba by March 1912, when their son Lorne was born.",
     "In 1911 he was on Walker Avenue in Fernie, British Columbia, with Louise, their daughters Gladys and Piney, and his single brother James, 39.",
-    "Census ages put his birth between 1879 and 1880. The 1911 census says September 1880."
+    "Died April 21, 1937 in Altamont, aged 57."
    ],
-   "source": "Ryley Allison’s Ancestry research, Canadian census",
+   "source": "Ryley Allison’s Ancestry research, Canadian census, Manitoba birth, marriage and death index",
    "line": "holliston",
    "deceased": true,
    "born": 1879,
    "photo": {
     "place": "altamont",
     "caption": "Altamont, where the Shaws lived"
-   }
+   },
+   "died": 1937
   },
   "wmus": {
    "name": "William Mussell",
@@ -2507,7 +2552,7 @@
    }
   },
   "lshaw": {
-   "name": "Louise Shaw",
+   "name": "Louisa “Louise” Elliott",
    "sub": "Born about 1882",
    "relation": "Great-great-grandmother",
    "group": "Great-great-grandparents",
@@ -2515,9 +2560,10 @@
     "Born in Ontario between about 1882 and 1884. The 1911 census says July 1884. Her father was born in Ireland and her mother in Ontario.",
     "George Shaw’s wife in 1911, 1926 and 1931. In 1911 Piney was ten months old and living with them, so Louise was very likely her birth mother.",
     "The 1931 census spells her name Louisa.",
-    "Her birth name isn’t recorded. Ryley’s research links George with a Margaret Elliott, who could be the same woman or an earlier wife."
+    "Her maiden name was Elliott. It’s on her son Lorne’s birth record from 1912, which calls her Louisa Elliott.",
+    "Ryley’s research has a Margaret Elliott with George. That is probably Louisa, who may have been Margaret Louisa. It would explain why Piney’s first name was Margaret."
    ],
-   "source": "Canadian census, 1911, 1926 and 1931",
+   "source": "Canadian census, 1911, 1926 and 1931, Manitoba birth, marriage and death index",
    "line": "holliston",
    "born": 1882,
    "deceased": true,
@@ -2649,18 +2695,18 @@
    }
   },
   "lorne": {
-   "name": "Lorne Shaw",
-   "sub": "Born about 1913",
+   "name": "John Lorne Shaw",
+   "sub": "Born 1912",
    "relation": "Great-great-uncle",
    "group": "Great-great-aunts and great-great-uncles",
    "facts": [
     "Piney’s younger brother.",
-    "Born about 1913 in Manitoba.",
+    "Born March 7, 1912 in the Altamont area, Manitoba. Known as Lorne.",
     "Thirteen in 1926, living with his parents and Piney next door to the Hollistons."
    ],
-   "source": "Canadian census, 1926",
+   "source": "Canadian census, 1926, Manitoba birth, marriage and death index",
    "line": "holliston",
-   "born": 1913,
+   "born": 1912,
    "deceased": true,
    "parents": [
     "gshaw",
@@ -4693,6 +4739,257 @@
    "line": "reeve",
    "deceased": true,
    "likely": true
+  },
+  "jmilne": {
+   "name": "James Milne",
+   "sub": "1837–after 1901",
+   "relation": "Great-great-grandfather",
+   "group": "Great-great-grandparents",
+   "line": "milne",
+   "deceased": true,
+   "born": 1837,
+   "parents": [
+    "jmilnesr"
+   ],
+   "facts": [
+    "Born in April 1837 in Scotland.",
+    "Came to Canada as a boy. The 1901 census says 1846.",
+    "Farmed in Westminster Township, just south of London, Ontario, for at least 30 years.",
+    "In 1851 he was 14 and listed as James Jr., with an older James Milne three lines above him.",
+    "Father of at least 11 children with Eliza Anderson. Jack was the youngest we know of.",
+    "A Catholic Scot. Every census from 1871 to 1901 that records religion says so.",
+    "Robert Milne, eight years younger and also born in Scotland, farmed two households away in 1901. He was very likely a brother or cousin."
+   ],
+   "source": "Canadian census, 1851 to 1901",
+   "cool": "He left Scotland as a small boy and raised at least 11 children on a farm outside London, Ontario."
+  },
+  "elizaa": {
+   "name": "Eliza Anderson",
+   "sub": "1840–after 1901",
+   "relation": "Great-great-grandmother",
+   "group": "Great-great-grandparents",
+   "line": "milne",
+   "deceased": true,
+   "born": 1840,
+   "facts": [
+    "Born in June 1840 in Scotland.",
+    "Came to Canada in 1862, at about 22.",
+    "Mother of at least 11 children, born between about 1865 and 1885. She was 44 when Jack was born.",
+    "Her maiden name comes from two places: Jack’s death record, and an Ancestry family tree for his brother Robert William.",
+    "Her parents haven’t been found yet."
+   ],
+   "source": "Canadian census, 1851 to 1901, Alberta death index and an Ancestry public family tree",
+   "cool": "She crossed the Atlantic in 1862 and went on to have at least 11 children. Jack arrived when she was 44."
+  },
+  "jmilnesr": {
+   "name": "James Milne, the elder",
+   "sub": "Born about 1793",
+   "relation": "Likely 3× great-grandfather",
+   "group": "3× great-grandparents",
+   "line": "milne",
+   "deceased": true,
+   "likely": true,
+   "born": 1793,
+   "facts": [
+    "Born about 1793 in Scotland.",
+    "In 1851 he was 58, living in Westminster Township, Ontario.",
+    "Why we think he was James’s father: they are on the same census page, three lines apart, and the 14-year-old is marked James Jr. That census doesn’t spell out how people were related.",
+    "Another Scottish Milne, John, born about 1798, lived ten pages away. He may have been a brother.",
+    "His wife’s name isn’t known."
+   ],
+   "source": "Canadian census, 1851"
+  },
+  "mkElspeth": {
+   "name": "Elspeth Milne",
+   "sub": "Born about 1865",
+   "relation": "Great-great-aunt",
+   "group": "Great-great-aunts and great-great-uncles",
+   "line": "milne",
+   "deceased": true,
+   "born": 1865,
+   "parents": [
+    "jmilne",
+    "elizaa"
+   ],
+   "facts": [
+    "Jack’s older sister.",
+    "Listed as Elsbeth, 16, in 1881.",
+    "Born in Ontario, on or near the family farm outside London."
+   ],
+   "source": "Canadian census, 1881 and 1891"
+  },
+  "mkJames": {
+   "name": "James Milne",
+   "sub": "Born about 1867",
+   "relation": "Great-great-uncle",
+   "group": "Great-great-aunts and great-great-uncles",
+   "line": "milne",
+   "deceased": true,
+   "born": 1867,
+   "parents": [
+    "jmilne",
+    "elizaa"
+   ],
+   "facts": [
+    "Jack’s older brother.",
+    "Listed as 14 in 1881 and 24 in 1891.",
+    "Born in Ontario, on or near the family farm outside London."
+   ],
+   "source": "Canadian census, 1881 and 1891"
+  },
+  "mkAnnie": {
+   "name": "Annie Milne",
+   "sub": "Born about 1868",
+   "relation": "Great-great-aunt",
+   "group": "Great-great-aunts and great-great-uncles",
+   "line": "milne",
+   "deceased": true,
+   "born": 1868,
+   "parents": [
+    "jmilne",
+    "elizaa"
+   ],
+   "facts": [
+    "Jack’s older sister.",
+    "Listed as 13 in 1881 and 22 in 1891.",
+    "Born in Ontario, on or near the family farm outside London."
+   ],
+   "source": "Canadian census, 1881 and 1891"
+  },
+  "mkEliza": {
+   "name": "Eliza Milne",
+   "sub": "Born about 1870",
+   "relation": "Great-great-aunt",
+   "group": "Great-great-aunts and great-great-uncles",
+   "line": "milne",
+   "deceased": true,
+   "born": 1870,
+   "parents": [
+    "jmilne",
+    "elizaa"
+   ],
+   "facts": [
+    "Jack’s older sister.",
+    "Listed as 11 in 1881 and 21 in 1891.",
+    "Born in Ontario, on or near the family farm outside London."
+   ],
+   "source": "Canadian census, 1881 and 1891"
+  },
+  "mkMaggie": {
+   "name": "Maggie Milne",
+   "sub": "Born about 1872",
+   "relation": "Great-great-aunt",
+   "group": "Great-great-aunts and great-great-uncles",
+   "line": "milne",
+   "deceased": true,
+   "born": 1872,
+   "parents": [
+    "jmilne",
+    "elizaa"
+   ],
+   "facts": [
+    "Jack’s older sister.",
+    "Listed as nine in 1881 and 19 in 1891.",
+    "Born in Ontario, on or near the family farm outside London."
+   ],
+   "source": "Canadian census, 1881 and 1891"
+  },
+  "mkMary": {
+   "name": "Mary Milne",
+   "sub": "Born about 1874",
+   "relation": "Great-great-aunt",
+   "group": "Great-great-aunts and great-great-uncles",
+   "line": "milne",
+   "deceased": true,
+   "born": 1874,
+   "parents": [
+    "jmilne",
+    "elizaa"
+   ],
+   "facts": [
+    "Jack’s older sister.",
+    "Listed as seven in 1881. The 1891 index calls her May, 17.",
+    "Born in Ontario, on or near the family farm outside London."
+   ],
+   "source": "Canadian census, 1881 and 1891"
+  },
+  "mkEllen": {
+   "name": "Ellen Milne",
+   "sub": "Born about 1876",
+   "relation": "Great-great-aunt",
+   "group": "Great-great-aunts and great-great-uncles",
+   "line": "milne",
+   "deceased": true,
+   "born": 1876,
+   "parents": [
+    "jmilne",
+    "elizaa"
+   ],
+   "facts": [
+    "Jack’s older sister.",
+    "Listed as 15 in 1891.",
+    "Born in Ontario, on or near the family farm outside London."
+   ],
+   "source": "Canadian census, 1881 and 1891"
+  },
+  "mkMaryJane": {
+   "name": "Mary Jane Milne",
+   "sub": "Born about 1878",
+   "relation": "Great-great-aunt",
+   "group": "Great-great-aunts and great-great-uncles",
+   "line": "milne",
+   "deceased": true,
+   "born": 1878,
+   "parents": [
+    "jmilne",
+    "elizaa"
+   ],
+   "facts": [
+    "Jack’s older sister.",
+    "Listed as three in 1881 and 13 in 1891.",
+    "Born in Ontario, on or near the family farm outside London."
+   ],
+   "source": "Canadian census, 1881 and 1891"
+  },
+  "mkElizabeth": {
+   "name": "Elizabeth Milne",
+   "sub": "Born about 1880",
+   "relation": "Great-great-aunt",
+   "group": "Great-great-aunts and great-great-uncles",
+   "line": "milne",
+   "deceased": true,
+   "born": 1880,
+   "parents": [
+    "jmilne",
+    "elizaa"
+   ],
+   "facts": [
+    "Jack’s older sister.",
+    "Listed as one in 1881 and 11 in 1891.",
+    "Born in Ontario, on or near the family farm outside London."
+   ],
+   "source": "Canadian census, 1881 and 1891"
+  },
+  "mkRobertWilliam": {
+   "name": "Robert William Milne",
+   "sub": "1882–1961",
+   "relation": "Great-great-uncle",
+   "group": "Great-great-aunts and great-great-uncles",
+   "line": "milne",
+   "deceased": true,
+   "born": 1882,
+   "parents": [
+    "jmilne",
+    "elizaa"
+   ],
+   "facts": [
+    "Jack’s older brother, closest to him in age.",
+    "Born April 29, 1882 in Westminster Township, Ontario.",
+    "Died December 26, 1961 in Westminster Township, where he was born.",
+    "An Ancestry family tree gives his parents as James Milne and Eliza Anderson. That helped prove who Jack’s mother was."
+   ],
+   "source": "Canadian census, 1891 and 1901, and an Ancestry public family tree",
+   "died": 1961
   }
  },
  "lines": {
@@ -4736,9 +5033,10 @@
   "milne": {
    "name": "Milne",
    "color": "#ffd66b",
-   "about": "Mom’s father. Jack Milne and Irene Walker’s family in Edmonton, then a life in northern mining towns.",
+   "about": "Mom’s father. Catholic Scots who farmed outside London, Ontario, then Jack Milne and Irene Walker’s family in Edmonton, then a life in northern mining towns.",
    "path": [
     [
+     "westminster",
      "edmonton",
      "gunnar",
      "lynnlake",
@@ -5391,6 +5689,22 @@
    ],
    "from": 1705,
    "to": 1830
+  },
+  "westminster": {
+   "name": "Westminster Township, Ontario",
+   "at": [
+    -81.2,
+    42.92
+   ],
+   "note": "Farm country on the south side of London, Ontario. The Milnes came here from Scotland, and Jack grew up here with ten brothers and sisters.",
+   "people": [
+    "jmilne",
+    "elizaa",
+    "jack",
+    "jmilnesr"
+   ],
+   "from": 1851,
+   "to": 1901
   }
  },
  "events": [
@@ -5756,6 +6070,17 @@
    "cool": false
   },
   {
+   "year": 1851,
+   "text": "The Milnes, just over from Scotland, are farming outside London, Ontario. James is 14",
+   "line": "milne",
+   "people": [
+    "jmilne",
+    "jmilnesr"
+   ],
+   "place": "westminster",
+   "cool": false
+  },
+  {
    "year": 1856,
    "text": "John Jardine marries Mary Gillespie. Both were born on Islay",
    "line": "reeve",
@@ -5764,6 +6089,16 @@
     "maryg"
    ],
    "place": "collingwood",
+   "cool": true
+  },
+  {
+   "year": 1862,
+   "text": "Eliza Anderson sails from Scotland at about 22. She will have at least 11 children, and Jack is one of them",
+   "line": "milne",
+   "people": [
+    "elizaa"
+   ],
+   "place": "westminster",
    "cool": true
   },
   {
@@ -5854,12 +6189,23 @@
   },
   {
    "year": 1885,
-   "text": "Jack Milne is born",
+   "text": "Jack Milne is born on April 17 on a farm outside London, Ontario",
    "line": "milne",
    "people": [
     "jack"
    ],
-   "place": null,
+   "place": "westminster",
+   "cool": false
+  },
+  {
+   "year": 1886,
+   "text": "Alexander McLeod marries Sarah Jardine in Winnipeg",
+   "line": "reeve",
+   "people": [
+    "alexm",
+    "sarah"
+   ],
+   "place": "winnipeg",
    "cool": false
   },
   {
@@ -6003,6 +6349,17 @@
    "cool": true
   },
   {
+   "year": 1927,
+   "text": "Jack Milne and Irene Walker marry in Edmonton",
+   "line": "milne",
+   "people": [
+    "jack",
+    "irene"
+   ],
+   "place": "edmonton",
+   "cool": false
+  },
+  {
    "year": 1928,
    "text": "Jim Milne, the eldest of five brothers, is born in Edmonton",
    "line": "milne",
@@ -6036,6 +6393,17 @@
     "jack"
    ],
    "place": "bellevue",
+   "cool": true
+  },
+  {
+   "year": 1931,
+   "text": "Robert Holliston marries Piney Shaw, the girl next door, on July 19",
+   "line": "holliston",
+   "people": [
+    "rhol",
+    "alpina"
+   ],
+   "place": "altamont",
    "cool": true
   },
   {
@@ -6103,12 +6471,12 @@
   },
   {
    "year": 1964,
-   "text": "Jack Milne dies",
+   "text": "Jack Milne dies in Edmonton on April 4",
    "line": "milne",
    "people": [
     "jack"
    ],
-   "place": null,
+   "place": "edmonton",
    "cool": false
   },
   {
@@ -7354,6 +7722,114 @@
     "johng"
    ],
    "note": "At Kilnave on Islay, aged 81."
+  },
+  {
+   "title": "Jack Milne’s family farm, 1901",
+   "kind": "Census",
+   "year": 1901,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=36388563&ST=SCTB",
+   "people": [
+    "jack",
+    "jmilne",
+    "elizaa"
+   ],
+   "note": "Jack at 15, born in April 1885. This is the record that found his parents."
+  },
+  {
+   "title": "James Milne, farmer, 1901",
+   "kind": "Census",
+   "year": 1901,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=36388326",
+   "people": [
+    "jmilne"
+   ],
+   "note": "Born in Scotland in April 1837. Came to Canada in 1846."
+  },
+  {
+   "title": "Eliza Milne, 1901",
+   "kind": "Census",
+   "year": 1901,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=36388174",
+   "people": [
+    "elizaa"
+   ],
+   "note": "Born in Scotland in June 1840. Came to Canada in 1862."
+  },
+  {
+   "title": "James Milne Jr., 1851",
+   "kind": "Census",
+   "year": 1851,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=23436302",
+   "people": [
+    "jmilne",
+    "jmilnesr"
+   ],
+   "note": "Fourteen years old, three lines below the older James Milne."
+  },
+  {
+   "title": "James Milne the elder, 1851",
+   "kind": "Census",
+   "year": 1851,
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=23436301",
+   "people": [
+    "jmilnesr"
+   ],
+   "note": "Aged 58, born in Scotland."
+  },
+  {
+   "title": "Jack Milne in the Alberta death index",
+   "kind": "Government record",
+   "year": 1964,
+   "url": "https://www.provincialarchives.alberta.ca/sites/default/files/2018-11/deaths-m-1964-1965%28optimized%29.pdf",
+   "people": [
+    "jack",
+    "elizaa"
+   ],
+   "note": "Page 21. Gives his birthday, his death date and his mother’s maiden name."
+  },
+  {
+   "title": "Jack and Irene’s marriage",
+   "kind": "Wedding",
+   "year": 1927,
+   "url": "https://www.provincialarchives.alberta.ca/sites/default/files/2026-01/Grooms_mi_1919-1950%28op%29.pdf",
+   "people": [
+    "jack",
+    "irene"
+   ],
+   "note": "Page 10: Milne, John P., Edmonton, 1927, No. 763. The certificate can be ordered from the Provincial Archives of Alberta, and should name both sets of parents."
+  },
+  {
+   "title": "Robert and Piney’s marriage",
+   "kind": "Wedding",
+   "year": 1931,
+   "url": "https://vitalstats.gov.mb.ca/Query.php",
+   "people": [
+    "rhol",
+    "alpina"
+   ],
+   "note": "July 19, 1931. Search the Manitoba index for registration 1931-031447."
+  },
+  {
+   "title": "Lorne Shaw’s birth",
+   "kind": "Government record",
+   "year": 1912,
+   "url": "https://vitalstats.gov.mb.ca/Query.php",
+   "people": [
+    "lorne",
+    "lshaw"
+   ],
+   "note": "Names his mother as Louisa Elliott. Registration 1912-014344."
+  },
+  {
+   "title": "Alexander McLeod and Sarah Jardine’s marriage",
+   "kind": "Wedding",
+   "year": 1886,
+   "url": "https://vitalstats.gov.mb.ca/Query.php",
+   "people": [
+    "alexm",
+    "sarah"
+   ],
+   "note": "September 29, 1886 in Winnipeg. Registration 1887-001060."
   }
  ],
  "questions": [
@@ -7362,16 +7838,16 @@
    "We have April 1933. The day would finish it."
   ],
   [
-   "Who were Jack Milne’s parents, and Irene Walker’s?",
-   "The 1931 census says all four were born in Ontario. Did Irene grow up in Chalk River?"
+   "Who were Irene Walker’s parents?",
+   "She was born in Ontario in 1904. Did she grow up in Chalk River? Her 1927 marriage certificate should name them."
   ],
   [
    "Who were Irene Milne’s brothers and sisters?",
    "Her 1978 death notice in the Edmonton Journal may name them, which would lead to her parents."
   ],
   [
-   "What was Louise Shaw’s birth name?",
-   "She was Piney’s mother, born in Ontario about 1882 to 1884. Could she be the Margaret Elliott in Ryley’s tree?"
+   "Which part of Scotland were the Milnes from?",
+   "They were Catholic and came to London, Ontario, around 1846. Did Grandpa Bob ever mention a town or a county?"
   ],
   [
    "What happened to Gladys Shaw?",
@@ -7386,10 +7862,6 @@
    "We now have Jean-Baptiste’s parents, Jean-Baptiste and Aurélie, but not the village or her birth name."
   ],
   [
-   "Was Robert Edward Holliston born in May 1908?",
-   "And did he die in Treherne in 1993? A yes confirms the whole Holliston line."
-  ],
-  [
    "Who are the cousins, partners and kids?",
    "Especially for Michael, Andy, Jack and Robert Reeve."
   ],
@@ -7399,6 +7871,30 @@
   ]
  ],
  "trails": [
+  {
+   "year": "1793",
+   "title": "The Milnes, back to Scotland",
+   "line": "milne",
+   "people": [
+    "jmilnesr",
+    "jmilne",
+    "elizaa",
+    "jack"
+   ],
+   "status": "Two generations further back. The Scottish parish is still missing.",
+   "text": "Jack’s death record gave his birthday and his mother’s maiden name, Anderson. The 1901 census then had a John P. Milne, born in April 1885, on a farm outside London, Ontario, with his Scottish parents James and Eliza. The older James in the 1851 census is very likely James’s father. The family was Catholic, which narrows things down, because Catholics were a small group in Scotland in the 1830s.",
+   "next": "A baptism for James Milne in April 1837 in the Catholic registers at ScotlandsPeople, which charges a small fee.",
+   "links": [
+    [
+     "Jack at 15 in the 1901 census",
+     "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=36388563&ST=SCTB"
+    ],
+    [
+     "James at 14 in the 1851 census",
+     "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=23436302"
+    ]
+   ]
+  },
   {
    "year": "1757?",
    "title": "The first Reeve",
@@ -7489,7 +7985,7 @@
     "irene"
    ],
    "status": "None found so far, in the census or in scrip.",
-   "text": "All eight great-grandparents have a recorded origin: English, Scottish, Irish or French. We also searched the national archives for scrip, the land and money certificates issued to Métis families. Nothing turned up for the Savidans, Hollistons, Milnes, Walkers, Shaws, Alexander McLeod or Sarah Jardine. Several Duvals do appear, but they were Red River families, and ours came from France about 1908. The parents of Jack Milne and Irene Walker are still unnamed, so this isn’t the last word.",
+   "text": "All eight great-grandparents have a recorded origin: English, Scottish, Irish or French. We also searched the national archives for scrip, the land and money certificates issued to Métis families. Nothing turned up for the Savidans, Hollistons, Milnes, Walkers, Shaws, Alexander McLeod or Sarah Jardine. Several Duvals do appear, but they were Red River families, and ours came from France about 1908. Jack Milne’s parents turned out to be Scottish. Irene Walker’s are still unnamed, so this isn’t the last word.",
    "next": "A DNA test in the family could back this up or surprise us.",
    "links": [
     [
@@ -7507,7 +8003,7 @@
    ],
    "status": "A good candidate, not proven.",
    "text": "In 1921 an Irene Walker, 17 and of Irish origin, was living in Chalk River, a railway village in Ontario, with Isaac, Margaret and a sister, Loretta. The age and origin fit our Irene, who later married a railway man. What doesn’t fit is that Isaac and Margaret were born in Quebec, and our Irene’s census says her parents were born in Ontario.",
-   "next": "Irene’s full 1978 death notice, her marriage record, or a family memory of a sister Loretta.",
+   "next": "Her 1927 Edmonton marriage certificate, No. 763, which should name her parents. It can be ordered from the Provincial Archives of Alberta.",
    "links": [
     [
      "See the 1921 record",
@@ -7522,8 +8018,8 @@
    "people": [
     "gshaw"
    ],
-   "status": "A possible match, with real doubts.",
-   "text": "Our George Shaw had a brother James, born in March 1872. In 1881 a Benjamin and Matilda Shaw in Keppel Township had a James, 9, and a George, 3, and the family was Irish and Presbyterian. But that Matilda was born in Ontario, and our George said both his parents were born in Ireland. His age is also a year or two off, and there is a George Shaw of about the right age in Moose Jaw, where this Matilda later lived.",
+   "status": "Looking less likely.",
+   "text": "Our George Shaw had a brother James, born in March 1872. In 1881 a Benjamin and Matilda Shaw in Keppel Township had a James, 9, and a George, 3, and the family was Irish and Presbyterian. But that Matilda was born in Ontario, and our George said both his parents were born in Ireland. Our George was born in September 1879, so he would have been one that spring, not three. There is also a George Shaw of about the right age in Moose Jaw, where this Matilda later lived.",
    "next": "George Shaw’s 1937 obituary, which may name his parents.",
    "links": [
     [
@@ -7745,6 +8241,17 @@
     "walter",
     "annie",
     "rreeve"
+   ]
+  },
+  {
+   "when": "By 1927",
+   "line": "milne",
+   "from": "westminster",
+   "to": "edmonton",
+   "text": "Jack Milne has left the family farm in Ontario. He marries Irene Walker in Edmonton and works on the railway.",
+   "people": [
+    "jack",
+    "irene"
    ]
   },
   {
