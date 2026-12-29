@@ -4,7 +4,7 @@
 <title>Reeve and Milne family tree</title>
 <meta name="claude:search" content="An explorable family tree app for the Reeve, Holliston, Milne and Duval families. Pan and zoom a colour-coded ancestor tree, open any person for their story, wedding, records and photos, browse a timeline and a map of places, and search everyone. Deep green full-screen design. Also called an ancestry chart, pedigree chart or genealogy site.">
 <meta name="robots" content="noindex"><meta name="theme-color" content="#091e1a">
-<meta property="og:title" content="Our family tree"><meta property="og:description" content="Thirteen generations of the Reeve, Holliston, Milne and Duval families. Tap anyone for their story."><meta property="og:image" content="https://tjreeve-ship-it.github.io/family-tree/icons/preview.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Our family tree"><meta property="og:description" content="Sixteen generations of the Reeve, Holliston, Milne and Duval families. Tap anyone for their story."><meta property="og:image" content="https://tjreeve-ship-it.github.io/family-tree/icons/preview.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" href="icons/icon.png"><link rel="icon" href="icons/icon.png"><link rel="manifest" href="manifest.json"><meta name="apple-mobile-web-app-title" content="Family tree">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
 <style>
@@ -217,7 +217,7 @@ const bgs=r=>r.querySelectorAll('[data-bg]').forEach(e=>{const t=(u,f)=>{const m
 // ---- tree ----
 const W=214,H=68,CX=300,GAP=20,pos={};
 const label={marc:'Marc Savidan',frsav:'Françoise Savidan (1795)',tug3:'Tugdual Savidan (1753)',tug2:'Tugdual Savidan (1709)',tug1:'Tugdual the Elder',ewar2:'Edward Wardley (1738)',ewar1:'Edward Wardley (1710)',fr:'Françoise Savidan',roberta:'Roberta Duval Milne',rmilne:'Robert Milne',rreeve:'Robert Reeve',alpina:'Alpina Shaw',lorna:'Lorna Holliston',rhol:'Robert E. Holliston',wmhol:'William E. Holliston',verda:'Verda Hughes',katie:'Katie Mussell',jack:'Jack Milne',irene:'Irene Walker',james:'James McLeod',annie:'Annie McLeod',tyson:'Tyson Reeve',john:'John Duval',jbsr:'Jean-Baptiste Duval Sr.',aurelie:'Aurélie Duval',lshaw:'Louise Shaw',rhugsr:'Robert Hughes Sr.',robreeve:'Robert Reeve (Bungay)',wharl:'William Harling Jr.',wharl1:'William Harling Sr.'};
-const nm=i=>label[i]||short(P[i].name);
+const nm=i=>label[i]||P[i].short||short(P[i].name);
 const G0=['gRochelle','gKarl','tyson','gKirk'].filter(i=>P[i]),wide=innerWidth>=900;
 const near=['tyson','tim','mom'],all=[...anc,...G0];
 const open=new Set(wide?[...near,...near.flatMap(i=>P[i].parents)]:near);

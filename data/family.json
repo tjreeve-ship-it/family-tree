@@ -1746,8 +1746,8 @@
    "relation": "Great-great-grandfather",
    "group": "Great-great-grandparents",
    "facts": [
-    "Born about 1848 in Brittany, France. Died in 1933.",
-    "Married Marie Yvonne Mahé in 1878.",
+    "Born about 1848 in Prat, Brittany, France. Died in 1933.",
+    "Married Marie Yvonne Mahé on July 16, 1878 in Landebaëron, Brittany.",
     "Brought his family to Saskatchewan. A local history says 1895, and he told the census 1897. He was farming near St. Louis by 1901.",
     "His children include Yves Marie (1879), Marie Louise (1883), Jeanne Marie (1885), Françoise (1888), Tugdual (1892) and Joséphine (1895).",
     "How we know it is him: his son Yves Marie’s daughter Germaine was born in Bellevue, and her obituary names the same parents as the tree in France.",
@@ -1765,8 +1765,8 @@
    "died": 1933,
    "wedding": {
     "to": "mymahe",
-    "date": "1878",
-    "place": "Brittany, France"
+    "date": "July 16, 1878",
+    "place": "Landebaëron, Brittany"
    },
    "portrait": "marc-savidan-face.jpg",
    "photos": [
@@ -1783,8 +1783,8 @@
    "relation": "Great-great-grandmother",
    "group": "Great-great-grandparents",
    "facts": [
-    "Born about 1850. Died in 1924.",
-    "Married Marc Savidan in 1878.",
+    "Born about 1850 in Pleumeur-Gautier, Brittany, daughter of Yves Mahé and Marie-Anne Lasbleiz. Died in 1924.",
+    "Married Marc Savidan on July 16, 1878 in Landebaëron, Brittany.",
     "Mother of at least six children.",
     "In 1901 she was living near St. Louis with Marc and four of their children."
    ],
@@ -1795,9 +1795,13 @@
    "died": 1924,
    "wedding": {
     "to": "marc",
-    "date": "1878",
-    "place": "Brittany, France"
-   }
+    "date": "July 16, 1878",
+    "place": "Landebaëron, Brittany"
+   },
+   "parents": [
+    "ymahe",
+    "malasb"
+   ]
   },
   "jmsav": {
    "name": "Jean Marie Savidan",
@@ -1805,8 +1809,8 @@
    "relation": "3× great-grandfather",
    "group": "3× great-grandparents",
    "facts": [
-    "Born about 1817. Died before 1878.",
-    "Married Catherine Le Gall in 1843."
+    "Born about 1817 in Prat, Brittany. Died before 1878.",
+    "Married Catherine Le Gall on February 8, 1843 in Berhet."
    ],
    "source": "a family tree in France (Hamet, Geneanet)",
    "line": "duval",
@@ -1815,7 +1819,12 @@
     "yvsav",
     "frsav"
    ],
-   "born": 1817
+   "born": 1817,
+   "wedding": {
+    "to": "clegall",
+    "date": "February 8, 1843",
+    "place": "Berhet, Brittany"
+   }
   },
   "clegall": {
    "name": "Catherine Le Gall",
@@ -1823,13 +1832,22 @@
    "relation": "3× great-grandmother",
    "group": "3× great-grandparents",
    "facts": [
-    "Born about 1821. Died before 1878.",
-    "Married Jean Marie Savidan in 1843."
+    "Born about 1821 in Bégard, Brittany. Died before 1878.",
+    "Married Jean Marie Savidan on February 8, 1843 in Berhet."
    ],
    "source": "a family tree in France (Hamet, Geneanet)",
    "line": "duval",
    "deceased": true,
-   "born": 1821
+   "born": 1821,
+   "parents": [
+    "b6",
+    "b7"
+   ],
+   "wedding": {
+    "to": "jmsav",
+    "date": "February 8, 1843",
+    "place": "Berhet, Brittany"
+   }
   },
   "yvsav": {
    "name": "Yves Savidan",
@@ -1837,8 +1855,8 @@
    "relation": "4× great-grandfather",
    "group": "4× great-grandparents",
    "facts": [
-    "Born in 1785. Died before 1826.",
-    "Married Françoise Savidan in 1813. She had the same last name before they married."
+    "Born in 1785 in Pleumeur-Gautier, Brittany. Died before 1826.",
+    "Married Françoise Savidan on October 2, 1813 in Prat. She had the same last name before they married."
    ],
    "source": "a family tree in France (Hamet, Geneanet)",
    "line": "duval",
@@ -1847,7 +1865,12 @@
     "tug3",
     "mguillou"
    ],
-   "born": 1785
+   "born": 1785,
+   "wedding": {
+    "to": "frsav",
+    "date": "October 2, 1813",
+    "place": "Prat, Brittany"
+   }
   },
   "frsav": {
    "name": "Françoise Savidan, wife of Yves",
@@ -1855,13 +1878,24 @@
    "relation": "4× great-grandmother",
    "group": "4× great-grandparents",
    "facts": [
-    "Born about 1795. Died before 1843.",
-    "She was a Savidan by birth and by marriage."
+    "Born about 1795 near Bégard, Brittany. Died before 1843.",
+    "She was a Savidan by birth and by marriage.",
+    "Her family of Savidans can be followed back to a couple who ran the mills of Trieux in 1640. No link between the two Savidan families has been found."
    ],
    "source": "a family tree in France (Hamet, Geneanet)",
    "line": "duval",
    "deceased": true,
-   "born": 1795
+   "born": 1795,
+   "parents": [
+    "b10",
+    "b11"
+   ],
+   "cool": "A Savidan who married a Savidan. Through her the tree goes back to the early 1500s.",
+   "wedding": {
+    "to": "yvsav",
+    "date": "October 2, 1813",
+    "place": "Prat, Brittany"
+   }
   },
   "tug3": {
    "name": "Tugdual Savidan, born 1753",
@@ -1869,8 +1903,8 @@
    "relation": "5× great-grandfather",
    "group": "5× great-grandparents",
    "facts": [
-    "Born in 1753. Died in 1818. He lived through the French Revolution.",
-    "Married Marguerite Guillou in 1777."
+    "Born April 5, 1753 in Hengoat, Brittany. Died January 8, 1818 in Troguéry. He lived through the French Revolution.",
+    "Married Marguerite Guillou on February 4, 1777 in Pleumeur-Gautier."
    ],
    "source": "a family tree in France (Hamet, Geneanet)",
    "line": "duval",
@@ -1880,7 +1914,12 @@
     "ariou"
    ],
    "born": 1753,
-   "died": 1818
+   "died": 1818,
+   "wedding": {
+    "to": "mguillou",
+    "date": "February 4, 1777",
+    "place": "Pleumeur-Gautier, Brittany"
+   }
   },
   "mguillou": {
    "name": "Marguerite Guillou",
@@ -1892,7 +1931,16 @@
    ],
    "source": "a family tree in France (Hamet, Geneanet)",
    "line": "duval",
-   "deceased": true
+   "deceased": true,
+   "parents": [
+    "b18",
+    "b19"
+   ],
+   "wedding": {
+    "to": "tug3",
+    "date": "February 4, 1777",
+    "place": "Pleumeur-Gautier, Brittany"
+   }
   },
   "tug2": {
    "name": "Tugdual Savidan, born about 1709",
@@ -1900,8 +1948,8 @@
    "relation": "6× great-grandfather",
    "group": "6× great-grandparents",
    "facts": [
-    "Born about 1709. Died in 1785.",
-    "Married Anne Riou in 1738. She was his second wife."
+    "Born about 1709 in Pleudaniel, Brittany. Died January 15, 1785 in Hengoat.",
+    "Married Anne Riou on July 28, 1738 in Plouguiel. She was his second wife."
    ],
    "source": "a family tree in France (Hamet, Geneanet)",
    "line": "duval",
@@ -1911,7 +1959,12 @@
     "mbobony"
    ],
    "born": 1709,
-   "died": 1785
+   "died": 1785,
+   "wedding": {
+    "to": "ariou",
+    "date": "July 28, 1738",
+    "place": "Plouguiel, Brittany"
+   }
   },
   "ariou": {
    "name": "Anne Riou",
@@ -1919,13 +1972,22 @@
    "relation": "6× great-grandmother",
    "group": "6× great-grandparents",
    "facts": [
-    "Born in 1723. Died before 1789.",
-    "Married Tugdual Savidan in 1738."
+    "Born January 20, 1723 in Plouguiel, Brittany. Died before 1789.",
+    "Married Tugdual Savidan on July 28, 1738 in Plouguiel. By these dates she was 15."
    ],
    "source": "a family tree in France (Hamet, Geneanet)",
    "line": "duval",
    "deceased": true,
-   "born": 1723
+   "born": 1723,
+   "parents": [
+    "b34",
+    "b35"
+   ],
+   "wedding": {
+    "to": "tug2",
+    "date": "July 28, 1738",
+    "place": "Plouguiel, Brittany"
+   }
   },
   "mathieu": {
    "name": "Mathieu Savidan",
@@ -1935,7 +1997,7 @@
    "facts": [
     "Born about 1681 in Hengoat, Brittany.",
     "Died February 4, 1758 in Pleudaniel, a few kilometres away, aged about 77.",
-    "Married Marie Bobony in 1703."
+    "Married Marie Bobony on February 13, 1703 in Hengoat."
    ],
    "source": "a family tree in France (Hamet, Geneanet)",
    "line": "duval",
@@ -1945,7 +2007,12 @@
     "mriou"
    ],
    "born": 1681,
-   "died": 1758
+   "died": 1758,
+   "wedding": {
+    "to": "mbobony",
+    "date": "February 13, 1703",
+    "place": "Hengoat, Brittany"
+   }
   },
   "mbobony": {
    "name": "Marie Bobony",
@@ -1953,14 +2020,23 @@
    "relation": "7× great-grandmother",
    "group": "7× great-grandparents",
    "facts": [
-    "Born about 1685. Died in 1723.",
-    "Married Mathieu Savidan in 1703."
+    "Born about 1685 in Hengoat. Died December 4, 1723 in Pleudaniel.",
+    "Married Mathieu Savidan on February 13, 1703 in Hengoat."
    ],
    "source": "a family tree in France (Hamet, Geneanet)",
    "line": "duval",
    "deceased": true,
    "born": 1685,
-   "died": 1723
+   "died": 1723,
+   "parents": [
+    "b66",
+    "b67"
+   ],
+   "wedding": {
+    "to": "mathieu",
+    "date": "February 13, 1703",
+    "place": "Hengoat, Brittany"
+   }
   },
   "antoine": {
    "name": "Antoine Savidan",
@@ -1968,7 +2044,7 @@
    "relation": "8× great-grandfather",
    "group": "8× great-grandparents",
    "facts": [
-    "Born about 1644. Died in 1704.",
+    "Born about 1644. Died March 27, 1704 in Hengoat.",
     "Married Marie Riou."
    ],
    "source": "a family tree in France (Hamet, Geneanet)",
@@ -1987,7 +2063,7 @@
    "relation": "8× great-grandmother",
    "group": "8× great-grandparents",
    "facts": [
-    "Born about 1650. Died in 1715."
+    "Born about 1650. Died September 8, 1715 in Hengoat."
    ],
    "source": "a family tree in France (Hamet, Geneanet)",
    "line": "duval",
@@ -2001,7 +2077,7 @@
    "relation": "9× great-grandfather",
    "group": "9× great-grandparents",
    "facts": [
-    "Born about 1608. Died in 1681.",
+    "Born about 1608. Died April 21, 1681 in Prat.",
     "Records call him “le Vieil”, French for the elder.",
     "Tugdual is the name of a Breton saint. The family kept using it for almost 300 years."
    ],
@@ -2022,7 +2098,7 @@
    "relation": "9× great-grandmother",
    "group": "9× great-grandparents",
    "facts": [
-    "Born about 1619. Died in 1691."
+    "Born about 1619. Died May 30, 1691 in Prat."
    ],
    "source": "a family tree in France (Hamet, Geneanet)",
    "line": "duval",
@@ -2036,7 +2112,7 @@
    "relation": "10× great-grandfather",
    "group": "10× great-grandparents",
    "facts": [
-    "Born before 1580. Died in 1636.",
+    "Born before 1580. Died April 18, 1636 in Prat, where he was called “maître”.",
     "Married Marguerite Le Filoux, probably before 1600.",
     "The French tree shows one more Savidan before him, born before 1560, but the first name is lost."
    ],
@@ -2053,7 +2129,7 @@
    "relation": "10× great-grandmother",
    "group": "10× great-grandparents",
    "facts": [
-    "Born before 1580. Died in 1637, a year after François."
+    "Born before 1580. Died January 11, 1637 in Prat, nine months after François."
    ],
    "source": "a family tree in France (Hamet, Geneanet)",
    "line": "duval",
@@ -2788,6 +2864,1668 @@
    "deceased": true,
    "likely": true,
    "born": 1796
+  },
+  "b6": {
+   "name": "Marc Le Gall",
+   "sub": "Dates unknown",
+   "relation": "4× great-grandfather",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Married Françoise Belin."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true
+  },
+  "b7": {
+   "name": "Françoise Belin",
+   "sub": "Died before 1843",
+   "relation": "4× great-grandmother",
+   "group": "4× great-grandparents",
+   "facts": [
+    "Married Marc Le Gall.",
+    "Died before 1843."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "died": 1843
+  },
+  "b10": {
+   "name": "Tugdual Savidan, born 1765",
+   "sub": "Born 1765",
+   "relation": "5× great-grandfather",
+   "group": "5× great-grandparents",
+   "facts": [
+    "Born February 19, 1765 in Prat, Brittany.",
+    "Married Marie Prigent on February 22, 1791 in Prat."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "short": "Tugdual Savidan (1765)",
+   "born": 1765,
+   "wedding": {
+    "to": "b11",
+    "date": "February 22, 1791",
+    "place": "Prat, Brittany"
+   },
+   "parents": [
+    "b20",
+    "b21"
+   ]
+  },
+  "b11": {
+   "name": "Marie Prigent",
+   "sub": "1760–1821",
+   "relation": "5× great-grandmother",
+   "group": "5× great-grandparents",
+   "facts": [
+    "Born November 9, 1760 in Prat, Brittany.",
+    "Married Tugdual Savidan on February 22, 1791 in Prat.",
+    "Died January 2, 1821 in Prat."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1760,
+   "died": 1821,
+   "wedding": {
+    "to": "b10",
+    "date": "February 22, 1791",
+    "place": "Prat, Brittany"
+   },
+   "parents": [
+    "b22",
+    "b23"
+   ]
+  },
+  "b18": {
+   "name": "Yves Guillou",
+   "sub": "Died before 1777",
+   "relation": "6× great-grandfather",
+   "group": "6× great-grandparents",
+   "facts": [
+    "Married Louise Sevenou.",
+    "Died before 1777."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "died": 1777
+  },
+  "b19": {
+   "name": "Louise Sevenou",
+   "sub": "Dates unknown",
+   "relation": "6× great-grandmother",
+   "group": "6× great-grandparents",
+   "facts": [
+    "Married Yves Guillou."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true
+  },
+  "b20": {
+   "name": "Jean Savidan",
+   "sub": "1717–1774",
+   "relation": "6× great-grandfather",
+   "group": "6× great-grandparents",
+   "facts": [
+    "Born October 29, 1717 in Pommerit-Jaudy, Brittany.",
+    "Married Anne Le Luyer on February 9, 1751 in Prat.",
+    "Died January 6, 1774 in Prat."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1717,
+   "died": 1774,
+   "wedding": {
+    "to": "b21",
+    "date": "February 9, 1751",
+    "place": "Prat, Brittany"
+   },
+   "parents": [
+    "b40",
+    "b41"
+   ]
+  },
+  "b21": {
+   "name": "Anne Le Luyer",
+   "sub": "1731–before 1791",
+   "relation": "6× great-grandmother",
+   "group": "6× great-grandparents",
+   "facts": [
+    "Born March 19, 1731 in Prat, Brittany.",
+    "Married Jean Savidan on February 9, 1751 in Prat.",
+    "Died before 1791."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1731,
+   "died": 1791,
+   "wedding": {
+    "to": "b20",
+    "date": "February 9, 1751",
+    "place": "Prat, Brittany"
+   },
+   "parents": [
+    "b42",
+    "b43"
+   ]
+  },
+  "b22": {
+   "name": "Jean Prigent",
+   "sub": "Born 1727",
+   "relation": "6× great-grandfather",
+   "group": "6× great-grandparents",
+   "facts": [
+    "Born June 15, 1727 in Pluzunet, Brittany.",
+    "Married Marie Le Gal on January 18, 1756 in Trézélan."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1727,
+   "wedding": {
+    "to": "b23",
+    "date": "January 18, 1756",
+    "place": "Trézélan, Brittany"
+   },
+   "parents": [
+    "b44",
+    "b45"
+   ]
+  },
+  "b23": {
+   "name": "Marie Le Gal",
+   "sub": "About 1732–1784",
+   "relation": "6× great-grandmother",
+   "group": "6× great-grandparents",
+   "facts": [
+    "Born about 1732 in Trézélan, Brittany.",
+    "Married Jean Prigent on January 18, 1756 in Trézélan.",
+    "Died April 10, 1784 in Prat."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1732,
+   "died": 1784,
+   "wedding": {
+    "to": "b22",
+    "date": "January 18, 1756",
+    "place": "Trézélan, Brittany"
+   },
+   "parents": [
+    "b46",
+    "b47"
+   ]
+  },
+  "b34": {
+   "name": "Yves Riou",
+   "sub": "1682–1762",
+   "relation": "7× great-grandfather",
+   "group": "7× great-grandparents",
+   "facts": [
+    "Born October 15, 1682 in Plougrescant, Brittany.",
+    "Married Gillette Le Bonniec on March 5, 1707 in Prat.",
+    "Died November 25, 1762 in Plouguiel."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1682,
+   "died": 1762,
+   "wedding": {
+    "to": "b35",
+    "date": "March 5, 1707",
+    "place": "Prat, Brittany"
+   },
+   "parents": [
+    "b68",
+    "b69"
+   ]
+  },
+  "b35": {
+   "name": "Gillette Le Bonniec",
+   "sub": "1685–before 1762",
+   "relation": "7× great-grandmother",
+   "group": "7× great-grandparents",
+   "facts": [
+    "Born May 20, 1685 in Prat, Brittany.",
+    "Married Yves Riou on March 5, 1707 in Prat.",
+    "Died before 1762."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1685,
+   "died": 1762,
+   "wedding": {
+    "to": "b34",
+    "date": "March 5, 1707",
+    "place": "Prat, Brittany"
+   },
+   "parents": [
+    "b70",
+    "b71"
+   ]
+  },
+  "b40": {
+   "name": "Vincent Savidan",
+   "sub": "1683–1752",
+   "relation": "7× great-grandfather",
+   "group": "7× great-grandparents",
+   "facts": [
+    "Born May 16, 1683 in Prat, Brittany.",
+    "Married Jacquette Loutrage on November 19, 1709 in Prat.",
+    "Died May 29, 1752 in Pommerit-Jaudy."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1683,
+   "died": 1752,
+   "wedding": {
+    "to": "b41",
+    "date": "November 19, 1709",
+    "place": "Prat, Brittany"
+   },
+   "parents": [
+    "b80",
+    "b81"
+   ]
+  },
+  "b41": {
+   "name": "Jacquette Loutrage",
+   "sub": "About 1687–1743",
+   "relation": "7× great-grandmother",
+   "group": "7× great-grandparents",
+   "facts": [
+    "Born about 1687.",
+    "Married Vincent Savidan on November 19, 1709 in Prat.",
+    "Died March 1, 1743 in Pommerit-Jaudy."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1687,
+   "died": 1743,
+   "wedding": {
+    "to": "b40",
+    "date": "November 19, 1709",
+    "place": "Prat, Brittany"
+   },
+   "parents": [
+    "b82",
+    "b83"
+   ]
+  },
+  "b42": {
+   "name": "Yves Le Luyer",
+   "sub": "Before 1710–before 1751",
+   "relation": "7× great-grandfather",
+   "group": "7× great-grandparents",
+   "facts": [
+    "Born before 1710.",
+    "Married Marie Le Floch on February 7, 1730 in Prat.",
+    "Died before 1751.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1710,
+   "died": 1751,
+   "wedding": {
+    "to": "b43",
+    "date": "February 7, 1730",
+    "place": "Prat, Brittany"
+   }
+  },
+  "b43": {
+   "name": "Marie Le Floch",
+   "sub": "Before 1710–before 1751",
+   "relation": "7× great-grandmother",
+   "group": "7× great-grandparents",
+   "facts": [
+    "Born before 1710.",
+    "Married Yves Le Luyer on February 7, 1730 in Prat.",
+    "Died before 1751.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1710,
+   "died": 1751,
+   "wedding": {
+    "to": "b42",
+    "date": "February 7, 1730",
+    "place": "Prat, Brittany"
+   }
+  },
+  "b44": {
+   "name": "Pierre Prigent, born 1675",
+   "sub": "1675–1758",
+   "relation": "7× great-grandfather",
+   "group": "7× great-grandparents",
+   "facts": [
+    "Born July 25, 1675 in Pluzunet, Brittany.",
+    "Married Janne Guillou on November 8, 1707 in Tonquédec.",
+    "Died October 10, 1758 in Pluzunet.",
+    "The records call him “honorable”, a mark of respect for well-off farmers and tradesmen."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "short": "Pierre Prigent (1675)",
+   "born": 1675,
+   "died": 1758,
+   "wedding": {
+    "to": "b45",
+    "date": "November 8, 1707",
+    "place": "Tonquédec, Brittany"
+   },
+   "parents": [
+    "b88",
+    "b89"
+   ]
+  },
+  "b45": {
+   "name": "Janne Guillou",
+   "sub": "1688–1735",
+   "relation": "7× great-grandmother",
+   "group": "7× great-grandparents",
+   "facts": [
+    "Born August 27, 1688 in Tonquédec, Brittany.",
+    "Married Pierre Prigent on November 8, 1707 in Tonquédec.",
+    "Died January 29, 1735 in Pluzunet.",
+    "By these dates she was 19 when she married, and died at 46."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1688,
+   "died": 1735,
+   "wedding": {
+    "to": "b44",
+    "date": "November 8, 1707",
+    "place": "Tonquédec, Brittany"
+   },
+   "parents": [
+    "b90",
+    "b91"
+   ]
+  },
+  "b46": {
+   "name": "Guillaume Le Gal",
+   "sub": "Dates unknown",
+   "relation": "7× great-grandfather",
+   "group": "7× great-grandparents",
+   "facts": [
+    "Married Florence Juhel."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true
+  },
+  "b47": {
+   "name": "Florence Juhel",
+   "sub": "Dates unknown",
+   "relation": "7× great-grandmother",
+   "group": "7× great-grandparents",
+   "facts": [
+    "Married Guillaume Le Gal."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true
+  },
+  "b66": {
+   "name": "Yves Bobony",
+   "sub": "Born before 1665",
+   "relation": "8× great-grandfather",
+   "group": "8× great-grandparents",
+   "facts": [
+    "Born before 1665.",
+    "Married Marie Kerambrun.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1665
+  },
+  "b67": {
+   "name": "Marie Kerambrun",
+   "sub": "Born before 1665",
+   "relation": "8× great-grandmother",
+   "group": "8× great-grandparents",
+   "facts": [
+    "Born before 1665.",
+    "Married Yves Bobony.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1665
+  },
+  "b68": {
+   "name": "Pierre Riou",
+   "sub": "1642–1716",
+   "relation": "8× great-grandfather",
+   "group": "8× great-grandparents",
+   "facts": [
+    "Born May 27, 1642 in Plouguiel, Brittany.",
+    "Married Catherine Le Coadou on November 14, 1671 in Plougrescant.",
+    "Died March 29, 1716 in Plougrescant."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1642,
+   "died": 1716,
+   "wedding": {
+    "to": "b69",
+    "date": "November 14, 1671",
+    "place": "Plougrescant, Brittany"
+   },
+   "parents": [
+    "b136",
+    "b137"
+   ]
+  },
+  "b69": {
+   "name": "Catherine Le Coadou",
+   "sub": "About 1645–1719",
+   "relation": "8× great-grandmother",
+   "group": "8× great-grandparents",
+   "facts": [
+    "Born about 1645 in Plougrescant, Brittany.",
+    "Married Pierre Riou on November 14, 1671 in Plougrescant.",
+    "Died January 26, 1719 in Plougrescant."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1645,
+   "died": 1719,
+   "wedding": {
+    "to": "b68",
+    "date": "November 14, 1671",
+    "place": "Plougrescant, Brittany"
+   },
+   "parents": [
+    "b138",
+    "b139"
+   ]
+  },
+  "b70": {
+   "name": "François Le Bonniec",
+   "sub": "About 1652–1730",
+   "relation": "8× great-grandfather",
+   "group": "8× great-grandparents",
+   "facts": [
+    "Born about 1652.",
+    "Married Anne Poesel on January 17, 1682 in Lannéven, near Bégard.",
+    "Died September 9, 1730 in Prat."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1652,
+   "died": 1730,
+   "wedding": {
+    "to": "b71",
+    "date": "January 17, 1682",
+    "place": "Lannéven, near Bégard, Brittany"
+   },
+   "parents": [
+    "b140",
+    "b141"
+   ]
+  },
+  "b71": {
+   "name": "Anne Poesel",
+   "sub": "1660–1737",
+   "relation": "8× great-grandmother",
+   "group": "8× great-grandparents",
+   "facts": [
+    "Born December 12, 1660 in Lannéven, near Bégard, Brittany.",
+    "Married François Le Bonniec on January 17, 1682 in Lannéven, near Bégard.",
+    "Died November 24, 1737 in Prat."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1660,
+   "died": 1737,
+   "wedding": {
+    "to": "b70",
+    "date": "January 17, 1682",
+    "place": "Lannéven, near Bégard, Brittany"
+   },
+   "parents": [
+    "b142",
+    "b143"
+   ]
+  },
+  "b80": {
+   "name": "Gilles Savidan",
+   "sub": "1640–1703",
+   "relation": "8× great-grandfather",
+   "group": "8× great-grandparents",
+   "facts": [
+    "Born June 24, 1640 in Pontrieux, Brittany.",
+    "Married Isabeau Le Paige.",
+    "Died May 15, 1703 in Prat.",
+    "A miller. His parents were tenant farmers of the mills of Trieux, in the parish of Ploëzal.",
+    "He was baptised in the chapel of Notre-Dame-des-Fontaines at Pontrieux. The entry notes that it was a Sunday and the feast of Saint John the Baptist.",
+    "He and Isabeau had at least twelve children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1640,
+   "died": 1703,
+   "parents": [
+    "b160",
+    "b161"
+   ],
+   "cool": "His 1640 baptism entry survives word for word. It calls his parents “honourable people” who ran the mills of Trieux."
+  },
+  "b81": {
+   "name": "Isabeau Le Paige",
+   "sub": "About 1649–1714",
+   "relation": "8× great-grandmother",
+   "group": "8× great-grandparents",
+   "facts": [
+    "Born about 1649.",
+    "Married Gilles Savidan.",
+    "Died August 8, 1714 in Prat."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1649,
+   "died": 1714
+  },
+  "b82": {
+   "name": "Guillaume Loutrage",
+   "sub": "Born before 1660",
+   "relation": "8× great-grandfather",
+   "group": "8× great-grandparents",
+   "facts": [
+    "Born before 1660.",
+    "Married Marie Le Filoux on August 19, 1683 in Prat.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1660,
+   "wedding": {
+    "to": "b83",
+    "date": "August 19, 1683",
+    "place": "Prat, Brittany"
+   },
+   "parents": [
+    "b164",
+    "b165"
+   ]
+  },
+  "b83": {
+   "name": "Marie Le Filoux",
+   "sub": "Born before 1663",
+   "relation": "8× great-grandmother",
+   "group": "8× great-grandparents",
+   "facts": [
+    "Born before 1663.",
+    "Married Guillaume Loutrage on August 19, 1683 in Prat.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1663,
+   "wedding": {
+    "to": "b82",
+    "date": "August 19, 1683",
+    "place": "Prat, Brittany"
+   },
+   "parents": [
+    "b166",
+    "b167"
+   ]
+  },
+  "b88": {
+   "name": "Yves Prigent",
+   "sub": "About 1624–1694",
+   "relation": "8× great-grandfather",
+   "group": "8× great-grandparents",
+   "facts": [
+    "Born about 1624 in Pluzunet, Brittany.",
+    "Married Anne Le Bonniec on January 26, 1665 in Prat.",
+    "Died March 16, 1694 in Pluzunet.",
+    "The records call him “honorable”, a mark of respect for well-off farmers and tradesmen."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1624,
+   "died": 1694,
+   "wedding": {
+    "to": "b89",
+    "date": "January 26, 1665",
+    "place": "Prat, Brittany"
+   },
+   "parents": [
+    "b176",
+    "b177"
+   ]
+  },
+  "b89": {
+   "name": "Anne Le Bonniec",
+   "sub": "About 1641–1713",
+   "relation": "8× great-grandmother",
+   "group": "8× great-grandparents",
+   "facts": [
+    "Born about 1641 in Prat, Brittany.",
+    "Married Yves Prigent on January 26, 1665 in Prat.",
+    "Died February 6, 1713 in Pluzunet."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1641,
+   "died": 1713,
+   "wedding": {
+    "to": "b88",
+    "date": "January 26, 1665",
+    "place": "Prat, Brittany"
+   }
+  },
+  "b90": {
+   "name": "Nicolas Guillou",
+   "sub": "About 1663–1718",
+   "relation": "8× great-grandfather",
+   "group": "8× great-grandparents",
+   "facts": [
+    "Born about 1663 in Cavan, Brittany.",
+    "Married Denise Pichon on October 19, 1686 in Tonquédec.",
+    "Died January 25, 1718 in Tonquédec."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1663,
+   "died": 1718,
+   "wedding": {
+    "to": "b91",
+    "date": "October 19, 1686",
+    "place": "Tonquédec, Brittany"
+   },
+   "parents": [
+    "b180",
+    "b181"
+   ]
+  },
+  "b91": {
+   "name": "Denise Pichon",
+   "sub": "1655–1714",
+   "relation": "8× great-grandmother",
+   "group": "8× great-grandparents",
+   "facts": [
+    "Born January 25, 1655 in Tonquédec, Brittany.",
+    "Married Nicolas Guillou on October 19, 1686 in Tonquédec.",
+    "Died April 5, 1714 in Tonquédec."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1655,
+   "died": 1714,
+   "wedding": {
+    "to": "b90",
+    "date": "October 19, 1686",
+    "place": "Tonquédec, Brittany"
+   },
+   "parents": [
+    "b182",
+    "b183"
+   ]
+  },
+  "b136": {
+   "name": "Yvon Riou",
+   "sub": "Before 1622–1651",
+   "relation": "9× great-grandfather",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Born before 1622.",
+    "Married Françoise Guyomarc’h.",
+    "Died April 20, 1651 in Plouguiel.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1622,
+   "died": 1651
+  },
+  "b137": {
+   "name": "Françoise Guyomarc’h",
+   "sub": "Born 1622",
+   "relation": "9× great-grandmother",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Born July 7, 1622 in Plouguiel, Brittany.",
+    "Married Yvon Riou."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1622
+  },
+  "b138": {
+   "name": "Rolland Le Coadou",
+   "sub": "Died before 1671",
+   "relation": "9× great-grandfather",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Married Marguerite Le Bitoux.",
+    "Died before 1671."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "died": 1671
+  },
+  "b139": {
+   "name": "Marguerite Le Bitoux",
+   "sub": "Dates unknown",
+   "relation": "9× great-grandmother",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Married Rolland Le Coadou."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true
+  },
+  "b140": {
+   "name": "Ollivier Le Bonniec",
+   "sub": "Before 1623–between 1671 and 1689",
+   "relation": "9× great-grandfather",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Born before 1623 in Lannéven, near Bégard, Brittany.",
+    "Married Louise Jegou in February 1643 in Lannéven, near Bégard.",
+    "Died between 1671 and 1689.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1623
+  },
+  "b141": {
+   "name": "Louise Jegou",
+   "sub": "About 1619–1670",
+   "relation": "9× great-grandmother",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Born about 1619 in Pédernec, Brittany.",
+    "Married Ollivier Le Bonniec in February 1643 in Lannéven, near Bégard.",
+    "Died December 11, 1670 in Lannéven, near Bégard."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1619,
+   "died": 1670,
+   "parents": [
+    "b282",
+    "b283"
+   ]
+  },
+  "b142": {
+   "name": "Guillaume Poesel",
+   "sub": "Born 1639",
+   "relation": "9× great-grandfather",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Born April 15, 1639 in Trézélan, Brittany.",
+    "Married Françoise Le Marer."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1639,
+   "parents": [
+    "b284",
+    "b285"
+   ]
+  },
+  "b143": {
+   "name": "Françoise Le Marer",
+   "sub": "About 1630–1716",
+   "relation": "9× great-grandmother",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Born about 1630.",
+    "Married Guillaume Poesel.",
+    "Died March 1, 1716 in Prat."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1630,
+   "died": 1716
+  },
+  "b160": {
+   "name": "François Savidan, born before 1618",
+   "sub": "Before 1618–about 1662",
+   "relation": "9× great-grandfather",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Born before 1618.",
+    "Married Marguerite Le Minter.",
+    "Died about 1662.",
+    "The birth year is an estimate. The researcher worked back from the children.",
+    "He and Marguerite ran the mills of Trieux, in the parish of Ploëzal, in 1640."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "short": "François Savidan (before 1618)",
+   "born": 1618,
+   "died": 1662
+  },
+  "b161": {
+   "name": "Marguerite Le Minter",
+   "sub": "Before 1618–before 1650",
+   "relation": "9× great-grandmother",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Born before 1618.",
+    "Married François Savidan.",
+    "Died before 1650.",
+    "The birth year is an estimate. The researcher worked back from the children.",
+    "Her brother Gilles was godfather to her son Gilles in 1640."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1618,
+   "died": 1650
+  },
+  "b164": {
+   "name": "Jan Loutrage",
+   "sub": "Born before 1635",
+   "relation": "9× great-grandfather",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Born before 1635.",
+    "Married Marie Helary.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1635
+  },
+  "b165": {
+   "name": "Marie Helary",
+   "sub": "Born before 1635",
+   "relation": "9× great-grandmother",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Born before 1635.",
+    "Married Jan Loutrage.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1635
+  },
+  "b166": {
+   "name": "Jan Le Filoux",
+   "sub": "Dates unknown",
+   "relation": "9× great-grandfather",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Married Jacquette Le Bourdonnec."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true
+  },
+  "b167": {
+   "name": "Jacquette Le Bourdonnec",
+   "sub": "Dates unknown",
+   "relation": "9× great-grandmother",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Married Jan Le Filoux."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true
+  },
+  "b176": {
+   "name": "Rolland Prigent",
+   "sub": "1568–before 1654",
+   "relation": "9× great-grandfather",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Born January 8, 1568 in Pluzunet, Brittany.",
+    "Married Catherine Rolland.",
+    "Died before 1654.",
+    "He was 24 years older than his wife, Catherine."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1568,
+   "died": 1654,
+   "parents": [
+    "b352",
+    "b353"
+   ]
+  },
+  "b177": {
+   "name": "Catherine Rolland",
+   "sub": "1592–1672",
+   "relation": "9× great-grandmother",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Born August 5, 1592 in Pluzunet, Brittany.",
+    "Married Rolland Prigent.",
+    "Died January 26, 1672 in Pluzunet.",
+    "The records give her the title “demoiselle”, which was used for women of some standing.",
+    "She was godmother to at least five children in the village between 1616 and 1666."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1592,
+   "died": 1672,
+   "parents": [
+    "b354",
+    "b355"
+   ],
+   "cool": "She was a godmother at least five times over 50 years, and the records call her “demoiselle”."
+  },
+  "b180": {
+   "name": "Guillaume Guillou",
+   "sub": "Before 1643–before 1731",
+   "relation": "9× great-grandfather",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Born before 1643.",
+    "Married Marie Le Nepvou on October 13, 1663 in Cavan.",
+    "Died before 1731.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1643,
+   "died": 1731,
+   "wedding": {
+    "to": "b181",
+    "date": "October 13, 1663",
+    "place": "Cavan, Brittany"
+   },
+   "parents": [
+    "b360",
+    "b361"
+   ]
+  },
+  "b181": {
+   "name": "Marie Le Nepvou",
+   "sub": "About 1641–1731",
+   "relation": "9× great-grandmother",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Born about 1641.",
+    "Married Guillaume Guillou on October 13, 1663 in Cavan.",
+    "Died December 1, 1731 in Lannéven, near Bégard."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1641,
+   "died": 1731,
+   "wedding": {
+    "to": "b180",
+    "date": "October 13, 1663",
+    "place": "Cavan, Brittany"
+   },
+   "parents": [
+    "b362"
+   ]
+  },
+  "b182": {
+   "name": "Bernard Pichon",
+   "sub": "1603–before 1688",
+   "relation": "9× great-grandfather",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Born August 18, 1603 in Tonquédec, Brittany.",
+    "Married Anne Le Merdy on October 17, 1647 in Tonquédec.",
+    "Died before 1688."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1603,
+   "died": 1688,
+   "wedding": {
+    "to": "b183",
+    "date": "October 17, 1647",
+    "place": "Tonquédec, Brittany"
+   },
+   "parents": [
+    "b364",
+    "b365"
+   ]
+  },
+  "b183": {
+   "name": "Anne Le Merdy",
+   "sub": "1629–1699",
+   "relation": "9× great-grandmother",
+   "group": "9× great-grandparents",
+   "facts": [
+    "Born April 12, 1629 in Tonquédec, Brittany.",
+    "Married Bernard Pichon on October 17, 1647 in Tonquédec.",
+    "Died January 24, 1699 in Tonquédec."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1629,
+   "died": 1699,
+   "wedding": {
+    "to": "b182",
+    "date": "October 17, 1647",
+    "place": "Tonquédec, Brittany"
+   },
+   "parents": [
+    "b366",
+    "b367"
+   ]
+  },
+  "b282": {
+   "name": "Jan Jegou",
+   "sub": "Born before 1599",
+   "relation": "10× great-grandfather",
+   "group": "10× great-grandparents",
+   "facts": [
+    "Born before 1599.",
+    "Married Anne Le Chastelain.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1599
+  },
+  "b283": {
+   "name": "Anne Le Chastelain",
+   "sub": "Born before 1599",
+   "relation": "10× great-grandmother",
+   "group": "10× great-grandparents",
+   "facts": [
+    "Born before 1599.",
+    "Married Jan Jegou.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1599
+  },
+  "b284": {
+   "name": "Philippe Poesel",
+   "sub": "Before 1608–1640",
+   "relation": "10× great-grandfather",
+   "group": "10× great-grandparents",
+   "facts": [
+    "Born before 1608 in Botlézan, near Bégard, Brittany.",
+    "Married Marie Derrien on November 9, 1628 in Botlézan, near Bégard.",
+    "Died February 15, 1640 in Trézélan.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1608,
+   "died": 1640,
+   "wedding": {
+    "to": "b285",
+    "date": "November 9, 1628",
+    "place": "Botlézan, near Bégard, Brittany"
+   }
+  },
+  "b285": {
+   "name": "Marie Derrien",
+   "sub": "1603–1643",
+   "relation": "10× great-grandmother",
+   "group": "10× great-grandparents",
+   "facts": [
+    "Born November 15, 1603 in Trézélan, Brittany.",
+    "Married Philippe Poesel on November 9, 1628 in Botlézan, near Bégard.",
+    "Died August 29, 1643 in Botlézan, near Bégard."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1603,
+   "died": 1643,
+   "wedding": {
+    "to": "b284",
+    "date": "November 9, 1628",
+    "place": "Botlézan, near Bégard, Brittany"
+   },
+   "parents": [
+    "b570",
+    "b571"
+   ]
+  },
+  "b352": {
+   "name": "Pierre Prigent, born before 1548",
+   "sub": "Born before 1548",
+   "relation": "10× great-grandfather",
+   "group": "10× great-grandparents",
+   "facts": [
+    "Born before 1548.",
+    "Married Janne Kernivinen.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "short": "Pierre Prigent (before 1548)",
+   "born": 1548
+  },
+  "b353": {
+   "name": "Janne Kernivinen",
+   "sub": "Born before 1548",
+   "relation": "10× great-grandmother",
+   "group": "10× great-grandparents",
+   "facts": [
+    "Born before 1548.",
+    "Married Pierre Prigent.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1548
+  },
+  "b354": {
+   "name": "Vincent Rolland",
+   "sub": "Born before 1569",
+   "relation": "10× great-grandfather",
+   "group": "10× great-grandparents",
+   "facts": [
+    "Born before 1569.",
+    "Married Janne Pluzunet.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1569
+  },
+  "b355": {
+   "name": "Janne Pluzunet",
+   "sub": "Born before 1569",
+   "relation": "10× great-grandmother",
+   "group": "10× great-grandparents",
+   "facts": [
+    "Born before 1569.",
+    "Married Vincent Rolland.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1569
+  },
+  "b360": {
+   "name": "François Guillou",
+   "sub": "Born before 1610",
+   "relation": "10× great-grandfather",
+   "group": "10× great-grandparents",
+   "facts": [
+    "Born before 1610.",
+    "Married Gillette Philippe.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1610
+  },
+  "b361": {
+   "name": "Gillette Philippe",
+   "sub": "About 1603–1685",
+   "relation": "10× great-grandmother",
+   "group": "10× great-grandparents",
+   "facts": [
+    "Born about 1603.",
+    "Married François Guillou.",
+    "Died March 18, 1685 in Cavan."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1603,
+   "died": 1685
+  },
+  "b362": {
+   "name": "Guillaume Le Nepvou",
+   "sub": "About 1616–1682",
+   "relation": "10× great-grandfather",
+   "group": "10× great-grandparents",
+   "facts": [
+    "Born about 1616.",
+    "Died July 22, 1682 in Cavan."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1616,
+   "died": 1682
+  },
+  "b364": {
+   "name": "Jan Pichon",
+   "sub": "Born before 1583",
+   "relation": "10× great-grandfather",
+   "group": "10× great-grandparents",
+   "facts": [
+    "Born before 1583.",
+    "Married Marguerite Le Guern.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1583,
+   "parents": [
+    "b728",
+    "b729"
+   ]
+  },
+  "b365": {
+   "name": "Marguerite Le Guern",
+   "sub": "Born before 1583",
+   "relation": "10× great-grandmother",
+   "group": "10× great-grandparents",
+   "facts": [
+    "Born before 1583.",
+    "Married Jan Pichon.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1583
+  },
+  "b366": {
+   "name": "Guillaume Le Merdy, born 1600",
+   "sub": "1600–1675",
+   "relation": "10× great-grandfather",
+   "group": "10× great-grandparents",
+   "facts": [
+    "Born September 26, 1600 in Tonquédec, Brittany.",
+    "Married Janne Goater.",
+    "Died January 26, 1675 in Tonquédec."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "short": "Guillaume Le Merdy (1600)",
+   "born": 1600,
+   "died": 1675,
+   "parents": [
+    "b732",
+    "b733"
+   ]
+  },
+  "b367": {
+   "name": "Janne Goater",
+   "sub": "1601–1670",
+   "relation": "10× great-grandmother",
+   "group": "10× great-grandparents",
+   "facts": [
+    "Born April 14, 1601 in Tonquédec, Brittany.",
+    "Married Guillaume Le Merdy.",
+    "Died October 3, 1670 in Tonquédec."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1601,
+   "died": 1670,
+   "parents": [
+    "b734",
+    "b735"
+   ]
+  },
+  "b570": {
+   "name": "Yvon Derrien",
+   "sub": "Born before 1580",
+   "relation": "11× great-grandfather",
+   "group": "11× great-grandparents",
+   "facts": [
+    "Born before 1580.",
+    "Married Catherine André.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1580
+  },
+  "b571": {
+   "name": "Catherine André",
+   "sub": "Before 1580–1633",
+   "relation": "11× great-grandmother",
+   "group": "11× great-grandparents",
+   "facts": [
+    "Born before 1580.",
+    "Married Yvon Derrien.",
+    "Died June 15, 1633 in Trézélan.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1580,
+   "died": 1633
+  },
+  "b728": {
+   "name": "Yvon Pichon",
+   "sub": "Born before 1550",
+   "relation": "11× great-grandfather",
+   "group": "11× great-grandparents",
+   "facts": [
+    "Born before 1550.",
+    "Married Jacquette Daniel.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1550
+  },
+  "b729": {
+   "name": "Jacquette Daniel",
+   "sub": "Born before 1550",
+   "relation": "11× great-grandmother",
+   "group": "11× great-grandparents",
+   "facts": [
+    "Born before 1550.",
+    "Married Yvon Pichon.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1550
+  },
+  "b732": {
+   "name": "Guillaume Le Merdy, born 1562",
+   "sub": "1562–1607",
+   "relation": "11× great-grandfather",
+   "group": "11× great-grandparents",
+   "facts": [
+    "Born August 13, 1562 in Tonquédec, Brittany.",
+    "Married Anne Le Parquer.",
+    "Died March 20, 1607 in Tonquédec."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "short": "Guillaume Le Merdy (1562)",
+   "born": 1562,
+   "died": 1607,
+   "parents": [
+    "b1464",
+    "b1465"
+   ]
+  },
+  "b733": {
+   "name": "Anne Le Parquer",
+   "sub": "1574–1636",
+   "relation": "11× great-grandmother",
+   "group": "11× great-grandparents",
+   "facts": [
+    "Born September 5, 1574 in Tonquédec, Brittany.",
+    "Married Guillaume Le Merdy.",
+    "Died April 20, 1636 in Tonquédec."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1574,
+   "died": 1636,
+   "parents": [
+    "b1466",
+    "b1467"
+   ]
+  },
+  "b734": {
+   "name": "Charles Goater",
+   "sub": "Born before 1568",
+   "relation": "11× great-grandfather",
+   "group": "11× great-grandparents",
+   "facts": [
+    "Born before 1568.",
+    "Married Denise Le Parquer.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1568,
+   "parents": [
+    "b1468",
+    "b1469"
+   ]
+  },
+  "b735": {
+   "name": "Denise Le Parquer",
+   "sub": "Before 1568–1639",
+   "relation": "11× great-grandmother",
+   "group": "11× great-grandparents",
+   "facts": [
+    "Born before 1568.",
+    "Married Charles Goater.",
+    "Died February 20, 1639 in Tonquédec.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1568,
+   "died": 1639
+  },
+  "b1464": {
+   "name": "Henry Le Merdy",
+   "sub": "Before 1535–1598",
+   "relation": "12× great-grandfather",
+   "group": "12× great-grandparents",
+   "facts": [
+    "Born before 1535.",
+    "Married Marie Cochennec.",
+    "Died April 11, 1598 in Tonquédec.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1535,
+   "died": 1598
+  },
+  "b1465": {
+   "name": "Marie Cochennec",
+   "sub": "Before 1535–1622",
+   "relation": "12× great-grandmother",
+   "group": "12× great-grandparents",
+   "facts": [
+    "Born before 1535.",
+    "Married Henry Le Merdy.",
+    "Died November 25, 1622 in Tonquédec.",
+    "The birth year is an estimate. The researcher worked back from the children.",
+    "If that estimate is right, she lived to at least 87."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1535,
+   "died": 1622
+  },
+  "b1466": {
+   "name": "Charles Le Parquer",
+   "sub": "1546–1602",
+   "relation": "12× great-grandfather",
+   "group": "12× great-grandparents",
+   "facts": [
+    "Born September 29, 1546 in Pluzunet, Brittany.",
+    "Married Françoise Daniel.",
+    "Died December 24, 1602 in Tonquédec.",
+    "His baptism entry names his parents as Guillaume and Jacquette. The researcher marks the match as possible, not certain."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1546,
+   "died": 1602,
+   "parents": [
+    "b2932",
+    "b2933"
+   ],
+   "cool": "The earliest exact date in our whole tree is his: September 29, 1546."
+  },
+  "b1467": {
+   "name": "Françoise Daniel",
+   "sub": "Before 1554–1614",
+   "relation": "12× great-grandmother",
+   "group": "12× great-grandparents",
+   "facts": [
+    "Born before 1554.",
+    "Married Charles Le Parquer.",
+    "Died January 10, 1614 in Tonquédec.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1554,
+   "died": 1614
+  },
+  "b1468": {
+   "name": "Yvon Goater",
+   "sub": "Born before 1528",
+   "relation": "12× great-grandfather",
+   "group": "12× great-grandparents",
+   "facts": [
+    "Born before 1528.",
+    "Married Janne Le Corfet.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1528
+  },
+  "b1469": {
+   "name": "Janne Le Corfet",
+   "sub": "Born before 1528",
+   "relation": "12× great-grandmother",
+   "group": "12× great-grandparents",
+   "facts": [
+    "Born before 1528.",
+    "Married Yvon Goater.",
+    "The birth year is an estimate. The researcher worked back from the children."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1528
+  },
+  "b2932": {
+   "name": "Guillaume Le Parquer",
+   "sub": "Born before 1525",
+   "relation": "Likely 13× great-grandfather",
+   "group": "13× great-grandparents",
+   "facts": [
+    "Born before 1525.",
+    "Married Jacquette Olier.",
+    "The birth year is an estimate. The researcher worked back from the children.",
+    "Marked likely because the researcher calls the match to their son Charles possible, not certain."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1525,
+   "likely": true,
+   "cool": "He and Jacquette were born before 1525. They are the oldest ancestors we can name."
+  },
+  "b2933": {
+   "name": "Jacquette Olier",
+   "sub": "Born before 1525",
+   "relation": "Likely 13× great-grandmother",
+   "group": "13× great-grandparents",
+   "facts": [
+    "Born before 1525.",
+    "Married Guillaume Le Parquer.",
+    "The birth year is an estimate. The researcher worked back from the children.",
+    "Marked likely because the researcher calls the match to their son Charles possible, not certain."
+   ],
+   "source": "Yves Hamet’s family tree on Geneanet, built from Brittany’s parish registers",
+   "line": "duval",
+   "deceased": true,
+   "born": 1525,
+   "likely": true
+  },
+  "ymahe": {
+   "name": "Yves Mahé",
+   "sub": "Living about 1850",
+   "relation": "3× great-grandfather",
+   "group": "3× great-grandparents",
+   "facts": [
+    "Father of Marie Yvonne, who was born in Pleumeur-Gautier, Brittany about 1850.",
+    "Named in her 1878 marriage record."
+   ],
+   "source": "Marriage record of Marc and Marie Yvonne, 1878, in Yves Hamet’s family tree on Geneanet",
+   "line": "duval",
+   "deceased": true
+  },
+  "malasb": {
+   "name": "Marie-Anne Lasbleiz",
+   "sub": "Living about 1850",
+   "relation": "3× great-grandmother",
+   "group": "3× great-grandparents",
+   "facts": [
+    "Mother of Marie Yvonne, who was born in Pleumeur-Gautier, Brittany about 1850.",
+    "Named in her daughter’s 1878 marriage record.",
+    "Lasbleiz is a Breton surname meaning “wolf killer”, from the words for kill and wolf."
+   ],
+   "source": "Marriage record of Marc and Marie Yvonne, 1878, in Yves Hamet’s family tree on Geneanet, Geneanet on the surname",
+   "line": "duval",
+   "deceased": true,
+   "cool": "Her surname, Lasbleiz, is Breton for “wolf killer”."
   }
  },
  "lines": {
@@ -2845,7 +4583,7 @@
   "duval": {
    "name": "Duval",
    "color": "#d9b3ff",
-   "about": "Mom’s mother. Savidans from Brittany, followed back to the 1500s, and Duvals from France. They farmed at Bellevue, Saskatchewan.",
+   "about": "Mom’s mother. Savidans from Brittany, followed back to the early 1500s, and Duvals from France. They farmed at Bellevue, Saskatchewan.",
    "path": [
     [
      "hengoat",
@@ -3383,16 +5121,154 @@
    ],
    "from": 1734,
    "to": 1816
+  },
+  "prat": {
+   "name": "Prat, Brittany",
+   "at": [
+    -3.3,
+    48.68
+   ],
+   "note": "A village inland from Hengoat. Savidans lived here from at least the 1630s, and Marc was born here about 1848.",
+   "people": [
+    "marc",
+    "jmsav",
+    "yvsav",
+    "frsav",
+    "tug1",
+    "mmorvan",
+    "francois",
+    "mlefil",
+    "b10",
+    "b11",
+    "b20",
+    "b21",
+    "b23",
+    "b35",
+    "b40",
+    "b70",
+    "b71",
+    "b80",
+    "b81",
+    "b89",
+    "b143"
+   ],
+   "from": 1636,
+   "to": 1848
+  },
+  "pluzunet": {
+   "name": "Pluzunet, Brittany",
+   "at": [
+    -3.37,
+    48.64
+   ],
+   "note": "Its baptism registers start in 1533, which is why this branch goes back so far.",
+   "people": [
+    "b22",
+    "b44",
+    "b45",
+    "b88",
+    "b89",
+    "b176",
+    "b177",
+    "b1466",
+    "b2932",
+    "b2933"
+   ],
+   "from": 1546,
+   "to": 1758
+  },
+  "tonquedec": {
+   "name": "Tonquédec, Brittany",
+   "at": [
+    -3.4,
+    48.67
+   ],
+   "note": "Home of the Le Merdy, Le Parquer and Pichon families in the 1500s and 1600s.",
+   "people": [
+    "b45",
+    "b90",
+    "b91",
+    "b182",
+    "b183",
+    "b366",
+    "b367",
+    "b732",
+    "b733",
+    "b735",
+    "b1464",
+    "b1465",
+    "b1466",
+    "b1467"
+   ],
+   "from": 1562,
+   "to": 1735
   }
  },
  "events": [
   {
+   "year": 1525,
+   "text": "Guillaume Le Parquer and Jacquette Olier are born in Brittany by about now. They are the oldest ancestors we can name",
+   "line": "duval",
+   "people": [
+    "b2932",
+    "b2933"
+   ],
+   "place": "pluzunet",
+   "cool": true
+  },
+  {
+   "year": 1546,
+   "text": "Charles Le Parquer is baptised in Pluzunet. It is the earliest exact date in our tree",
+   "line": "duval",
+   "people": [
+    "b1466",
+    "b2932",
+    "b2933"
+   ],
+   "place": "pluzunet",
+   "cool": true
+  },
+  {
+   "year": 1562,
+   "text": "Guillaume Le Merdy is born in Tonquédec",
+   "line": "duval",
+   "people": [
+    "b732",
+    "b1464",
+    "b1465"
+   ],
+   "place": "tonquedec",
+   "cool": false
+  },
+  {
+   "year": 1592,
+   "text": "Catherine Rolland is born in Pluzunet. She will be a godmother at least five times",
+   "line": "duval",
+   "people": [
+    "b177"
+   ],
+   "place": "pluzunet",
+   "cool": false
+  },
+  {
    "year": 1636,
-   "text": "François Savidan dies in Brittany. He is the oldest ancestor we can name",
+   "text": "François Savidan dies in Prat, Brittany. He is the oldest Savidan we can name",
    "line": "duval",
    "people": [
     "francois",
     "mlefil"
+   ],
+   "place": "prat",
+   "cool": true
+  },
+  {
+   "year": 1640,
+   "text": "Gilles Savidan, a miller’s son, is baptised in the chapel at Pontrieux",
+   "line": "duval",
+   "people": [
+    "b80",
+    "b160",
+    "b161"
    ],
    "place": null,
    "cool": true
@@ -3417,6 +5293,17 @@
     "jturn"
    ],
    "place": "dennington",
+   "cool": false
+  },
+  {
+   "year": 1738,
+   "text": "Anne Riou marries Tugdual Savidan in Plouguiel",
+   "line": "duval",
+   "people": [
+    "ariou",
+    "tug2"
+   ],
+   "place": null,
    "cool": false
   },
   {
@@ -3501,6 +5388,17 @@
     "jmus"
    ],
    "place": null,
+   "cool": true
+  },
+  {
+   "year": 1813,
+   "text": "Two Savidan families join when Yves Savidan marries Françoise Savidan in Prat",
+   "line": "duval",
+   "people": [
+    "yvsav",
+    "frsav"
+   ],
+   "place": "prat",
    "cool": true
   },
   {
@@ -3687,6 +5585,17 @@
     "mymahe"
    ],
    "place": "hengoat",
+   "cool": false
+  },
+  {
+   "year": 1878,
+   "text": "Marc Savidan marries Marie Yvonne Mahé in Landebaëron, Brittany",
+   "line": "duval",
+   "people": [
+    "marc",
+    "mymahe"
+   ],
+   "place": null,
    "cool": false
   },
   {
@@ -5071,6 +6980,61 @@
     "jbeck"
    ],
    "note": "One of two candidates. His parents are John, a labourer, and Mary."
+  },
+  {
+   "title": "The full Savidan ancestry, 12 generations",
+   "kind": "Family tree",
+   "year": 1525,
+   "url": "https://gw.geneanet.org/hamety?lang=en&m=A&n=savidan&p=marc+marie&t=N&v=12",
+   "people": [
+    "marc",
+    "frsav",
+    "clegall",
+    "b2932",
+    "b2933",
+    "b1466",
+    "b177",
+    "b176",
+    "francois"
+   ],
+   "note": "Yves Hamet’s list of 115 people, built from the Côtes-d’Armor parish registers."
+  },
+  {
+   "title": "Gilles Savidan’s baptism, 1640",
+   "kind": "Church record",
+   "year": 1640,
+   "url": "https://gw.geneanet.org/hamety?lang=en&n=savidan&p=gilles",
+   "people": [
+    "b80",
+    "b160",
+    "b161"
+   ],
+   "note": "The priest’s own words, in old French."
+  },
+  {
+   "title": "Charles Le Parquer’s baptism, 1546",
+   "kind": "Church record",
+   "year": 1546,
+   "url": "https://gw.geneanet.org/hamety?lang=en&n=le+parquer&p=charles",
+   "people": [
+    "b1466",
+    "b2932",
+    "b2933"
+   ],
+   "note": "The earliest dated record in the tree."
+  },
+  {
+   "title": "Marc Savidan and Marie Yvonne Mahé’s marriage, 1878",
+   "kind": "Wedding",
+   "year": 1878,
+   "url": "https://gw.geneanet.org/hamety?lang=en&n=savidan&p=marc+marie",
+   "people": [
+    "marc",
+    "mymahe",
+    "ymahe",
+    "malasb"
+   ],
+   "note": "Names both sets of parents and both birthplaces."
   }
  ],
  "questions": [
