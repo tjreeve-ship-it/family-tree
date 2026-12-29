@@ -760,7 +760,7 @@
     "His daughter Harriet died in Lowestoft that same November, aged 28.",
     "Listed as a labourer when his son William Cobb was baptised in 1826, and as a printer when his son Ziba was baptised in 1833.",
     "Bungay’s St Mary register has seven Beckett baptisms from 1826 to 1836: William Cobb, Matilda, George, Harriet Mary, Ziba, Harriet and Georgiana. Two entries were opened and both name Ziba and Harriet as the parents. The rest are probably theirs too.",
-    "His own baptism hasn’t been found. Ryley’s research names his parents as James Beckett and Jane Wardley.",
+    "His own baptism hasn’t been found. Ryley’s research names his parents as James Beckett and Jane Wardley, and the timing fits: that couple baptised a son in 1796 and a daughter in January 1802, with a gap right where Ziba belongs.",
     "His brothers and sisters are listed as Samuel, Mary Ann, Jane, James, Edward, Henry, Hephzibah and Elizabeth."
    ],
    "source": "Clan MacLeod genealogy database, MyHeritage and transcribed Bungay area newspapers and FreeREG parish register transcripts",
@@ -2063,26 +2063,27 @@
   },
   "jbeck": {
    "name": "James Beckett",
-   "sub": "About 1764–1855",
+   "sub": "About 1760–1855",
    "relation": "Likely 4× great-grandfather",
    "group": "4× great-grandparents",
    "facts": [
-    "Probably the James Beckett baptised in Aldeby, Norfolk on May 20, 1764. Died about 1855.",
+    "His baptism isn’t settled. One James Beckett was baptised in Aldeby in May 1764, son of John and Mary. Another was baptised in Toft Monks, close by, in June 1759, son of William and Susan. Died about 1855.",
     "Married Jane Wardley in Aldeby on November 13, 1786.",
-    "A James Beckett married Sarah Cook in Aldeby on February 11, 1806, probably him after Jane died."
+    "A James Beckett married Sarah Cook in Aldeby on February 11, 1806, probably him after Jane died.",
+    "He and Jane were in Toft Monks, Norfolk, when Jane (1788), James (1792), William (1794) and Henry (1796) were baptised, and back in Aldeby for Elizabeth in 1802."
    ],
    "source": "Ryley Allison’s Ancestry research and FreeREG parish register transcripts",
    "line": "reeve",
    "deceased": true,
    "likely": true,
-   "born": 1764,
+   "born": 1760,
    "died": 1855,
    "wedding": {
     "to": "jwar",
     "date": "November 13, 1786",
     "place": "Aldeby, Norfolk"
    },
-   "cool": "If the dates are right, he lived to about 91.",
+   "cool": "If the dates are right, he lived past 90.",
    "photo": {
     "place": "bungay",
     "caption": "Bungay, the market town near Aldeby"
@@ -2094,9 +2095,10 @@
    "relation": "Likely 4× great-grandmother",
    "group": "4× great-grandparents",
    "facts": [
-    "Born about 1761.",
+    "Very likely the Jane Wardley baptised in Dennington, Suffolk on August 30, 1761, daughter of Edward and Anne.",
     "Married James Beckett in Aldeby on November 13, 1786.",
-    "A Jane Beckett was buried in Aldeby on October 20, 1805, probably her. Ryley’s tree says 1831, so this needs checking."
+    "A Jane Beckett was buried in Aldeby on October 20, 1805, probably her. Ryley’s tree says 1831, so this needs checking.",
+    "Two of her children’s baptisms give her birth name, once as Wardley and once as Wadley."
    ],
    "source": "Ryley Allison’s Ancestry research and FreeREG parish register transcripts",
    "line": "reeve",
@@ -2110,12 +2112,13 @@
    "wedding": {
     "to": "jbeck",
     "date": "November 13, 1786",
-    "place": "Aldeby, Norfolk"
+    "place": "Aldeby, Norfolk, England"
    },
    "photo": {
     "place": "bungay",
     "caption": "Bungay, the market town near Aldeby"
-   }
+   },
+   "cool": "If we have the right Jane, she married on November 13, 1786, exactly 26 years after her parents’ own wedding day."
   },
   "ewar2": {
    "name": "Edward Wardley, born about 1738",
@@ -2123,9 +2126,13 @@
    "relation": "Likely 5× great-grandfather",
    "group": "5× great-grandparents",
    "facts": [
-    "Born about 1738. Died about 1816."
+    "Baptised in Dennington, Suffolk on January 8, 1738, son of Edward and Jane.",
+    "Married Anne Crawford there on November 13, 1760.",
+    "Their children in the same register are Jane, Anne, John, Edward and Mary. Anne died as a baby in 1763.",
+    "Buried in Dennington on August 31, 1816.",
+    "These records are solid. What’s marked likely is the link from his daughter Jane to the Jane Wardley who married James Beckett in Aldeby."
    ],
-   "source": "Ryley Allison’s Ancestry research",
+   "source": "Ryley Allison’s Ancestry research, FreeREG parish registers",
    "line": "reeve",
    "deceased": true,
    "parents": [
@@ -2134,7 +2141,12 @@
    ],
    "likely": true,
    "born": 1738,
-   "died": 1816
+   "died": 1816,
+   "wedding": {
+    "to": "acraw",
+    "date": "November 13, 1760",
+    "place": "Dennington, Suffolk, England"
+   }
   },
   "acraw": {
    "name": "Anne Crawford",
@@ -2142,9 +2154,10 @@
    "relation": "Likely 5× great-grandmother",
    "group": "5× great-grandparents",
    "facts": [
-    "Born about 1740."
+    "Born about 1740.",
+    "Married Edward Wardley in Dennington, Suffolk on November 13, 1760."
    ],
-   "source": "Ryley Allison’s Ancestry research",
+   "source": "Ryley Allison’s Ancestry research, FreeREG parish registers",
    "line": "reeve",
    "deceased": true,
    "likely": true,
@@ -2156,9 +2169,12 @@
    "relation": "Likely 6× great-grandfather",
    "group": "6× great-grandparents",
    "facts": [
-    "Born in 1710. Died in 1774."
+    "Born in 1710, by Ryley’s research.",
+    "Married Jane Turner in Dennington, Suffolk on October 7, 1734.",
+    "Their children in the register include Jane in 1735 and Edward in 1738.",
+    "Buried in Dennington on December 21, 1774."
    ],
-   "source": "Ryley Allison’s Ancestry research",
+   "source": "Ryley Allison’s Ancestry research, FreeREG parish registers",
    "line": "reeve",
    "deceased": true,
    "parents": [
@@ -2166,7 +2182,12 @@
    ],
    "likely": true,
    "born": 1710,
-   "died": 1774
+   "died": 1774,
+   "wedding": {
+    "to": "jturn",
+    "date": "October 7, 1734",
+    "place": "Dennington, Suffolk, England"
+   }
   },
   "jturn": {
    "name": "Jane Turner",
@@ -2174,9 +2195,10 @@
    "relation": "Likely 6× great-grandmother",
    "group": "6× great-grandparents",
    "facts": [
-    "Born about 1713."
+    "Born about 1713.",
+    "Married Edward Wardley in Dennington, Suffolk on October 7, 1734."
    ],
-   "source": "Ryley Allison’s Ancestry research",
+   "source": "Ryley Allison’s Ancestry research, FreeREG parish registers",
    "line": "reeve",
    "deceased": true,
    "likely": true,
@@ -3292,7 +3314,7 @@
     1.6,
     52.48
    ],
-   "note": "A village near Bungay. The church register has James Beckett and Jane Wardley’s wedding in 1786.",
+   "note": "A village near Bungay. James Beckett and Jane Wardley married here in 1786. They lived in nearby Toft Monks for some years, then came back.",
    "people": [
     "jbeck",
     "jwar"
@@ -3344,6 +3366,23 @@
    ],
    "from": 1819,
    "to": 1830
+  },
+  "dennington": {
+   "name": "Dennington, Suffolk",
+   "at": [
+    1.34,
+    52.25
+   ],
+   "note": "A farming village in Suffolk. Its church register has the Wardleys’ weddings, baptisms and burials from 1734 to 1816.",
+   "people": [
+    "ewar1",
+    "jturn",
+    "ewar2",
+    "acraw",
+    "jwar"
+   ],
+   "from": 1734,
+   "to": 1816
   }
  },
  "events": [
@@ -3367,6 +3406,28 @@
     "mathieu"
    ],
    "place": "hengoat",
+   "cool": false
+  },
+  {
+   "year": 1734,
+   "text": "Edward Wardley marries Jane Turner in Dennington, Suffolk",
+   "line": "reeve",
+   "people": [
+    "ewar1",
+    "jturn"
+   ],
+   "place": "dennington",
+   "cool": false
+  },
+  {
+   "year": 1760,
+   "text": "Edward Wardley marries Anne Crawford in Dennington",
+   "line": "reeve",
+   "people": [
+    "ewar2",
+    "acraw"
+   ],
+   "place": "dennington",
    "cool": false
   },
   {
@@ -4932,6 +4993,84 @@
     "janel"
    ],
    "note": "Both 65 and born in Ireland."
+  },
+  {
+   "title": "Edward Wardley and Jane Turner’s marriage, 1734",
+   "kind": "Wedding",
+   "year": 1734,
+   "url": "https://www.freereg.org.uk/search_records/5f2856abf493fd521427b958/edward-wardly-jane-turner-marriage-suffolk-dennington-1734-10-07",
+   "people": [
+    "ewar1",
+    "jturn"
+   ],
+   "note": "In Dennington, Suffolk. Spelled Wardly."
+  },
+  {
+   "title": "Edward Wardley’s baptism, 1738",
+   "kind": "Church record",
+   "year": 1738,
+   "url": "https://www.freereg.org.uk/search_records/6856ecae865574b5db27b259/edward-wardeley-baptism-suffolk-dennington-1738-01-08",
+   "people": [
+    "ewar2",
+    "ewar1",
+    "jturn"
+   ],
+   "note": "Written as 1737/38, because the year used to start in March."
+  },
+  {
+   "title": "Edward Wardley and Anne Crawford’s marriage, 1760",
+   "kind": "Wedding",
+   "year": 1760,
+   "url": "https://www.freereg.org.uk/search_records/5f2856b6f493fd521427bac8/edward-wardley-anne-crawford-marriage-suffolk-dennington-1760-11-13",
+   "people": [
+    "ewar2",
+    "acraw"
+   ],
+   "note": "In Dennington, Suffolk."
+  },
+  {
+   "title": "Jane Wardley’s baptism, 1761",
+   "kind": "Church record",
+   "year": 1761,
+   "url": "https://www.freereg.org.uk/search_records/5f2684cbf493fdac660cef3b/jane-wardley-baptism-suffolk-dennington-1761-08-30",
+   "people": [
+    "jwar",
+    "ewar2",
+    "acraw"
+   ],
+   "note": "Daughter of Edward and Anne."
+  },
+  {
+   "title": "Jane Beckett’s baptism, 1788",
+   "kind": "Church record",
+   "year": 1788,
+   "url": "https://www.freereg.org.uk/search_records/684b18eb8655745405e68a4a/jane-becket-jane-wardley-baptism-norfolk-toft-monks-1788-06-29",
+   "people": [
+    "jbeck",
+    "jwar"
+   ],
+   "note": "Ziba’s sister. The register gives their mother’s birth name, Wardley."
+  },
+  {
+   "title": "Elizabeth Beckett’s baptism, 1802",
+   "kind": "Church record",
+   "year": 1802,
+   "url": "https://www.freereg.org.uk/search_records/6844d0ad8655745405e26bc8/elizabeth-beckett-elizabeth-wadley-baptism-norfolk-aldeby-1802-01-31",
+   "people": [
+    "jbeck",
+    "jwar"
+   ],
+   "note": "Ziba’s youngest sister, born January 3, 1802."
+  },
+  {
+   "title": "James Beckett’s baptism in Aldeby, 1764",
+   "kind": "Church record",
+   "year": 1764,
+   "url": "https://www.freereg.org.uk/search_records/5ffb1504f493fd986020f6c6/james-beckett-baptism-norfolk-aldeby-1764-05-20",
+   "people": [
+    "jbeck"
+   ],
+   "note": "One of two candidates. His parents are John, a labourer, and Mary."
   }
  ],
  "questions": [
@@ -4978,24 +5117,24 @@
  ],
  "trails": [
   {
-   "year": "1665?",
+   "year": "1753?",
    "title": "The Becketts of Aldeby",
    "line": "reeve",
    "people": [
     "jbeck",
     "ziba"
    ],
-   "status": "One link missing: James Beckett’s parents.",
-   "text": "Ziba’s likely father James was probably the boy baptised in Aldeby in May 1764. Two Beckett couples were having children there then. If his parents were James Beckett and Mary Cooper, online trees carry the line back to Thomas Beckett, born about 1665.",
-   "next": "Open James’s parents on Ancestry, or find the 1764 baptism entry with the parents’ names.",
+   "status": "The online trees look wrong here.",
+   "text": "Online trees make James Beckett the son of James Beckett and Mary Cooper, and carry the line back to 1665. The Aldeby register disagrees. The James baptised there in May 1764 was the son of a John and Mary, probably John Beckett and Mary Anise, who married in 1761. There is a second candidate too: a James baptised in Toft Monks in 1759, son of William and Susan, probably William Beckett and Susanna Cook. Our James lived in both villages.",
+   "next": "His age in the 1851 census. About 87 points to Aldeby, and about 92 points to Toft Monks.",
    "links": [
     [
-     "William Beckett on Ancestry",
-     "https://www.ancestry.com/genealogy/records/william-beckett-24-cw5c13"
+     "The 1764 baptism",
+     "https://www.freereg.org.uk/search_records/5ffb1504f493fd986020f6c6/james-beckett-baptism-norfolk-aldeby-1764-05-20"
     ],
     [
-     "Search FreeREG yourself, no account needed",
-     "https://www.freereg.org.uk/"
+     "The 1759 baptism",
+     "https://www.freereg.org.uk/search_records/659164e7f493fd126d4c93df/james-becket-baptism-norfolk-toft-monks-1759-06-03"
     ]
    ]
   },
@@ -5119,6 +5258,27 @@
     [
      "See the record",
      "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=war1812&IdNumber=13348"
+    ]
+   ]
+  },
+  {
+   "year": "1782?",
+   "title": "Who was Adam Houliston’s father?",
+   "line": "holliston",
+   "people": [
+    "adamh"
+   ],
+   "status": "Two family trees, two answers.",
+   "text": "One Ancestry tree has Adam born in June 1782 to James Houliston and Betty Jeffrey. By that tree’s own dates Betty would have been 13, so something in it is wrong. Another has him born in Kelso in May 1756 to John Houliston and Margaret Thomson. Adam named his first son James, and Scottish families often named the first son after the father’s father. That is a small point for James.",
+   "next": "The baptism and marriage registers at ScotlandsPeople, which charges a small fee.",
+   "links": [
+    [
+     "The 1782 tree",
+     "https://www.ancestry.com/genealogy/records/adam-houliston-24-1dbsrlf"
+    ],
+    [
+     "The 1756 tree",
+     "https://www.ancestry.com/genealogy/records/adam-houliston-24-33pkcd2"
     ]
    ]
   }
